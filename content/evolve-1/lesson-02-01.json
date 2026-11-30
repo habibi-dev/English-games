@@ -407,9 +407,8 @@
           "accepted_answers": [
             "No, he is not."
           ],
-          "prompt_sentence": "Is he your husband?",
           "translation": "نه، او (مرد) نیست.",
-          "question": "به این سؤال پاسخ کوتاه منفی بده.",
+          "question": "به این سؤال پاسخ کوتاه منفی بده: Is he your husband?",
           "explanation": "پاسخ کوتاه منفی با he: No, he isn’t.",
           "hint": "پاسخ کوتاه منفی"
         },
@@ -421,9 +420,8 @@
           "accepted_answers": [
             "No, they are not."
           ],
-          "prompt_sentence": "Are they here?",
           "translation": "نه، آن‌ها نیستند.",
-          "question": "به این سؤال پاسخ کوتاه منفی بده.",
+          "question": "به این سؤال پاسخ کوتاه منفی بده: Are they here?",
           "explanation": "پاسخ کوتاه منفی با they.",
           "hint": "پاسخ کوتاه منفی با they"
         },
@@ -432,9 +430,8 @@
           "time_limit": 60,
           "operation": "question",
           "expected_answer": "Is he your husband?",
-          "prompt_sentence": "He is your husband.",
           "translation": "آیا او شوهر توست؟",
-          "question": "این جمله را به سؤال بله/خیر تبدیل کن.",
+          "question": "این جمله را به سؤال بله/خیر تبدیل کن: He is your husband.",
           "explanation": "Is را قبل از he بیاور.",
           "hint": "فعل بودن را اول بگذار"
         },
@@ -443,9 +440,8 @@
           "time_limit": 60,
           "operation": "question",
           "expected_answer": "Are your children here?",
-          "prompt_sentence": "Your children are here.",
           "translation": "آیا فرزندانت اینجا هستند؟",
-          "question": "این جمله را به سؤال بله/خیر تبدیل کن.",
+          "question": "این جمله را به سؤال بله/خیر تبدیل کن: Your children are here.",
           "explanation": "Are را اول بیاور.",
           "hint": "سؤال بله/خیر با Are",
           "group": "Family"
