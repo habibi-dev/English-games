@@ -113,8 +113,8 @@
           "accepted_answers": [
             "She is interesting and smart."
           ],
-          "translation": "او جالب و باهوش است.",
-          "question": "او جالب و باهوش است.",
+          "translation": "او (زن) جالب و باهوش است.",
+          "question": "او (زن) جالب و باهوش است.",
           "explanation": "and دو صفت را وصل می‌کند.",
           "hint": "and برای وصل کردن"
         },
@@ -314,7 +314,8 @@
           "operation": "negative",
           "expected_answer": "We're not in Seattle.",
           "accepted_answers": [
-            "We are not in Seattle."
+            "We are not in Seattle.",
+            "We aren't in Seattle."
           ],
           "translation": "ما در سیاتل نیستیم.",
           "question": "جمله را منفی کن: We are in Seattle.",

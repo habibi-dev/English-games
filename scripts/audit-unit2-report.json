@@ -1,0 +1,201 @@
+{
+  "genderIssues": [],
+  "unclear": [
+    {
+      "file": "lesson-02-01.json",
+      "id": "evolve-1-l02-01-tr-12",
+      "q": "نه، نیست.",
+      "exp": "No, he isn't.",
+      "reason": "short answer without subject/gender"
+    },
+    {
+      "file": "lesson-02-01.json",
+      "id": "evolve-1-l02-01-neg-01",
+      "q": "به این سؤال پاسخ کوتاه منفی بده.",
+      "exp": "No, he isn't.",
+      "reason": "short answer without subject/gender"
+    },
+    {
+      "file": "lesson-02-01.json",
+      "id": "evolve-1-l02-01-neg-02",
+      "q": "به این سؤال پاسخ کوتاه منفی بده.",
+      "exp": "No, they aren't.",
+      "reason": "short answer without subject/gender"
+    }
+  ],
+  "missingVariants": [
+    {
+      "file": "lesson-02-01.json",
+      "id": "evolve-1-l02-01-tr-08",
+      "type": "quick_translation",
+      "exp": "They are my parents.",
+      "have": [
+        "They are my parents."
+      ],
+      "missing": [
+        "They're my parents."
+      ]
+    },
+    {
+      "file": "lesson-02-01.json",
+      "id": "evolve-1-l02-01-tr-13",
+      "type": "quick_translation",
+      "exp": "They are both here.",
+      "have": [
+        "They are both here."
+      ],
+      "missing": [
+        "They're both here."
+      ]
+    },
+    {
+      "file": "lesson-02-01.json",
+      "id": "evolve-1-l02-01-wt-02",
+      "type": "word_translation",
+      "exp": "He is my brother.",
+      "have": [
+        "He is my brother."
+      ],
+      "missing": [
+        "He's my brother."
+      ]
+    },
+    {
+      "file": "lesson-02-01.json",
+      "id": "evolve-1-l02-01-wt-03",
+      "type": "word_translation",
+      "exp": "They are my parents.",
+      "have": [
+        "They are my parents."
+      ],
+      "missing": [
+        "They're my parents."
+      ]
+    },
+    {
+      "file": "lesson-02-01.json",
+      "id": "evolve-1-l02-01-gc-01",
+      "type": "grammar_correction",
+      "exp": "He is my son.",
+      "have": [
+        "He is my son."
+      ],
+      "missing": [
+        "He's my son."
+      ]
+    },
+    {
+      "file": "lesson-02-02.json",
+      "id": "evolve-1-l02-02-tr-01",
+      "type": "quick_translation",
+      "exp": "He is tall.",
+      "have": [
+        "He is tall."
+      ],
+      "missing": [
+        "He's tall."
+      ]
+    },
+    {
+      "file": "lesson-02-02.json",
+      "id": "evolve-1-l02-02-tr-02",
+      "type": "quick_translation",
+      "exp": "She is short.",
+      "have": [
+        "She is short."
+      ],
+      "missing": [
+        "She's short."
+      ]
+    },
+    {
+      "file": "lesson-02-02.json",
+      "id": "evolve-1-l02-02-tr-05",
+      "type": "quick_translation",
+      "exp": "He's not tall.",
+      "have": [
+        "He's not tall.",
+        "He is not tall."
+      ],
+      "missing": [
+        "He isn't tall."
+      ]
+    },
+    {
+      "file": "lesson-02-02.json",
+      "id": "evolve-1-l02-02-tr-06",
+      "type": "quick_translation",
+      "exp": "They're not boring.",
+      "have": [
+        "They're not boring.",
+        "They are not boring."
+      ],
+      "missing": [
+        "They aren't boring."
+      ]
+    },
+    {
+      "file": "lesson-02-02.json",
+      "id": "evolve-1-l02-02-tr-11",
+      "type": "quick_translation",
+      "exp": "We're not in Texas.",
+      "have": [
+        "We're not in Texas.",
+        "We are not in Texas."
+      ],
+      "missing": [
+        "We aren't in Texas."
+      ]
+    },
+    {
+      "file": "lesson-02-02.json",
+      "id": "evolve-1-l02-02-wt-01",
+      "type": "word_translation",
+      "exp": "He is tall.",
+      "have": [
+        "He is tall."
+      ],
+      "missing": [
+        "He's tall."
+      ]
+    },
+    {
+      "file": "lesson-02-02.json",
+      "id": "evolve-1-l02-02-vt-02",
+      "type": "voice_translation",
+      "exp": "They're not boring.",
+      "have": [
+        "They're not boring.",
+        "They are not boring."
+      ],
+      "missing": [
+        "They aren't boring."
+      ]
+    },
+    {
+      "file": "lesson-02-02.json",
+      "id": "evolve-1-l02-02-gc-01",
+      "type": "grammar_correction",
+      "exp": "He is tall.",
+      "have": [
+        "He is tall."
+      ],
+      "missing": [
+        "He's tall."
+      ]
+    },
+    {
+      "file": "lesson-02-04.json",
+      "id": "evolve-1-l02-04-pn-01",
+      "type": "positive_negative_question",
+      "exp": "We're not in Seattle.",
+      "have": [
+        "We're not in Seattle.",
+        "We are not in Seattle."
+      ],
+      "missing": [
+        "We aren't in Seattle."
+      ]
+    }
+  ]
+}

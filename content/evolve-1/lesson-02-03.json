@@ -24,8 +24,8 @@
           "id": "evolve-1-l02-03-tr-02",
           "time_limit": 60,
           "expected_answer": "How old is he?",
-          "translation": "او چند سال دارد؟",
-          "question": "او چند سال دارد؟",
+          "translation": "او (مرد) چند سال دارد؟",
+          "question": "او (مرد) چند سال دارد؟",
           "explanation": "با he از is استفاده کن.",
           "hint": "How old + is + he"
         },
@@ -102,8 +102,8 @@
           "accepted_answers": [
             "He is three years old."
           ],
-          "translation": "او سه سال دارد.",
-          "question": "او سه سال دارد.",
+          "translation": "او (مرد) سه سال دارد.",
+          "question": "او (مرد) سه سال دارد.",
           "explanation": "is + عدد + years old",
           "hint": "years old"
         },
@@ -292,7 +292,7 @@
           "time_limit": 60,
           "operation": "question",
           "expected_answer": "How old is he?",
-          "translation": "او چند سال دارد؟",
+          "translation": "او (مرد) چند سال دارد؟",
           "question": "جمله را سؤالی کن: He is four.",
           "explanation": "How old + is + he",
           "hint": "پرسیدن سن"

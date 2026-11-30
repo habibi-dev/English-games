@@ -44,8 +44,8 @@
           "accepted_answers": [
             "He is eight."
           ],
-          "translation": "او هشت ساله است.",
-          "question": "او هشت ساله است.",
+          "translation": "او (مرد) هشت ساله است.",
+          "question": "او (مرد) هشت ساله است.",
           "explanation": "برای گفتن سن از is استفاده می‌کنیم، نه has.",
           "hint": "ساختار: فاعل + is + عدد"
         },
@@ -56,8 +56,8 @@
           "accepted_answers": [
             "She is ten."
           ],
-          "translation": "او ده ساله است.",
-          "question": "او ده ساله است.",
+          "translation": "او (زن) ده ساله است.",
+          "question": "او (زن) ده ساله است.",
           "explanation": "برای گفتن سن از is استفاده می‌کنیم.",
           "hint": "ساختار: فاعل + is + عدد"
         },
@@ -98,7 +98,10 @@
           "question": "آن‌ها والدین من هستند.",
           "explanation": "بعد از They از are استفاده کن.",
           "hint": "parents = والدین",
-          "group": "Family"
+          "group": "Family",
+          "accepted_answers": [
+            "They're my parents."
+          ]
         },
         {
           "id": "evolve-1-l02-01-tr-09",
@@ -124,8 +127,8 @@
           "id": "evolve-1-l02-01-tr-11",
           "time_limit": 60,
           "expected_answer": "Yes, they are.",
-          "translation": "بله، هستند.",
-          "question": "بله، هستند.",
+          "translation": "بله، آن‌ها هستند.",
+          "question": "بله، آن‌ها هستند.",
           "explanation": "در پاسخ کوتاه، فاعل و فعل بودن را بیاور.",
           "hint": "پاسخ کوتاه مثبت با they are"
         },
@@ -136,8 +139,8 @@
           "accepted_answers": [
             "No, he is not."
           ],
-          "translation": "نه، نیست.",
-          "question": "نه، نیست.",
+          "translation": "نه، او (مرد) نیست.",
+          "question": "نه، او (مرد) نیست.",
           "explanation": "در پاسخ کوتاه منفی، isn't یا is not می‌آید.",
           "hint": "پاسخ کوتاه منفی"
         },
@@ -148,7 +151,10 @@
           "translation": "هر دوی آن‌ها اینجا هستند.",
           "question": "هر دوی آن‌ها اینجا هستند.",
           "explanation": "both برای اشاره به دو نفر با هم است.",
-          "hint": "both = هر دو"
+          "hint": "both = هر دو",
+          "accepted_answers": [
+            "They're both here."
+          ]
         },
         {
           "id": "evolve-1-l02-01-tr-14",
@@ -187,7 +193,7 @@
           "translation": "او دختر من است.",
           "hint": "daughter = دختر",
           "word_bank": [
-            "او",
+            "او (زن)",
             "دختر",
             "من",
             "است"
@@ -201,12 +207,15 @@
           "translation": "او برادر من است.",
           "hint": "brother = برادر",
           "word_bank": [
-            "او",
+            "او (مرد)",
             "برادر",
             "من",
             "است"
           ],
-          "group": "Family"
+          "group": "Family",
+          "accepted_answers": [
+            "He's my brother."
+          ]
         },
         {
           "id": "evolve-1-l02-01-wt-03",
@@ -220,7 +229,10 @@
             "من",
             "هستند"
           ],
-          "group": "Family"
+          "group": "Family",
+          "accepted_answers": [
+            "They're my parents."
+          ]
         }
       ]
     },
@@ -352,7 +364,10 @@
           "question": "جملهٔ اشتباه را اصلاح کن.",
           "explanation": "بعد از He از is استفاده می‌شود، نه are.",
           "hint": "فعل بعد از He",
-          "incorrect_sentence": "He are my son."
+          "incorrect_sentence": "He are my son.",
+          "accepted_answers": [
+            "He's my son."
+          ]
         },
         {
           "id": "evolve-1-l02-01-gc-02",
@@ -393,7 +408,7 @@
             "No, he is not."
           ],
           "prompt_sentence": "Is he your husband?",
-          "translation": "نه، نیست.",
+          "translation": "نه، او (مرد) نیست.",
           "question": "به این سؤال پاسخ کوتاه منفی بده.",
           "explanation": "پاسخ کوتاه منفی با he: No, he isn’t.",
           "hint": "پاسخ کوتاه منفی"
@@ -407,7 +422,7 @@
             "No, they are not."
           ],
           "prompt_sentence": "Are they here?",
-          "translation": "نه، نیستند.",
+          "translation": "نه، آن‌ها نیستند.",
           "question": "به این سؤال پاسخ کوتاه منفی بده.",
           "explanation": "پاسخ کوتاه منفی با they.",
           "hint": "پاسخ کوتاه منفی با they"

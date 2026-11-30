@@ -15,21 +15,27 @@
           "id": "evolve-1-l02-02-tr-01",
           "time_limit": 60,
           "expected_answer": "He is tall.",
-          "translation": "او قدبلند است.",
-          "question": "او قدبلند است.",
+          "translation": "او (مرد) قدبلند است.",
+          "question": "او (مرد) قدبلند است.",
           "explanation": "صفت بعد از is می‌آید.",
           "hint": "tall = قدبلند",
-          "group": "Appearance"
+          "group": "Appearance",
+          "accepted_answers": [
+            "He's tall."
+          ]
         },
         {
           "id": "evolve-1-l02-02-tr-02",
           "time_limit": 60,
           "expected_answer": "She is short.",
-          "translation": "او کوتاه‌قد است.",
-          "question": "او کوتاه‌قد است.",
+          "translation": "او (زن) کوتاه‌قد است.",
+          "question": "او (زن) کوتاه‌قد است.",
           "explanation": "صفت بعد از is می‌آید.",
           "hint": "short = کوتاه‌قد",
-          "group": "Appearance"
+          "group": "Appearance",
+          "accepted_answers": [
+            "She's short."
+          ]
         },
         {
           "id": "evolve-1-l02-02-tr-03",
@@ -38,8 +44,8 @@
           "accepted_answers": [
             "She is really funny."
           ],
-          "translation": "او واقعاً بامزه است.",
-          "question": "او واقعاً بامزه است.",
+          "translation": "او (زن) واقعاً بامزه است.",
+          "question": "او (زن) واقعاً بامزه است.",
           "explanation": "really قبل از صفت می‌آید.",
           "hint": "funny = بامزه؛ really برای تأکید",
           "group": "Personality"
@@ -51,8 +57,8 @@
           "accepted_answers": [
             "She is very smart."
           ],
-          "translation": "او خیلی باهوش است.",
-          "question": "او خیلی باهوش است.",
+          "translation": "او (زن) خیلی باهوش است.",
+          "question": "او (زن) خیلی باهوش است.",
           "explanation": "very قبل از صفت می‌آید.",
           "hint": "smart = باهوش",
           "group": "Personality"
@@ -62,10 +68,11 @@
           "time_limit": 60,
           "expected_answer": "He's not tall.",
           "accepted_answers": [
-            "He is not tall."
+            "He is not tall.",
+            "He isn't tall."
           ],
-          "translation": "او قدبلند نیست.",
-          "question": "او قدبلند نیست.",
+          "translation": "او (مرد) قدبلند نیست.",
+          "question": "او (مرد) قدبلند نیست.",
           "explanation": "منفی با is not یا isn’t.",
           "hint": "منفی فعل be",
           "group": "Appearance"
@@ -75,7 +82,8 @@
           "time_limit": 60,
           "expected_answer": "They're not boring.",
           "accepted_answers": [
-            "They are not boring."
+            "They are not boring.",
+            "They aren't boring."
           ],
           "translation": "آن‌ها خسته‌کننده نیستند.",
           "question": "آن‌ها خسته‌کننده نیستند.",
@@ -127,7 +135,8 @@
           "time_limit": 60,
           "expected_answer": "We're not in Texas.",
           "accepted_answers": [
-            "We are not in Texas."
+            "We are not in Texas.",
+            "We aren't in Texas."
           ],
           "translation": "ما در تگزاس نیستیم.",
           "question": "ما در تگزاس نیستیم.",
@@ -160,14 +169,17 @@
           "id": "evolve-1-l02-02-wt-01",
           "time_limit": 60,
           "expected_answer": "He is tall.",
-          "translation": "او قدبلند است.",
+          "translation": "او (مرد) قدبلند است.",
           "hint": "tall = قدبلند",
           "word_bank": [
-            "او",
+            "او (مرد)",
             "قدبلند",
             "است"
           ],
-          "group": "Appearance"
+          "group": "Appearance",
+          "accepted_answers": [
+            "He's tall."
+          ]
         },
         {
           "id": "evolve-1-l02-02-wt-02",
@@ -176,10 +188,10 @@
           "accepted_answers": [
             "She is really funny."
           ],
-          "translation": "او واقعاً بامزه است.",
+          "translation": "او (زن) واقعاً بامزه است.",
           "hint": "funny = بامزه",
           "word_bank": [
-            "او",
+            "او (زن)",
             "واقعاً",
             "بامزه",
             "است"
@@ -202,8 +214,8 @@
           "accepted_answers": [
             "She is very smart."
           ],
-          "translation": "او خیلی باهوش است.",
-          "question": "او خیلی باهوش است.",
+          "translation": "او (زن) خیلی باهوش است.",
+          "question": "او (زن) خیلی باهوش است.",
           "explanation": "very قبل از صفت.",
           "hint": "smart = باهوش",
           "group": "Personality"
@@ -213,7 +225,8 @@
           "time_limit": 60,
           "expected_answer": "They're not boring.",
           "accepted_answers": [
-            "They are not boring."
+            "They are not boring.",
+            "They aren't boring."
           ],
           "translation": "آن‌ها خسته‌کننده نیستند.",
           "question": "آن‌ها خسته‌کننده نیستند.",
@@ -234,7 +247,7 @@
           "id": "evolve-1-l02-02-sb-01",
           "time_limit": 60,
           "expected_answer": "He is tall.",
-          "translation": "او قدبلند است.",
+          "translation": "او (مرد) قدبلند است.",
           "question": "کلمات را مرتب کن.",
           "explanation": "فاعل + is + صفت",
           "hint": "tall = قدبلند",
@@ -249,7 +262,7 @@
           "id": "evolve-1-l02-02-sb-02",
           "time_limit": 60,
           "expected_answer": "She's really funny.",
-          "translation": "او واقعاً بامزه است.",
+          "translation": "او (زن) واقعاً بامزه است.",
           "question": "کلمات را مرتب کن.",
           "explanation": "really قبل از صفت",
           "hint": "really + صفت",
@@ -288,12 +301,15 @@
           "id": "evolve-1-l02-02-gc-01",
           "time_limit": 60,
           "expected_answer": "He is tall.",
-          "translation": "او قدبلند است.",
+          "translation": "او (مرد) قدبلند است.",
           "question": "جملهٔ اشتباه را اصلاح کن.",
           "explanation": "بعد از He از is استفاده کن.",
           "hint": "فعل بعد از He",
           "incorrect_sentence": "He are tall.",
-          "group": "Appearance"
+          "group": "Appearance",
+          "accepted_answers": [
+            "He's tall."
+          ]
         },
         {
           "id": "evolve-1-l02-02-gc-02",
@@ -327,7 +343,7 @@
             "He is not tall.",
             "He isn't tall."
           ],
-          "translation": "او قدبلند نیست.",
+          "translation": "او (مرد) قدبلند نیست.",
           "question": "جمله را منفی کن: He is tall.",
           "explanation": "not را بعد از is بگذار.",
           "hint": "منفی فعل be",
@@ -342,7 +358,7 @@
             "She is not old.",
             "She isn't old."
           ],
-          "translation": "او پیر نیست.",
+          "translation": "او (زن) پیر نیست.",
           "question": "جمله را منفی کن: She is old.",
           "explanation": "not را بعد از is بگذار.",
           "hint": "منفی فعل be",
