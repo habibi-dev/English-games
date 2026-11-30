@@ -811,7 +811,7 @@ async function showSetup(root, restore = null) {
     refresh();
   }
 
-  // Step 4: inside one unit. One row per lesson, plus a row for the whole unit.
+  // Step 4: inside one unit. Unit study first (all words / grammar / sentences), then one row per lesson.
   function drawLessonStep(unitKeyValue) {
     settingsStart = null;
     setTabMode('home');
@@ -821,19 +821,34 @@ async function showSetup(root, restore = null) {
     setTopbarBack(() => back({ name: 'unit', book: state.book }));
     const allKeys = unit.lessons.map((lesson) => lesson.key);
     const lastKey = lastPracticedKey(book);
+    const unitQuestions = questions.filter((q) => allKeys.includes(lessonKey(q.book, q.lesson)));
+    const unitMaterial = lessonMaterial(
+      unitQuestions,
+      lessons.filter((lesson) => allKeys.includes(lesson.key)).map((lesson) => lesson.content),
+    );
+    const openUnitStudy = (page = 'hub') =>
+      go({ name: page, book: state.book, unit: unit.key, lessons: [...allKeys] });
+    const studyBits = [
+      plural(unitMaterial.words.length, 'word'),
+      unitMaterial.grammar.length ? plural(unitMaterial.grammar.length, 'rule') : null,
+      plural(unitMaterial.sentences.length, 'sentence'),
+      unitMaterial.stories.length
+        ? `${fa(unitMaterial.stories.length)} ${unitMaterial.stories.length === 1 ? 'story' : 'stories'}`
+        : null,
+    ].filter(Boolean);
     const lessonBox = h('div', { class: 'lesson-list' });
     lessonBox.replaceChildren(
-      ...(allRowShown(unit.lessons)
-        ? [
-            lessonRow({
-              title: `All lessons in ${unit.title}`,
-              subtitle: `For review · ${plural(allKeys.length, 'lesson')}`,
-              dashed: true,
-              progress: progressOfLessons(allKeys),
-              onclick: () => go({ name: 'hub', book: state.book, unit: unit.key, lessons: [...allKeys] }),
-            }),
-          ]
-        : []),
+      unitStudyRow({
+        subtitle: studyBits.join(' · '),
+        links: [
+          { label: 'Words', page: 'words', show: unitMaterial.words.length > 0 },
+          { label: 'Grammar', page: 'grammar', show: unitMaterial.grammar.length > 0 },
+          { label: 'Sentences', page: 'sentences', show: unitMaterial.sentences.length > 0 },
+          { label: 'Stories', page: 'stories', show: unitMaterial.stories.length > 0 },
+        ].filter((link) => link.show),
+        onOpen: () => openUnitStudy('hub'),
+        onLink: (page) => openUnitStudy(page),
+      }),
       ...unit.lessons.map((lesson) => {
         const progress = progressOfLessons([lesson.key]);
         return lessonRow({
@@ -929,7 +944,7 @@ async function showSetup(root, restore = null) {
         tiles.push({
           kind: 'stories',
           title: 'Stories',
-          subtitle: `${fa(material.stories.length)} ${material.stories.length === 1 ? 'story' : 'stories'} · from this lesson`,
+          subtitle: `${fa(material.stories.length)} ${material.stories.length === 1 ? 'story' : 'stories'} · ${chosenLessons.length > 1 ? 'from this unit' : 'from this lesson'}`,
           onclick: () => go({ ...hubStep, name: 'stories' }),
         });
       }
@@ -1324,6 +1339,48 @@ function lessonRow({ title, subtitle, dashed = false, tag = null, progress = nul
       progress ? progressLine(progress) : null,
     ),
     tag ? h('span', { class: 'lesson-tag' }, tag) : null,
+  );
+}
+
+/**
+ * Full-width study entry for a whole unit: opens the combined Words / Grammar / Sentences hub,
+ * with short-cut chips for each study page.
+ */
+function unitStudyRow({ subtitle, links = [], onOpen, onLink }) {
+  return h(
+    'div',
+    { class: 'lesson-row unit-study-row' },
+    h(
+      'button',
+      { type: 'button', class: 'unit-study-main', onclick: onOpen },
+      h(
+        'span',
+        { class: 'lesson-main' },
+        h('strong', {}, 'Unit study'),
+        h('span', { class: 'muted small' }, subtitle || 'All words, grammar and sentences in this unit'),
+      ),
+      h('span', { class: 'unit-study-open' }, 'Open'),
+    ),
+    links.length
+      ? h(
+          'div',
+          { class: 'unit-study-links', role: 'group', 'aria-label': 'Study parts' },
+          ...links.map((link) =>
+            h(
+              'button',
+              {
+                type: 'button',
+                class: 'unit-study-chip',
+                onclick: (event) => {
+                  event.stopPropagation();
+                  onLink(link.page);
+                },
+              },
+              link.label,
+            ),
+          ),
+        )
+      : null,
   );
 }
 
