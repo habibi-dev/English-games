@@ -828,19 +828,23 @@ async function showSetup(root, restore = null) {
     );
     const openUnitStudy = (page = 'hub') =>
       go({ name: page, book: state.book, unit: unit.key, lessons: [...allKeys] });
-    const studyTiles = [
-      { title: 'Words', count: unitMaterial.words.length, page: 'words' },
-      { title: 'Grammar', count: unitMaterial.grammar.length, page: 'grammar' },
-      { title: 'Sentences', count: unitMaterial.sentences.length, page: 'sentences' },
-      { title: 'Stories', count: unitMaterial.stories.length, page: 'stories' },
-    ].filter((tile) => tile.count > 0);
+    const studyStats = [
+      { kind: 'words', label: 'Words', count: unitMaterial.words.length },
+      { kind: 'grammar', label: 'Grammar', count: unitMaterial.grammar.length },
+      { kind: 'sentences', label: 'Sentences', count: unitMaterial.sentences.length },
+      { kind: 'stories', label: 'Stories', count: unitMaterial.stories.length },
+    ].filter((stat) => stat.count > 0);
     const lessonBox = h('div', { class: 'lesson-list' });
     lessonBox.replaceChildren(
       ...unit.lessons.map((lesson) => {
         const progress = progressOfLessons([lesson.key]);
+        const wordCount = lesson.content?.vocabulary?.length ?? 0;
         return lessonRow({
           title: lesson.lessonTitle,
-          subtitle: plural(lesson.count, 'question'),
+          meta: [
+            wordCount ? plural(wordCount, 'word') : null,
+            plural(lesson.count, 'question'),
+          ].filter(Boolean),
           tag: progress.complete ? 'Completed' : lesson.key === lastKey ? 'Last practised' : null,
           progress,
           onclick: () => go({ name: 'hub', book: state.book, unit: unit.key, lessons: [lesson.key] }),
@@ -857,9 +861,8 @@ async function showSetup(root, restore = null) {
         { class: 'card setup game' },
         unitHeader(book, unit, progressOfLessons(allKeys)),
         unitStudyPanel({
-          tiles: studyTiles,
-          onTile: (page) => openUnitStudy(page),
-          onOpenAll: () => openUnitStudy('hub'),
+          stats: studyStats,
+          onclick: () => openUnitStudy('hub'),
         }),
         stepTitle('Lessons'),
         lessonBox,
@@ -1312,10 +1315,10 @@ function categoryChip(label, progress, iconName) {
 }
 
 /**
- * One tile of the lesson grid: the title, a subtitle, an optional tag and the progress.
+ * One tile of the lesson grid: the title, a subtitle or compact meta chips, an optional tag and the progress.
  * Tapping it chooses it.
  */
-function lessonRow({ title, subtitle, dashed = false, tag = null, progress = null, onclick }) {
+function lessonRow({ title, subtitle = '', meta = null, dashed = false, tag = null, progress = null, onclick }) {
   return h(
     'button',
     {
@@ -1326,8 +1329,16 @@ function lessonRow({ title, subtitle, dashed = false, tag = null, progress = nul
     h(
       'span',
       { class: 'lesson-main' },
-      h('strong', { dir: 'auto' }, title),
-      h('span', { class: 'muted small' }, subtitle),
+      h('strong', { class: 'lesson-title', dir: 'auto' }, title),
+      meta?.length
+        ? h(
+            'span',
+            { class: 'lesson-meta' },
+            ...meta.map((item) => h('span', { class: 'lesson-meta-item' }, item)),
+          )
+        : subtitle
+          ? h('span', { class: 'muted small lesson-sub' }, subtitle)
+          : null,
       progress ? progressLine(progress) : null,
     ),
     tag ? h('span', { class: 'lesson-tag' }, tag) : null,
@@ -1335,32 +1346,34 @@ function lessonRow({ title, subtitle, dashed = false, tag = null, progress = nul
 }
 
 /**
- * Minimal study strip for a whole unit: one title and plain links to Words / Grammar / Sentences.
+ * Full-width study box for a whole unit. Tapping it opens the combined study hub.
+ * Compact stats show word / grammar / sentence / story counts without heavy tiles.
  */
-function unitStudyPanel({ tiles = [], onTile, onOpenAll }) {
+function unitStudyPanel({ stats = [], onclick }) {
   return h(
-    'section',
-    { class: 'unit-study-panel', 'aria-label': 'Study this unit' },
+    'button',
+    {
+      type: 'button',
+      class: 'unit-study-box',
+      onclick,
+      'aria-label': 'Study this unit',
+    },
     h(
-      'div',
-      { class: 'unit-study-head' },
-      h('h4', { class: 'unit-study-title' }, 'Study this unit'),
-      h('button', { type: 'button', class: 'unit-study-all', onclick: onOpenAll }, 'See all'),
+      'span',
+      { class: 'unit-study-box-top' },
+      h('strong', { class: 'unit-study-title' }, 'Study this unit'),
+      h('span', { class: 'unit-study-go', 'aria-hidden': 'true' }, 'Open'),
     ),
-    tiles.length
+    stats.length
       ? h(
-          'div',
-          { class: 'unit-study-links', role: 'group', 'aria-label': 'Unit study pages' },
-          ...tiles.map((tile) =>
+          'span',
+          { class: 'unit-study-stats' },
+          ...stats.map((stat) =>
             h(
-              'button',
-              {
-                type: 'button',
-                class: 'unit-study-link',
-                onclick: () => onTile(tile.page),
-              },
-              h('span', { class: 'unit-study-link-label' }, tile.title),
-              h('span', { class: 'unit-study-link-count' }, fa(tile.count)),
+              'span',
+              { class: `unit-study-stat is-${stat.kind}` },
+              h('strong', { dir: 'ltr' }, fa(stat.count)),
+              h('span', {}, stat.label),
             ),
           ),
         )

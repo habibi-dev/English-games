@@ -2990,12 +2990,70 @@ textarea {
 }
 
 .lesson-list .lesson-row {
+  position: relative;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 8px;
-  min-height: 96px;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 10px;
+  min-height: 124px;
+  padding: 12px;
+  border-width: 1px;
+  border-color: #e2e8f0;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
 }
 
+.lesson-list .lesson-tag {
+  position: absolute;
+  top: 10px;
+  inset-inline-end: 10px;
+}
+
+.lesson-list .lesson-row:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08);
+}
+
+.lesson-list .lesson-main {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  min-height: 100%;
+}
+
+.lesson-list .lesson-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.lesson-list .lesson-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.lesson-list .lesson-meta-item {
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.lesson-list .progress-line {
+  margin-top: auto;
+  width: 100%;
+  gap: 5px;
+}
+
+.lesson-list .progress-line .muted {
+  font-size: 0.72rem;
+}
 
 .lesson-row {
   display: flex;
@@ -3010,7 +3068,7 @@ textarea {
   font: inherit;
   text-align: start;
   cursor: pointer;
-  transition: border-color 0.15s ease, background 0.15s ease;
+  transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
 .lesson-row:focus-visible {
@@ -3031,89 +3089,106 @@ textarea {
   background: linear-gradient(160deg, #ede9fe 0%, #faf5ff 100%);
 }
 
-/* Unit study: minimal strip above the lesson list. */
-.unit-study-panel {
+/* Full-width unit study box: one tap opens the hub; stats stay compact. */
+.unit-study-box {
   display: grid;
-  gap: 8px;
+  gap: 10px;
+  width: 100%;
   margin: 8px 0 4px;
-  padding: 0 0 12px;
-  border-bottom: 1px solid var(--border);
-}
-
-.unit-study-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.unit-study-title {
-  margin: 0;
-  color: var(--text);
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.3;
-}
-
-.unit-study-all {
-  flex: none;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  color: var(--primary, #2563eb);
-  font: inherit;
-  font-size: 0.9rem;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.unit-study-all:hover {
-  text-decoration: underline;
-}
-
-.unit-study-all:focus-visible {
-  outline: 3px solid #c7d2fe;
-  outline-offset: 2px;
-  border-radius: 4px;
-}
-
-.unit-study-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.unit-study-link {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 6px;
-  padding: 6px 10px;
+  padding: 12px 14px;
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: 14px;
   background: #fff;
   color: var(--text);
   font: inherit;
-  font-size: 0.88rem;
+  text-align: start;
   cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
 }
 
-.unit-study-link:hover {
+.unit-study-box:hover {
   border-color: #cbd5e1;
   background: #f8fafc;
 }
 
-.unit-study-link:focus-visible {
+.unit-study-box:focus-visible {
   outline: 3px solid #c7d2fe;
   outline-offset: 2px;
 }
 
-.unit-study-link-label {
+.unit-study-box-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.unit-study-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.unit-study-go {
+  flex: none;
+  color: var(--primary);
+  font-size: 0.88rem;
   font-weight: 600;
 }
 
-.unit-study-link-count {
-  color: #64748b;
+.unit-study-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.unit-study-stat {
+  display: grid;
+  gap: 2px;
+  padding: 8px 6px 7px;
+  border-radius: 10px;
+  background: var(--stat-soft, #f1f5f9);
+  text-align: center;
+}
+
+.unit-study-stat strong {
+  color: var(--stat, #0f172a);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.1;
   font-variant-numeric: tabular-nums;
+}
+
+.unit-study-stat span {
+  color: #64748b;
+  font-size: 0.68rem;
+  line-height: 1.2;
+}
+
+.unit-study-stat.is-words {
+  --stat: #2563eb;
+  --stat-soft: #eff6ff;
+}
+
+.unit-study-stat.is-grammar {
+  --stat: #d97706;
+  --stat-soft: #fffbeb;
+}
+
+.unit-study-stat.is-sentences {
+  --stat: #059669;
+  --stat-soft: #ecfdf5;
+}
+
+.unit-study-stat.is-stories {
+  --stat: #db2777;
+  --stat-soft: #fdf2f8;
+}
+
+@media (max-width: 360px) {
+  .unit-study-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .lesson-main {
