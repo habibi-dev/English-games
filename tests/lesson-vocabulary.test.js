@@ -262,6 +262,43 @@ test('the Family words of lesson 2.1 are one category block in vocabulary order'
   assert.ok(material.words.slice(0, family.length).every((word) => word.category === 'Family'));
 });
 
+test('lesson 2.3 vocabulary keeps Months and Ordinals blocks in order', () => {
+  const lesson203 = JSON.parse(readFileSync(new URL('../content/evolve-1/lesson-02-03.json', import.meta.url), 'utf8'));
+  const material = lessonMaterial([], [lesson203.lesson_content]);
+  const blocks = ['Months', 'Ordinals'];
+  let at = 0;
+  for (const name of blocks) {
+    const expected = lesson203.lesson_content.vocabulary.filter((w) => w.category === name).map((w) => w.word);
+    const slice = material.words.slice(at, at + expected.length);
+    assert.deepEqual(
+      slice.map((w) => w.word),
+      expected,
+    );
+    assert.ok(slice.every((w) => w.category === name));
+    at += expected.length;
+  }
+});
+
+test('lesson 2.4 vocabulary keeps the Prepositions block first', () => {
+  const lesson204 = JSON.parse(readFileSync(new URL('../content/evolve-1/lesson-02-04.json', import.meta.url), 'utf8'));
+  const material = lessonMaterial([], [lesson204.lesson_content]);
+  const expected = lesson204.lesson_content.vocabulary.filter((w) => w.category === 'Prepositions').map((w) => w.word);
+  assert.deepEqual(
+    material.words.slice(0, expected.length).map((w) => w.word),
+    expected,
+  );
+});
+
+test('lesson 2.5 vocabulary keeps the Weather block first', () => {
+  const lesson205 = JSON.parse(readFileSync(new URL('../content/evolve-1/lesson-02-05.json', import.meta.url), 'utf8'));
+  const material = lessonMaterial([], [lesson205.lesson_content]);
+  const expected = lesson205.lesson_content.vocabulary.filter((w) => w.category === 'Weather').map((w) => w.word);
+  assert.deepEqual(
+    material.words.slice(0, expected.length).map((w) => w.word),
+    expected,
+  );
+});
+
 test('the words page lists the Countries block, then the quiz block, then the other words A to Z', () => {
   const lesson11 = JSON.parse(readFileSync(new URL('../content/evolve-1/lesson-01-01.json', import.meta.url), 'utf8'));
   const material = lessonMaterial([], [lesson11.lesson_content]);

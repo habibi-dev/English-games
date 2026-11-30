@@ -130,3 +130,50 @@ for (const groupName of ['Age', 'Appearance', 'Personality']) {
     }
   });
 }
+
+const lesson203 = JSON.parse(readFileSync(new URL('../content/evolve-1/lesson-02-03.json', import.meta.url), 'utf8'));
+const questions203 = flattenLesson(lesson203, { book: 'evolve-1', lesson: 'lesson-02-03' }).questions;
+
+for (const groupName of ['Months', 'Ordinals']) {
+  test(`lesson 2.3 has a ${groupName} practice group with dictation for every ${groupName} word`, () => {
+    const vocab = lesson203.lesson_content.vocabulary
+      .filter((w) => w.category === groupName)
+      .map((w) => w.word);
+    const group = questions203.filter((q) => q.group === groupName);
+    assert.ok(group.length >= 3);
+    const dictated = new Set(group.filter((q) => q.category === 'dictation').map((q) => q.expected_answer));
+    for (const word of vocab) {
+      assert.ok(dictated.has(word), `"${word}" is not a dictation item in the ${groupName} group`);
+    }
+  });
+}
+
+const lesson204 = JSON.parse(readFileSync(new URL('../content/evolve-1/lesson-02-04.json', import.meta.url), 'utf8'));
+const questions204 = flattenLesson(lesson204, { book: 'evolve-1', lesson: 'lesson-02-04' }).questions;
+
+test('lesson 2.4 has a Prepositions practice group with dictation for every Prepositions word', () => {
+  const vocab = lesson204.lesson_content.vocabulary
+    .filter((w) => w.category === 'Prepositions')
+    .map((w) => w.word);
+  const group = questions204.filter((q) => q.group === 'Prepositions');
+  assert.ok(group.length >= 3);
+  const dictated = new Set(group.filter((q) => q.category === 'dictation').map((q) => q.expected_answer));
+  for (const word of vocab) {
+    assert.ok(dictated.has(word), `"${word}" is not a dictation item in the Prepositions group`);
+  }
+});
+
+const lesson205 = JSON.parse(readFileSync(new URL('../content/evolve-1/lesson-02-05.json', import.meta.url), 'utf8'));
+const questions205 = flattenLesson(lesson205, { book: 'evolve-1', lesson: 'lesson-02-05' }).questions;
+
+test('lesson 2.5 has a Weather practice group with dictation for every Weather word', () => {
+  const vocab = lesson205.lesson_content.vocabulary
+    .filter((w) => w.category === 'Weather')
+    .map((w) => w.word);
+  const group = questions205.filter((q) => q.group === 'Weather');
+  assert.ok(group.length >= 3);
+  const dictated = new Set(group.filter((q) => q.category === 'dictation').map((q) => q.expected_answer));
+  for (const word of vocab) {
+    assert.ok(dictated.has(word), `"${word}" is not a dictation item in the Weather group`);
+  }
+});

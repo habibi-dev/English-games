@@ -13,207 +13,255 @@
       "items": [
         {
           "id": "evolve-1-l02-01-tr-01",
-          "expected_answer": "What a great party!",
-          "translation": "چه مهمانی فوق‌العاده‌ای!",
-          "question": "چه مهمانی فوق‌العاده‌ای!",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "great = عالی؛ party = مهمانی (درس قبل)"
+          "expected_answer": "He's my son.",
+          "accepted_answers": [
+            "He is my son."
+          ],
+          "translation": "او پسر من است.",
+          "question": "او پسر من است.",
+          "explanation": "بعد از He از is استفاده کن.",
+          "hint": "son = پسر",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-tr-02",
-          "expected_answer": "Are your children here?",
-          "translation": "آیا فرزندانت اینجا هستند؟",
-          "question": "آیا فرزندانت اینجا هستند؟",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "children = فرزندان؛ سؤال با Are شروع می‌شود.",
+          "expected_answer": "She's my daughter.",
           "accepted_answers": [
-            "Are your children here?"
+            "She is my daughter."
           ],
+          "translation": "او دختر من است.",
+          "question": "او دختر من است.",
+          "explanation": "بعد از She از is استفاده کن.",
+          "hint": "daughter = دختر",
           "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-tr-03",
-          "expected_answer": "Yes, they are.",
-          "translation": "بله، هستند.",
-          "question": "بله، هستند.",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "ساختار سؤال یا جملهٔ خبری با فعل بودن را در نظر بگیر."
+          "expected_answer": "He's eight.",
+          "accepted_answers": [
+            "He is eight."
+          ],
+          "translation": "او هشت ساله است.",
+          "question": "او هشت ساله است.",
+          "explanation": "برای گفتن سن از is استفاده می‌کنیم، نه has.",
+          "hint": "ساختار: فاعل + is + عدد"
         },
         {
           "id": "evolve-1-l02-01-tr-04",
-          "expected_answer": "He's my son.",
-          "translation": "او پسر من است.",
-          "question": "او پسر من است.",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "son = پسر",
+          "expected_answer": "She's ten.",
           "accepted_answers": [
-            "He is my son."
+            "She is ten."
           ],
-          "group": "Family"
+          "translation": "او ده ساله است.",
+          "question": "او ده ساله است.",
+          "explanation": "برای گفتن سن از is استفاده می‌کنیم.",
+          "hint": "ساختار: فاعل + is + عدد"
         },
         {
           "id": "evolve-1-l02-01-tr-05",
-          "expected_answer": "He's eight.",
-          "translation": "او هشت ساله است.",
-          "question": "او هشت ساله است.",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "ساختار سؤال یا جملهٔ خبری با فعل بودن را در نظر بگیر.",
-          "accepted_answers": [
-            "He is eight."
-          ]
+          "expected_answer": "Are your children here?",
+          "translation": "آیا فرزندانت اینجا هستند؟",
+          "question": "آیا فرزندانت اینجا هستند؟",
+          "explanation": "در سؤال، Are قبل از فاعل می‌آید.",
+          "hint": "children = فرزندان؛ سؤال بله/خیر با Are",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-tr-06",
-          "expected_answer": "She's my daughter.",
-          "translation": "او دختر من است.",
-          "question": "او دختر من است.",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "daughter = دختر",
-          "accepted_answers": [
-            "She is my daughter."
-          ],
-          "group": "Family"
+          "expected_answer": "Is he your husband?",
+          "translation": "آیا او شوهر توست؟",
+          "question": "آیا او شوهر توست؟",
+          "explanation": "با he از Is در ابتدای سؤال استفاده کن.",
+          "hint": "سؤال بله/خیر با Is"
         },
         {
           "id": "evolve-1-l02-01-tr-07",
-          "expected_answer": "She's ten.",
-          "translation": "او ده ساله است.",
-          "question": "او ده ساله است.",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "ساختار سؤال یا جملهٔ خبری با فعل بودن را در نظر بگیر.",
-          "accepted_answers": [
-            "She is ten."
-          ]
-        },
-        {
-          "id": "evolve-1-l02-01-tr-08",
-          "expected_answer": "Is he your husband?",
-          "translation": "آیا او شوهر تو است؟",
-          "question": "آیا او شوهر تو است؟",
-          "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "ساختار سؤال یا جملهٔ خبری با فعل بودن را در نظر بگیر."
-        },
-        {
-          "id": "evolve-1-l02-01-tr-09",
-          "expected_answer": "He's my brother Marcus.",
-          "translation": "او برادرم مارکوس است.",
-          "question": "او برادرم مارکوس است.",
-          "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "brother = برادر",
-          "accepted_answers": [
-            "He is my brother Marcus."
-          ],
-          "group": "Family"
-        },
-        {
-          "id": "evolve-1-l02-01-tr-10",
-          "expected_answer": "My husband isn't here.",
-          "translation": "شوهرم اینجا نیست.",
-          "question": "شوهرم اینجا نیست.",
-          "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "ساختار منفی با isn't",
-          "accepted_answers": [
-            "My husband is not here."
-          ]
-        },
-        {
-          "id": "evolve-1-l02-01-tr-11",
           "expected_answer": "Are your parents here?",
           "translation": "آیا والدینت اینجا هستند؟",
           "question": "آیا والدینت اینجا هستند؟",
-          "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
+          "explanation": "parents جمع است؛ با Are سؤال بساز.",
           "hint": "parents = والدین",
           "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-tr-12",
-          "expected_answer": "Here's my grandmother.",
-          "translation": "این هم مادربزرگ من.",
-          "question": "این هم مادربزرگ من.",
+          "id": "evolve-1-l02-01-tr-08",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "grandmother = مادربزرگ",
+          "expected_answer": "They are my parents.",
+          "translation": "آن‌ها والدین من هستند.",
+          "question": "آن‌ها والدین من هستند.",
+          "explanation": "بعد از They از are استفاده کن.",
+          "hint": "parents = والدین",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-tr-09",
+          "time_limit": 60,
+          "expected_answer": "This is my sister.",
+          "translation": "این خواهر من است.",
+          "question": "این خواهر من است.",
+          "explanation": "برای معرفی با This is شروع کن.",
+          "hint": "sister = خواهر؛ ساختار This is",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-tr-10",
+          "time_limit": 60,
+          "expected_answer": "This is my father.",
+          "translation": "این پدر من است.",
+          "question": "این پدر من است.",
+          "explanation": "برای معرفی با This is شروع کن.",
+          "hint": "father = پدر",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-tr-11",
+          "time_limit": 60,
+          "expected_answer": "Yes, they are.",
+          "translation": "بله، هستند.",
+          "question": "بله، هستند.",
+          "explanation": "در پاسخ کوتاه، فاعل و فعل بودن را بیاور.",
+          "hint": "پاسخ کوتاه مثبت با they are"
+        },
+        {
+          "id": "evolve-1-l02-01-tr-12",
+          "time_limit": 60,
+          "expected_answer": "No, he isn't.",
           "accepted_answers": [
-            "Here is my grandmother."
+            "No, he is not."
+          ],
+          "translation": "نه، نیست.",
+          "question": "نه، نیست.",
+          "explanation": "در پاسخ کوتاه منفی، isn't یا is not می‌آید.",
+          "hint": "پاسخ کوتاه منفی"
+        },
+        {
+          "id": "evolve-1-l02-01-tr-13",
+          "time_limit": 60,
+          "expected_answer": "They are both here.",
+          "translation": "هر دوی آن‌ها اینجا هستند.",
+          "question": "هر دوی آن‌ها اینجا هستند.",
+          "explanation": "both برای اشاره به دو نفر با هم است.",
+          "hint": "both = هر دو"
+        },
+        {
+          "id": "evolve-1-l02-01-tr-14",
+          "time_limit": 60,
+          "expected_answer": "I was at home.",
+          "translation": "من خانه بودم.",
+          "question": "من خانه بودم.",
+          "explanation": "در گذشته با I از was استفاده می‌کنیم.",
+          "hint": "گذشتهٔ be: was"
+        },
+        {
+          "id": "evolve-1-l02-01-tr-15",
+          "time_limit": 60,
+          "expected_answer": "They were friends.",
+          "translation": "آن‌ها دوست بودند.",
+          "question": "آن‌ها دوست بودند.",
+          "explanation": "در گذشته با they از were استفاده می‌کنیم.",
+          "hint": "گذشتهٔ be: were"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-01-word-translation",
+      "type": "word_translation",
+      "title": "ترجمه با کلمات فارسی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-01-wt-01",
+          "time_limit": 60,
+          "expected_answer": "She's my daughter.",
+          "accepted_answers": [
+            "She is my daughter."
+          ],
+          "translation": "او دختر من است.",
+          "hint": "daughter = دختر",
+          "word_bank": [
+            "او",
+            "دختر",
+            "من",
+            "است"
           ],
           "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-tr-13",
-          "expected_answer": "Nice to meet you.",
-          "translation": "از آشنایی با شما خوشبختم.",
-          "question": "از آشنایی با شما خوشبختم.",
+          "id": "evolve-1-l02-01-wt-02",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "ساختار سؤال یا جملهٔ خبری با فعل بودن را در نظر بگیر."
+          "expected_answer": "He is my brother.",
+          "translation": "او برادر من است.",
+          "hint": "brother = برادر",
+          "word_bank": [
+            "او",
+            "برادر",
+            "من",
+            "است"
+          ],
+          "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-tr-14",
-          "expected_answer": "Are you both Elizabeth?",
-          "translation": "آیا هر دوی شما الیزابت هستید؟",
-          "question": "آیا هر دوی شما الیزابت هستید؟",
+          "id": "evolve-1-l02-01-wt-03",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "both = هر دو"
-        },
+          "expected_answer": "They are my parents.",
+          "translation": "آن‌ها والدین من هستند.",
+          "hint": "parents = والدین",
+          "word_bank": [
+            "آن‌ها",
+            "والدین",
+            "من",
+            "هستند"
+          ],
+          "group": "Family"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-01-voice",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
         {
-          "id": "evolve-1-l02-01-tr-15",
-          "expected_answer": "Yes, we are.",
-          "translation": "بله، همین‌طور است.",
-          "question": "بله، همین‌طور است.",
+          "id": "evolve-1-l02-01-vt-01",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "ساختار سؤال یا جملهٔ خبری با فعل بودن را در نظر بگیر."
-        },
-        {
-          "id": "evolve-1-l02-01-tr-16",
-          "expected_answer": "Is your mother at home?",
-          "translation": "آیا مادرت در خانه است؟",
-          "question": "آیا مادرت در خانه است؟",
-          "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "at home = در خانه",
+          "expected_answer": "He's my son.",
           "accepted_answers": [
-            "Is your mother at home?"
-          ]
+            "He is my son."
+          ],
+          "translation": "او پسر من است.",
+          "question": "او پسر من است.",
+          "explanation": "بعد از He از is استفاده کن.",
+          "hint": "son = پسر",
+          "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-tr-17",
-          "expected_answer": "They were tired.",
-          "translation": "آن‌ها خسته بودند.",
-          "question": "آن‌ها خسته بودند.",
+          "id": "evolve-1-l02-01-vt-02",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "was/were برای گذشتهٔ فعل بودن"
+          "expected_answer": "Are your children here?",
+          "translation": "آیا فرزندانت اینجا هستند؟",
+          "question": "آیا فرزندانت اینجا هستند؟",
+          "explanation": "سؤال بله/خیر با Are.",
+          "hint": "children = فرزندان",
+          "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-tr-18",
-          "expected_answer": "She was born in 1999.",
-          "translation": "او در سال ۱۹۹۹ متولد شد.",
-          "question": "او در سال ۱۹۹۹ متولد شد.",
+          "id": "evolve-1-l02-01-vt-03",
           "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "born = متولد شده"
-        },
-        {
-          "id": "evolve-1-l02-01-tr-19",
-          "expected_answer": "How old are you?",
-          "translation": "چند سال داری؟",
-          "question": "چند سال داری؟",
-          "time_limit": 60,
-          "explanation": "به ترتیب کلمات و فعل بودن توجه کن.",
-          "hint": "how old = چند ساله"
+          "expected_answer": "Nice to meet you, too.",
+          "translation": "من هم از آشنایی با شما خوشوقتم.",
+          "question": "من هم از آشنایی با شما خوشوقتم.",
+          "explanation": "پاسخ رایج به Nice to meet you.",
+          "hint": "عبارت آشنایی؛ too در پایان"
         }
       ]
     },
@@ -226,69 +274,71 @@
       "items": [
         {
           "id": "evolve-1-l02-01-sb-01",
+          "time_limit": 60,
+          "expected_answer": "This is my sister.",
+          "translation": "این خواهر من است.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "ترتیب: This is + my + اسم.",
+          "hint": "sister = خواهر؛ ساختار This is",
+          "word_bank": [
+            "This",
+            "is",
+            "my",
+            "sister"
+          ],
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-sb-02",
+          "time_limit": 60,
+          "expected_answer": "They are my parents.",
+          "translation": "آن‌ها والدین من هستند.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "بعد از They از are استفاده کن.",
+          "hint": "parents = والدین",
+          "word_bank": [
+            "They",
+            "are",
+            "my",
+            "parents"
+          ],
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-sb-03",
+          "time_limit": 60,
           "expected_answer": "Are your children here?",
           "translation": "آیا فرزندانت اینجا هستند؟",
-          "question": "کلمات را به ترتیب درست مرتب کن و جمله بساز.",
-          "hint": "سؤال با Are شروع می‌شود.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "Are را اول بگذار.",
+          "hint": "سؤال بله/خیر",
           "word_bank": [
             "Are",
             "your",
             "children",
             "here?"
           ],
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "در سؤال، فعل بودن قبل از فاعل می‌آید."
-        },
-        {
-          "id": "evolve-1-l02-01-sb-02",
-          "expected_answer": "He's my son.",
-          "translation": "او پسر من است.",
-          "question": "کلمات را به ترتیب درست مرتب کن و جمله بساز.",
-          "hint": "فاعل و فعل را کنار هم بگذار.",
-          "word_bank": [
-            "He's",
-            "my",
-            "son."
-          ],
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "جملهٔ خبری: فاعل + فعل بودن + بقیه."
-        },
-        {
-          "id": "evolve-1-l02-01-sb-03",
-          "expected_answer": "Is he your husband?",
-          "translation": "آیا او شوهر تو است؟",
-          "question": "کلمات را به ترتیب درست مرتب کن و جمله بساز.",
-          "hint": "سؤال با Is شروع می‌شود.",
-          "word_bank": [
-            "Is",
-            "he",
-            "your",
-            "husband?"
-          ],
-          "time_limit": 60,
-          "explanation": "برای سؤال بله/خیر، is را قبل از he می‌آوریم."
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-sb-04",
-          "expected_answer": "How old are you?",
-          "translation": "چند سال داری؟",
-          "question": "کلمات را به ترتیب درست مرتب کن و جمله بساز.",
-          "hint": "how old = چند ساله",
-          "word_bank": [
-            "How",
-            "old",
-            "are",
-            "you?"
-          ],
           "time_limit": 60,
-          "explanation": "سؤال WH: how old + are + you"
+          "expected_answer": "I was at home.",
+          "translation": "من خانه بودم.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "با I در گذشته was می‌آید.",
+          "hint": "گذشتهٔ be",
+          "word_bank": [
+            "I",
+            "was",
+            "at",
+            "home"
+          ]
         }
       ]
     },
     {
-      "id": "evolve-1-l02-01-grammar-correction",
+      "id": "evolve-1-l02-01-correction",
       "type": "grammar_correction",
       "title": "اصلاح جمله",
       "presentation": "text",
@@ -296,1042 +346,906 @@
       "items": [
         {
           "id": "evolve-1-l02-01-gc-01",
-          "incorrect_sentence": "She are my daughter.",
-          "expected_answer": "She's my daughter.",
-          "accepted_answers": [
-            "She is my daughter."
-          ],
-          "translation": "او دختر من است.",
-          "question": "جملهٔ اشتباه را اصلاح کن.",
-          "hint": "بعد از She فعل is می‌آید.",
           "time_limit": 60,
-          "explanation": "She با is قرار می‌گیرد، نه are."
+          "expected_answer": "He is my son.",
+          "translation": "او پسر من است.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "بعد از He از is استفاده می‌شود، نه are.",
+          "hint": "فعل بعد از He",
+          "incorrect_sentence": "He are my son."
         },
         {
           "id": "evolve-1-l02-01-gc-02",
-          "incorrect_sentence": "They was tired.",
-          "expected_answer": "They were tired.",
-          "translation": "آن‌ها خسته بودند.",
-          "question": "جملهٔ اشتباه را اصلاح کن.",
-          "hint": "they با were در گذشته می‌آید.",
           "time_limit": 60,
-          "explanation": "با they در گذشته were می‌آید، نه was."
+          "expected_answer": "Are your parents here?",
+          "translation": "آیا والدینت اینجا هستند؟",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "parents جمع است؛ سؤال با Are می‌آید.",
+          "hint": "parents جمع است",
+          "incorrect_sentence": "Is your parents here?",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-gc-03",
-          "incorrect_sentence": "Is your children here?",
-          "expected_answer": "Are your children here?",
-          "translation": "آیا فرزندانت اینجا هستند؟",
-          "question": "جملهٔ اشتباه را اصلاح کن.",
-          "hint": "children جمع است.",
           "time_limit": 60,
-          "explanation": "children جمع است، پس Are می‌آید.",
-          "group": "Family"
+          "expected_answer": "They were friends.",
+          "translation": "آن‌ها دوست بودند.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "با they در گذشته were می‌آید، نه was.",
+          "hint": "گذشتهٔ be با they",
+          "incorrect_sentence": "They was friends."
         }
       ]
     },
     {
-      "id": "evolve-1-l02-01-pnq",
+      "id": "evolve-1-l02-01-negative",
       "type": "positive_negative_question",
-      "title": "منفی و سؤالی کردن",
+      "title": "منفی و سؤال",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
           "id": "evolve-1-l02-01-neg-01",
-          "operation": "negative",
-          "question": "جمله را منفی کن: He's my son.",
-          "expected_answer": "He isn't my son.",
-          "accepted_answers": [
-            "He is not my son."
-          ],
-          "translation": "او پسر من نیست.",
-          "hint": "not را بعد از is بگذار.",
           "time_limit": 60,
-          "explanation": "منفی: isn't یا is not",
-          "group": "Family"
+          "operation": "negative",
+          "expected_answer": "No, he isn't.",
+          "accepted_answers": [
+            "No, he is not."
+          ],
+          "prompt_sentence": "Is he your husband?",
+          "translation": "نه، نیست.",
+          "question": "به این سؤال پاسخ کوتاه منفی بده.",
+          "explanation": "پاسخ کوتاه منفی با he: No, he isn’t.",
+          "hint": "پاسخ کوتاه منفی"
+        },
+        {
+          "id": "evolve-1-l02-01-neg-02",
+          "time_limit": 60,
+          "operation": "negative",
+          "expected_answer": "No, they aren't.",
+          "accepted_answers": [
+            "No, they are not."
+          ],
+          "prompt_sentence": "Are they here?",
+          "translation": "نه، نیستند.",
+          "question": "به این سؤال پاسخ کوتاه منفی بده.",
+          "explanation": "پاسخ کوتاه منفی با they.",
+          "hint": "پاسخ کوتاه منفی با they"
         },
         {
           "id": "evolve-1-l02-01-q-01",
-          "operation": "question",
-          "question": "جمله را سؤالی کن: He is your husband.",
-          "expected_answer": "Is he your husband?",
-          "translation": "آیا او شوهر تو است؟",
-          "hint": "Is را قبل از he بیاور.",
           "time_limit": 60,
-          "explanation": "فعل بودن را به ابتدای جمله منتقل کن."
+          "operation": "question",
+          "expected_answer": "Is he your husband?",
+          "prompt_sentence": "He is your husband.",
+          "translation": "آیا او شوهر توست؟",
+          "question": "این جمله را به سؤال بله/خیر تبدیل کن.",
+          "explanation": "Is را قبل از he بیاور.",
+          "hint": "فعل بودن را اول بگذار"
         },
         {
           "id": "evolve-1-l02-01-q-02",
-          "operation": "question",
-          "question": "جمله را سؤالی کن: Your parents are here.",
-          "expected_answer": "Are your parents here?",
-          "translation": "آیا والدینت اینجا هستند؟",
-          "hint": "parents جمع است.",
           "time_limit": 60,
-          "explanation": "Are قبل از فاعل می‌آید.",
+          "operation": "question",
+          "expected_answer": "Are your children here?",
+          "prompt_sentence": "Your children are here.",
+          "translation": "آیا فرزندانت اینجا هستند؟",
+          "question": "این جمله را به سؤال بله/خیر تبدیل کن.",
+          "explanation": "Are را اول بیاور.",
+          "hint": "سؤال بله/خیر با Are",
           "group": "Family"
         }
       ]
     },
     {
-      "id": "evolve-1-l02-01-choice",
+      "id": "evolve-1-l02-01-mc",
       "type": "multiple_choice",
-      "title": "سؤالات چندگزینه‌ای",
+      "title": "چندگزینه‌ای",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
           "id": "evolve-1-l02-01-mc-01",
-          "question": "کدام جمله درست است؟",
-          "expected_answer": "Are your children here?",
-          "translation": "آیا فرزندانت اینجا هستند؟",
-          "hint": "children با are می‌آید.",
-          "options": [
-            "Is your children here?",
-            "Are your children here?",
-            "Are your child here?"
-          ],
           "time_limit": 60,
-          "explanation": "children جمع است.",
+          "expected_answer": "children",
+          "question": "جمع child کدام است؟",
+          "translation": "فرزندان",
+          "explanation": "جمع child بی‌قاعده است: children.",
+          "hint": "جمع بی‌قاعده",
+          "options": [
+            "childs",
+            "children",
+            "childes",
+            "childen"
+          ],
           "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-mc-02",
-          "question": "پاسخ کوتاه منفی درست کدام است؟ (Is he your husband?)",
-          "expected_answer": "No, he isn't.",
-          "accepted_answers": [
-            "No, he is not."
-          ],
-          "translation": "نه، نیست.",
-          "hint": "در پاسخ منفی از isn't استفاده کن.",
-          "options": [
-            "No, he isn't.",
-            "No, he are not.",
-            "No, he don't."
-          ],
           "time_limit": 60,
-          "explanation": "he با isn't"
-        },
-        {
-          "id": "evolve-1-l02-01-mc-03",
-          "question": "جمع کلمه child چیست؟",
-          "expected_answer": "children",
-          "translation": "فرزندان",
-          "hint": "جمع نامنظم",
+          "expected_answer": "are",
+          "question": "They ___ my parents.",
+          "translation": "آن‌ها والدین من هستند.",
+          "explanation": "بعد از They از are استفاده می‌کنیم.",
+          "hint": "فاعل They",
           "options": [
-            "childs",
-            "children",
-            "childes"
+            "am",
+            "is",
+            "are",
+            "was"
           ],
-          "time_limit": 60,
-          "explanation": "child → children",
           "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-mc-04",
-          "question": "عدد ۱۳ کدام است؟",
-          "expected_answer": "thirteen",
-          "translation": "سیزده",
-          "hint": "با -teen برای ۱۳ تا ۱۹",
-          "options": [
-            "thirty",
-            "thirteen",
-            "three"
-          ],
+          "id": "evolve-1-l02-01-mc-03",
           "time_limit": 60,
-          "explanation": "13 = thirteen؛ 30 = thirty",
-          "group": "Numbers"
+          "expected_answer": "was",
+          "question": "I ___ at home.",
+          "translation": "من خانه بودم.",
+          "explanation": "در گذشته با I از was می‌آید.",
+          "hint": "گذشتهٔ be",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "was"
+          ]
+        },
+        {
+          "id": "evolve-1-l02-01-mc-04",
+          "time_limit": 60,
+          "expected_answer": "were",
+          "question": "They ___ friends.",
+          "translation": "آن‌ها دوست بودند.",
+          "explanation": "در گذشته با they از were می‌آید.",
+          "hint": "گذشتهٔ be با they",
+          "options": [
+            "was",
+            "were",
+            "is",
+            "am"
+          ]
+        },
+        {
+          "id": "evolve-1-l02-01-mc-05",
+          "time_limit": 60,
+          "expected_answer": "dad",
+          "question": "شکل غیررسمی father کدام است؟",
+          "translation": "بابا",
+          "explanation": "dad شکل خودمانی father است.",
+          "hint": "رسمی و غیررسمی خانواده",
+          "options": [
+            "mom",
+            "dad",
+            "son",
+            "uncle"
+          ],
+          "group": "Family"
         }
       ]
     },
     {
       "id": "evolve-1-l02-01-vocabulary",
       "type": "vocabulary",
-      "title": "مترادف، متضاد و جمع",
+      "title": "مترادف و متضاد",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l02-01-voc-syn-01",
+          "id": "evolve-1-l02-01-voc-01",
+          "time_limit": 60,
+          "question": "Synonym: father",
+          "expected_answer": "dad",
+          "translation": "پدر",
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "father = پدر",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-voc-02",
+          "time_limit": 60,
           "question": "Synonym: dad",
           "expected_answer": "father",
-          "translation": "پدر",
-          "hint": "معنی dad را در نظر بگیر",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "dad و father در این درس نزدیک به هم‌معنی‌اند."
+          "translation": "بابا",
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "dad = بابا",
+          "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-voc-syn-02",
-          "question": "Synonym: grandpa",
-          "expected_answer": "grandfather",
+          "id": "evolve-1-l02-01-voc-03",
+          "time_limit": 60,
+          "question": "Synonym: grandfather",
+          "expected_answer": "grandpa",
           "translation": "پدربزرگ",
-          "hint": "معنی grandpa را در نظر بگیر",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "grandpa و grandfather در این درس نزدیک به هم‌معنی‌اند."
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "grandfather = پدربزرگ",
+          "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-voc-syn-03",
-          "question": "Synonym: grandma",
-          "expected_answer": "grandmother",
+          "id": "evolve-1-l02-01-voc-04",
+          "time_limit": 60,
+          "question": "Synonym: grandmother",
+          "expected_answer": "grandma",
           "translation": "مادربزرگ",
-          "hint": "معنی grandma را در نظر بگیر",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "grandma و grandmother در این درس نزدیک به هم‌معنی‌اند."
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "grandmother = مادربزرگ",
+          "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-voc-syn-04",
-          "question": "Synonym: kid",
-          "expected_answer": "child",
-          "translation": "فرزند",
-          "hint": "معنی kid را در نظر بگیر",
-          "group": "Family",
+          "id": "evolve-1-l02-01-voc-05",
           "time_limit": 60,
-          "explanation": "kid و child در این درس نزدیک به هم‌معنی‌اند."
+          "question": "Synonym: child",
+          "expected_answer": "kid",
+          "translation": "کودک",
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "child = کودک",
+          "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-voc-opp-01",
-          "question": "Opposite: formal",
-          "expected_answer": "informal",
-          "translation": "غیررسمی",
-          "hint": "متضاد واژه را انتخاب کن",
+          "id": "evolve-1-l02-01-voc-06",
           "time_limit": 60,
-          "explanation": "formal ↔ informal"
-        },
-        {
-          "id": "evolve-1-l02-01-voc-opp-02",
-          "question": "Opposite: dead",
-          "expected_answer": "alive",
-          "translation": "زنده",
-          "hint": "متضاد واژه را انتخاب کن",
-          "time_limit": 60,
-          "explanation": "dead ↔ alive"
-        },
-        {
-          "id": "evolve-1-l02-01-voc-opp-03",
-          "question": "Opposite: singular",
-          "expected_answer": "plural",
-          "translation": "جمع",
-          "hint": "متضاد واژه را انتخاب کن",
-          "time_limit": 60,
-          "explanation": "singular ↔ plural"
-        },
-        {
-          "id": "evolve-1-l02-01-voc-pl-01",
-          "question": "Plural: child",
-          "expected_answer": "children",
+          "question": "Synonym: children",
+          "expected_answer": "kids",
           "translation": "فرزندان",
-          "hint": "شکل جمع نامنظم یا با s",
-          "time_limit": 60,
-          "explanation": "child → children",
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "children = فرزندان",
           "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-voc-pl-02",
-          "question": "Plural: man",
-          "expected_answer": "men",
-          "translation": "مردان",
-          "hint": "شکل جمع نامنظم یا با s",
+          "id": "evolve-1-l02-01-voc-07",
           "time_limit": 60,
-          "explanation": "man → men"
-        },
-        {
-          "id": "evolve-1-l02-01-voc-pl-03",
-          "question": "Plural: woman",
-          "expected_answer": "women",
-          "translation": "زن‌ها",
-          "hint": "شکل جمع نامنظم یا با s",
-          "time_limit": 60,
-          "explanation": "woman → women"
-        },
-        {
-          "id": "evolve-1-l02-01-voc-pl-04",
-          "question": "Plural: foot",
-          "expected_answer": "feet",
-          "translation": "پاها",
-          "hint": "شکل جمع نامنظم یا با s",
-          "time_limit": 60,
-          "explanation": "foot → feet"
-        },
-        {
-          "id": "evolve-1-l02-01-voc-pl-05",
-          "question": "Plural: tooth",
-          "expected_answer": "teeth",
-          "translation": "دندان‌ها",
-          "hint": "شکل جمع نامنظم یا با s",
-          "time_limit": 60,
-          "explanation": "tooth → teeth"
-        },
-        {
-          "id": "evolve-1-l02-01-voc-pl-06",
-          "question": "Plural: mouse",
-          "expected_answer": "mice",
-          "translation": "موش‌ها",
-          "hint": "شکل جمع نامنظم یا با s",
-          "time_limit": 60,
-          "explanation": "mouse → mice"
-        },
-        {
-          "id": "evolve-1-l02-01-voc-pl-07",
-          "question": "Plural: goose",
-          "expected_answer": "geese",
-          "translation": "غازها",
-          "hint": "شکل جمع نامنظم یا با s",
-          "time_limit": 60,
-          "explanation": "goose → geese"
-        },
-        {
-          "id": "evolve-1-l02-01-voc-pl-08",
-          "question": "Plural: brother",
-          "expected_answer": "brothers",
-          "translation": "brothers",
-          "hint": "شکل جمع نامنظم یا با s",
-          "time_limit": 60,
-          "explanation": "brother → brothers",
+          "question": "Opposite: brother",
+          "expected_answer": "sister",
+          "translation": "برادر",
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "brother = برادر",
           "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-voc-pl-09",
-          "question": "Plural: sister",
-          "expected_answer": "sisters",
-          "translation": "sisters",
-          "hint": "شکل جمع نامنظم یا با s",
+          "id": "evolve-1-l02-01-voc-08",
           "time_limit": 60,
-          "explanation": "sister → sisters",
+          "question": "Opposite: son",
+          "expected_answer": "daughter",
+          "translation": "پسر",
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "son = پسر",
           "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-voc-pl-10",
-          "question": "Plural: cousin",
-          "expected_answer": "cousins",
-          "translation": "cousins",
-          "hint": "شکل جمع نامنظم یا با s",
+          "id": "evolve-1-l02-01-voc-09",
           "time_limit": 60,
-          "explanation": "cousin → cousins",
+          "question": "Opposite: man",
+          "expected_answer": "woman",
+          "translation": "مرد",
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "man = مرد",
           "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-voc-10",
+          "time_limit": 60,
+          "question": "Opposite: child",
+          "expected_answer": "adult",
+          "translation": "کودک",
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "child = کودک",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-voc-11",
+          "time_limit": 60,
+          "question": "Opposite: children",
+          "expected_answer": "adults",
+          "translation": "فرزندان",
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "children = فرزندان",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-voc-12",
+          "time_limit": 60,
+          "question": "Synonym: parents",
+          "expected_answer": "mom and dad",
+          "accepted_answers": [
+            "mother and father"
+          ],
+          "translation": "والدین",
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "parents = والدین",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-voc-13",
+          "time_limit": 60,
+          "question": "Synonym: relatives",
+          "expected_answer": "family",
+          "translation": "خویشاوندان",
+          "explanation": "معنی نزدیک یا متضاد را بنویس.",
+          "hint": "relatives = خویشاوندان"
         }
       ]
     },
     {
       "id": "evolve-1-l02-01-dictation",
       "type": "dictation",
-      "title": "املای واژه‌ها و اعداد",
+      "title": "دیکته",
       "presentation": "audio",
       "difficulty": "easy",
       "items": [
         {
           "id": "evolve-1-l02-01-dic-f-01",
-          "expected_answer": "family tree",
-          "translation": "شجره‌نامه خانوادگی",
-          "question": "family tree",
-          "hint": "شجره‌نامه خانوادگی",
-          "presentation": "audio",
-          "group": "Family",
           "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "expected_answer": "family tree",
+          "translation": "شجره‌نامه، درخت خانوادگی",
+          "question": "family tree",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "شجره‌نامه، درخت خانوادگی",
+          "presentation": "audio",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-dic-f-02",
-          "expected_answer": "parent",
-          "translation": "والد",
-          "question": "parent",
-          "hint": "والد",
-          "presentation": "audio",
-          "group": "Family",
           "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "expected_answer": "parent",
+          "translation": "پدر یا مادر",
+          "question": "parent",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پدر یا مادر",
+          "presentation": "audio",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-dic-f-03",
-          "expected_answer": "parents",
-          "translation": "والدین",
-          "question": "parents",
-          "hint": "والدین",
-          "presentation": "audio",
-          "group": "Family",
           "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "expected_answer": "parents",
+          "translation": "پدر و مادر، والدین",
+          "question": "parents",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پدر و مادر، والدین",
+          "presentation": "audio",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-dic-f-04",
+          "time_limit": 60,
           "expected_answer": "father",
           "translation": "پدر",
           "question": "father",
+          "explanation": "واژه را با املای درست بنویس.",
           "hint": "پدر",
           "presentation": "audio",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-dic-f-05",
-          "expected_answer": "dad",
-          "translation": "بابا",
-          "question": "dad",
-          "hint": "بابا",
-          "presentation": "audio",
-          "group": "Family",
           "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "expected_answer": "dad",
+          "translation": "بابا، پدر (غیررسمی)",
+          "question": "dad",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بابا، پدر (غیررسمی)",
+          "presentation": "audio",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-dic-f-06",
-          "expected_answer": "son",
-          "translation": "پسر",
-          "question": "son",
-          "hint": "پسر",
-          "presentation": "audio",
-          "group": "Family",
           "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-f-07",
-          "expected_answer": "daughter",
-          "translation": "دختر",
-          "question": "daughter",
-          "hint": "دختر",
-          "presentation": "audio",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-f-08",
-          "expected_answer": "child",
-          "translation": "فرزند",
-          "question": "child",
-          "hint": "فرزند",
-          "presentation": "audio",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-f-09",
-          "expected_answer": "children",
-          "translation": "فرزندان",
-          "question": "children",
-          "hint": "فرزندان",
-          "presentation": "audio",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-f-10",
-          "expected_answer": "kid",
-          "translation": "بچه",
-          "question": "kid",
-          "hint": "بچه",
-          "presentation": "audio",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-f-11",
-          "expected_answer": "kids",
-          "translation": "بچه‌ها",
-          "question": "kids",
-          "hint": "بچه‌ها",
-          "presentation": "audio",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-f-12",
-          "expected_answer": "brother",
-          "translation": "برادر",
-          "question": "brother",
-          "hint": "برادر",
-          "presentation": "audio",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-f-13",
-          "expected_answer": "sister",
-          "translation": "خواهر",
-          "question": "sister",
-          "hint": "خواهر",
-          "presentation": "audio",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-f-14",
-          "expected_answer": "siblings",
-          "translation": "خواهر و برادرها",
-          "question": "siblings",
-          "hint": "خواهر و برادرها",
-          "presentation": "audio",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-f-15",
           "expected_answer": "grandfather",
           "translation": "پدربزرگ",
           "question": "grandfather",
+          "explanation": "واژه را با املای درست بنویس.",
           "hint": "پدربزرگ",
           "presentation": "audio",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-dic-f-16",
+          "id": "evolve-1-l02-01-dic-f-07",
+          "time_limit": 60,
+          "expected_answer": "grandpa",
+          "translation": "پدربزرگ (غیررسمی)",
+          "question": "grandpa",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پدربزرگ (غیررسمی)",
+          "presentation": "audio",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-08",
+          "time_limit": 60,
           "expected_answer": "grandmother",
           "translation": "مادربزرگ",
           "question": "grandmother",
+          "explanation": "واژه را با املای درست بنویس.",
           "hint": "مادربزرگ",
           "presentation": "audio",
-          "group": "Family",
-          "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "group": "Family"
         },
         {
-          "id": "evolve-1-l02-01-dic-f-17",
+          "id": "evolve-1-l02-01-dic-f-09",
+          "time_limit": 60,
+          "expected_answer": "grandma",
+          "translation": "مامان‌بزرگ (غیررسمی)",
+          "question": "grandma",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مامان‌بزرگ (غیررسمی)",
+          "presentation": "audio",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-10",
+          "time_limit": 60,
           "expected_answer": "grandparents",
           "translation": "پدربزرگ و مادربزرگ",
           "question": "grandparents",
+          "explanation": "واژه را با املای درست بنویس.",
           "hint": "پدربزرگ و مادربزرگ",
           "presentation": "audio",
-          "group": "Family",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-11",
           "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "expected_answer": "brother",
+          "translation": "برادر",
+          "question": "brother",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "برادر",
+          "presentation": "audio",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-12",
+          "time_limit": 60,
+          "expected_answer": "sister",
+          "translation": "خواهر",
+          "question": "sister",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "خواهر",
+          "presentation": "audio",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-13",
+          "time_limit": 60,
+          "expected_answer": "son",
+          "translation": "پسر؛ فرزند پسر",
+          "question": "son",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پسر؛ فرزند پسر",
+          "presentation": "audio",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-14",
+          "time_limit": 60,
+          "expected_answer": "daughter",
+          "translation": "دختر؛ فرزند دختر",
+          "question": "daughter",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دختر؛ فرزند دختر",
+          "presentation": "audio",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-15",
+          "time_limit": 60,
+          "expected_answer": "child",
+          "translation": "کودک، فرزند",
+          "question": "child",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "کودک، فرزند",
+          "presentation": "audio",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-16",
+          "time_limit": 60,
+          "expected_answer": "children",
+          "translation": "کودکان، فرزندان",
+          "question": "children",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "کودکان، فرزندان",
+          "presentation": "audio",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-17",
+          "time_limit": 60,
+          "expected_answer": "kid",
+          "translation": "بچه (غیررسمی)",
+          "question": "kid",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بچه (غیررسمی)",
+          "presentation": "audio",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-dic-f-18",
-          "expected_answer": "grandpa",
-          "translation": "پدربزرگ (خودمانی)",
-          "question": "grandpa",
-          "hint": "پدربزرگ (خودمانی)",
-          "presentation": "audio",
-          "group": "Family",
           "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "expected_answer": "kids",
+          "translation": "بچه‌ها (غیررسمی)",
+          "question": "kids",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بچه‌ها (غیررسمی)",
+          "presentation": "audio",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-dic-f-19",
-          "expected_answer": "grandma",
-          "translation": "مادربزرگ (خودمانی)",
-          "question": "grandma",
-          "hint": "مادربزرگ (خودمانی)",
-          "presentation": "audio",
-          "group": "Family",
           "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "expected_answer": "uncle",
+          "translation": "عمو یا دایی",
+          "question": "uncle",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "عمو یا دایی",
+          "presentation": "audio",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-dic-f-20",
-          "expected_answer": "uncle",
-          "translation": "عمو، دایی",
-          "question": "uncle",
-          "hint": "عمو، دایی",
-          "presentation": "audio",
-          "group": "Family",
           "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "expected_answer": "aunt",
+          "translation": "عمه یا خاله",
+          "question": "aunt",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "عمه یا خاله",
+          "presentation": "audio",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-dic-f-21",
-          "expected_answer": "aunt",
-          "translation": "عمه، خاله",
-          "question": "aunt",
-          "hint": "عمه، خاله",
-          "presentation": "audio",
-          "group": "Family",
           "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "expected_answer": "cousin",
+          "translation": "پسرعمو، دخترعمو، پسرخاله، دخترخاله",
+          "question": "cousin",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پسرعمو، دخترعمو، پسرخاله، دخترخاله",
+          "presentation": "audio",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-dic-f-22",
-          "expected_answer": "cousin",
-          "translation": "عموزاده، دایی‌زاده و ...",
-          "question": "cousin",
-          "hint": "عموزاده، دایی‌زاده و ...",
-          "presentation": "audio",
-          "group": "Family",
           "time_limit": 60,
-          "explanation": "به ترتیب حروف و شکل نوشتاری واژه توجه کن."
+          "expected_answer": "man",
+          "translation": "مرد",
+          "question": "man",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مرد",
+          "presentation": "audio",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-23",
+          "time_limit": 60,
+          "expected_answer": "woman",
+          "translation": "زن",
+          "question": "woman",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "زن",
+          "presentation": "audio",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-24",
+          "time_limit": 60,
+          "expected_answer": "adult",
+          "translation": "بزرگسال",
+          "question": "adult",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بزرگسال",
+          "presentation": "audio",
+          "group": "Family"
+        },
+        {
+          "id": "evolve-1-l02-01-dic-f-25",
+          "time_limit": 60,
+          "expected_answer": "adults",
+          "translation": "بزرگسالان",
+          "question": "adults",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بزرگسالان",
+          "presentation": "audio",
+          "group": "Family"
         },
         {
           "id": "evolve-1-l02-01-dic-n-01",
+          "time_limit": 60,
           "expected_answer": "eleven",
           "translation": "یازده",
           "question": "eleven",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "یازده",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-02",
+          "time_limit": 60,
           "expected_answer": "twelve",
           "translation": "دوازده",
           "question": "twelve",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "دوازده",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-03",
+          "time_limit": 60,
           "expected_answer": "thirteen",
           "translation": "سیزده",
           "question": "thirteen",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "سیزده",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-04",
+          "time_limit": 60,
           "expected_answer": "fourteen",
           "translation": "چهارده",
           "question": "fourteen",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "چهارده",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-05",
+          "time_limit": 60,
           "expected_answer": "fifteen",
           "translation": "پانزده",
           "question": "fifteen",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "پانزده",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-06",
+          "time_limit": 60,
           "expected_answer": "sixteen",
           "translation": "شانزده",
           "question": "sixteen",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "شانزده",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-07",
+          "time_limit": 60,
           "expected_answer": "seventeen",
           "translation": "هفده",
           "question": "seventeen",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "هفده",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-08",
+          "time_limit": 60,
           "expected_answer": "eighteen",
           "translation": "هجده",
           "question": "eighteen",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "هجده",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-09",
+          "time_limit": 60,
           "expected_answer": "nineteen",
           "translation": "نوزده",
           "question": "nineteen",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "نوزده",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-10",
+          "time_limit": 60,
           "expected_answer": "twenty",
           "translation": "بیست",
           "question": "twenty",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "بیست",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-11",
+          "time_limit": 60,
           "expected_answer": "twenty-one",
           "translation": "بیست‌ویک",
           "question": "twenty-one",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "بیست‌ویک",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-12",
+          "time_limit": 60,
           "expected_answer": "twenty-two",
           "translation": "بیست‌ودو",
           "question": "twenty-two",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "بیست‌ودو",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-n-13",
-          "expected_answer": "twenty-three",
-          "translation": "بیست‌وسه",
-          "question": "twenty-three",
-          "hint": "بیست‌وسه",
-          "presentation": "audio",
-          "group": "Numbers",
           "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-n-14",
           "expected_answer": "thirty",
           "translation": "سی",
           "question": "thirty",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "سی",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
-          "id": "evolve-1-l02-01-dic-n-15",
-          "expected_answer": "thirty-two",
-          "translation": "سی‌ودو",
-          "question": "thirty-two",
-          "hint": "سی‌ودو",
-          "presentation": "audio",
-          "group": "Numbers",
+          "id": "evolve-1-l02-01-dic-n-14",
           "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-n-16",
-          "expected_answer": "thirty-seven",
-          "translation": "سی‌وهفت",
-          "question": "thirty-seven",
-          "hint": "سی‌وهفت",
-          "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-n-17",
           "expected_answer": "forty",
           "translation": "چهل",
           "question": "forty",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "چهل",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
-          "id": "evolve-1-l02-01-dic-n-18",
-          "expected_answer": "forty-two",
-          "translation": "چهل‌ودو",
-          "question": "forty-two",
-          "hint": "چهل‌ودو",
-          "presentation": "audio",
-          "group": "Numbers",
+          "id": "evolve-1-l02-01-dic-n-15",
           "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-n-19",
           "expected_answer": "fifty",
           "translation": "پنجاه",
           "question": "fifty",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "پنجاه",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
-          "id": "evolve-1-l02-01-dic-n-20",
-          "expected_answer": "fifty-eight",
-          "translation": "پنجاه‌وهشت",
-          "question": "fifty-eight",
-          "hint": "پنجاه‌وهشت",
-          "presentation": "audio",
-          "group": "Numbers",
+          "id": "evolve-1-l02-01-dic-n-16",
           "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-n-21",
           "expected_answer": "sixty",
           "translation": "شصت",
           "question": "sixty",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "شصت",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
-          "id": "evolve-1-l02-01-dic-n-22",
-          "expected_answer": "sixty-one",
-          "translation": "شصت‌ویک",
-          "question": "sixty-one",
-          "hint": "شصت‌ویک",
-          "presentation": "audio",
-          "group": "Numbers",
+          "id": "evolve-1-l02-01-dic-n-17",
           "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-n-23",
-          "expected_answer": "sixty-four",
-          "translation": "شصت‌وچهار",
-          "question": "sixty-four",
-          "hint": "شصت‌وچهار",
-          "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-n-24",
           "expected_answer": "seventy",
           "translation": "هفتاد",
           "question": "seventy",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "هفتاد",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
-          "id": "evolve-1-l02-01-dic-n-25",
+          "id": "evolve-1-l02-01-dic-n-18",
+          "time_limit": 60,
           "expected_answer": "eighty",
           "translation": "هشتاد",
           "question": "eighty",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "هشتاد",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
-          "id": "evolve-1-l02-01-dic-n-26",
-          "expected_answer": "eighty-six",
-          "translation": "هشتاد‌وشش",
-          "question": "eighty-six",
-          "hint": "هشتاد‌وشش",
-          "presentation": "audio",
-          "group": "Numbers",
+          "id": "evolve-1-l02-01-dic-n-19",
           "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-n-27",
-          "expected_answer": "eighty-seven",
-          "translation": "هشتاد‌وهفت",
-          "question": "eighty-seven",
-          "hint": "هشتاد‌وهفت",
-          "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-n-28",
           "expected_answer": "ninety",
           "translation": "نود",
           "question": "ninety",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "نود",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
-          "id": "evolve-1-l02-01-dic-n-29",
+          "id": "evolve-1-l02-01-dic-n-20",
+          "time_limit": 60,
           "expected_answer": "one hundred",
           "translation": "صد",
           "question": "one hundred",
+          "explanation": "عدد را با املای درست بنویس.",
           "hint": "صد",
           "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "به تلفظ عدد و خط فاصله در اعداد مرکب توجه کن."
+          "group": "Numbers"
         },
         {
           "id": "evolve-1-l02-01-dic-o-01",
+          "time_limit": 60,
           "expected_answer": "both",
           "translation": "هر دو",
           "question": "both",
+          "explanation": "واژه را با املای درست بنویس.",
           "hint": "هر دو",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-01-dic-o-02",
-          "expected_answer": "birthday",
-          "translation": "تولد",
-          "question": "birthday",
-          "hint": "تولد",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "expected_answer": "family party",
+          "translation": "مهمانی خانوادگی",
+          "question": "family party",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مهمانی خانوادگی",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-01-dic-o-03",
-          "expected_answer": "formal",
-          "translation": "رسمی",
-          "question": "formal",
-          "hint": "رسمی",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "expected_answer": "Nice to meet you, too.",
+          "translation": "من هم از آشنایی با شما خوشوقتم.",
+          "question": "Nice to meet you, too.",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "من هم از آشنایی با شما خوشوقتم.",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-01-dic-o-04",
-          "expected_answer": "informal",
-          "translation": "غیررسمی",
-          "question": "informal",
-          "hint": "غیررسمی",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "expected_answer": "dog",
+          "translation": "سگ",
+          "question": "dog",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سگ",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-01-dic-o-05",
-          "expected_answer": "singular",
-          "translation": "مفرد",
-          "question": "singular",
-          "hint": "مفرد",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "expected_answer": "happy",
+          "translation": "خوشحال",
+          "question": "happy",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "خوشحال",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-01-dic-o-06",
-          "expected_answer": "plural",
-          "translation": "جمع",
-          "question": "plural",
-          "hint": "جمع",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "expected_answer": "cold",
+          "translation": "سرد",
+          "question": "cold",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سرد",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-01-dic-o-07",
-          "expected_answer": "describe",
-          "translation": "توصیف کردن",
-          "question": "describe",
-          "hint": "توصیف کردن",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "expected_answer": "right",
+          "translation": "درست؛ حق با کسی بودن",
+          "question": "right",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "درست؛ حق با کسی بودن",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-01-dic-o-08",
-          "expected_answer": "compare",
-          "translation": "مقایسه کردن",
-          "question": "compare",
-          "hint": "مقایسه کردن",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-o-09",
-          "expected_answer": "born",
-          "translation": "متولد شده",
-          "question": "born",
-          "hint": "متولد شده",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-o-10",
-          "expected_answer": "pass away",
-          "translation": "فوت کردن (مؤدبانه)",
-          "question": "pass away",
-          "hint": "فوت کردن (مؤدبانه)",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-o-11",
-          "expected_answer": "tired",
-          "translation": "خسته",
-          "question": "tired",
-          "hint": "خسته",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-o-12",
-          "expected_answer": "angry",
-          "translation": "عصبانی",
-          "question": "angry",
-          "hint": "عصبانی",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-o-13",
-          "expected_answer": "hungry",
-          "translation": "گرسنه",
-          "question": "hungry",
-          "hint": "گرسنه",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-o-14",
-          "expected_answer": "dead",
-          "translation": "مرده",
-          "question": "dead",
-          "hint": "مرده",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-01-dic-o-15",
-          "expected_answer": "alive",
-          "translation": "زنده",
-          "question": "alive",
-          "hint": "زنده",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "expected_answer": "relatives",
+          "translation": "خویشاوندان",
+          "question": "relatives",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "خویشاوندان",
+          "presentation": "audio"
         }
       ]
     }
@@ -1341,19 +1255,19 @@
       {
         "word": "family tree",
         "ipa": "/ˈfæməli triː/",
-        "meaning": "شجره‌نامه خانوادگی",
+        "meaning": "شجره‌نامه، درخت خانوادگی",
         "category": "Family"
       },
       {
         "word": "parent",
         "ipa": "/ˈperənt/",
-        "meaning": "والد",
+        "meaning": "پدر یا مادر",
         "category": "Family"
       },
       {
         "word": "parents",
         "ipa": "/ˈperənts/",
-        "meaning": "والدین",
+        "meaning": "پدر و مادر، والدین",
         "category": "Family"
       },
       {
@@ -1365,43 +1279,37 @@
       {
         "word": "dad",
         "ipa": "/dæd/",
-        "meaning": "بابا",
+        "meaning": "بابا، پدر (غیررسمی)",
         "category": "Family"
       },
       {
-        "word": "son",
-        "ipa": "/sʌn/",
-        "meaning": "پسر",
+        "word": "grandfather",
+        "ipa": "/ˈɡrænˌfɑːðər/",
+        "meaning": "پدربزرگ",
         "category": "Family"
       },
       {
-        "word": "daughter",
-        "ipa": "/ˈdɔːtər/",
-        "meaning": "دختر",
+        "word": "grandpa",
+        "ipa": "/ˈɡrænˌpɑː/",
+        "meaning": "پدربزرگ (غیررسمی)",
         "category": "Family"
       },
       {
-        "word": "child",
-        "ipa": "/tʃaɪld/",
-        "meaning": "فرزند",
+        "word": "grandmother",
+        "ipa": "/ˈɡrænˌmʌðər/",
+        "meaning": "مادربزرگ",
         "category": "Family"
       },
       {
-        "word": "children",
-        "ipa": "/ˈtʃɪldrən/",
-        "meaning": "فرزندان",
+        "word": "grandma",
+        "ipa": "/ˈɡrænˌmɑː/",
+        "meaning": "مامان‌بزرگ (غیررسمی)",
         "category": "Family"
       },
       {
-        "word": "kid",
-        "ipa": "/kɪd/",
-        "meaning": "بچه",
-        "category": "Family"
-      },
-      {
-        "word": "kids",
-        "ipa": "/kɪdz/",
-        "meaning": "بچه‌ها",
+        "word": "grandparents",
+        "ipa": "/ˈɡrænˌperənts/",
+        "meaning": "پدربزرگ و مادربزرگ",
         "category": "Family"
       },
       {
@@ -1417,57 +1325,81 @@
         "category": "Family"
       },
       {
-        "word": "siblings",
-        "ipa": "/ˈsɪblɪŋz/",
-        "meaning": "خواهر و برادرها",
+        "word": "son",
+        "ipa": "/sʌn/",
+        "meaning": "پسر؛ فرزند پسر",
         "category": "Family"
       },
       {
-        "word": "grandfather",
-        "ipa": "/ˈɡrænˌfɑːðər/",
-        "meaning": "پدربزرگ",
+        "word": "daughter",
+        "ipa": "/ˈdɔːtər/",
+        "meaning": "دختر؛ فرزند دختر",
         "category": "Family"
       },
       {
-        "word": "grandmother",
-        "ipa": "/ˈɡrænˌmʌðər/",
-        "meaning": "مادربزرگ",
+        "word": "child",
+        "ipa": "/tʃaɪld/",
+        "meaning": "کودک، فرزند",
         "category": "Family"
       },
       {
-        "word": "grandparents",
-        "ipa": "/ˈɡrænˌperənts/",
-        "meaning": "پدربزرگ و مادربزرگ",
+        "word": "children",
+        "ipa": "/ˈtʃɪldrən/",
+        "meaning": "کودکان، فرزندان",
         "category": "Family"
       },
       {
-        "word": "grandpa",
-        "ipa": "/ˈɡrænpɑː/",
-        "meaning": "پدربزرگ (خودمانی)",
+        "word": "kid",
+        "ipa": "/kɪd/",
+        "meaning": "بچه (غیررسمی)",
         "category": "Family"
       },
       {
-        "word": "grandma",
-        "ipa": "/ˈɡrænmɑː/",
-        "meaning": "مادربزرگ (خودمانی)",
+        "word": "kids",
+        "ipa": "/kɪdz/",
+        "meaning": "بچه‌ها (غیررسمی)",
         "category": "Family"
       },
       {
         "word": "uncle",
         "ipa": "/ˈʌŋkəl/",
-        "meaning": "عمو، دایی",
+        "meaning": "عمو یا دایی",
         "category": "Family"
       },
       {
         "word": "aunt",
         "ipa": "/ænt/",
-        "meaning": "عمه، خاله",
+        "meaning": "عمه یا خاله",
         "category": "Family"
       },
       {
         "word": "cousin",
         "ipa": "/ˈkʌzən/",
-        "meaning": "عموزاده، دایی‌زاده و ...",
+        "meaning": "پسرعمو، دخترعمو، پسرخاله، دخترخاله",
+        "category": "Family"
+      },
+      {
+        "word": "man",
+        "ipa": "/mæn/",
+        "meaning": "مرد",
+        "category": "Family"
+      },
+      {
+        "word": "woman",
+        "ipa": "/ˈwʊmən/",
+        "meaning": "زن",
+        "category": "Family"
+      },
+      {
+        "word": "adult",
+        "ipa": "/ˈædʌlt/",
+        "meaning": "بزرگسال",
+        "category": "Family"
+      },
+      {
+        "word": "adults",
+        "ipa": "/ˈædʌlts/",
+        "meaning": "بزرگسالان",
         "category": "Family"
       },
       {
@@ -1478,7 +1410,7 @@
       },
       {
         "word": "twelve",
-        "ipa": "/twɛlv/",
+        "ipa": "/twelv/",
         "meaning": "دوازده",
         "category": "Numbers"
       },
@@ -1502,7 +1434,7 @@
       },
       {
         "word": "sixteen",
-        "ipa": "/ˌsɪksˈtiːn/",
+        "ipa": "/ˌsɪkˈstiːn/",
         "meaning": "شانزده",
         "category": "Numbers"
       },
@@ -1543,27 +1475,9 @@
         "category": "Numbers"
       },
       {
-        "word": "twenty-three",
-        "ipa": "/ˌtwenti ˈθriː/",
-        "meaning": "بیست‌وسه",
-        "category": "Numbers"
-      },
-      {
         "word": "thirty",
         "ipa": "/ˈθɝːti/",
         "meaning": "سی",
-        "category": "Numbers"
-      },
-      {
-        "word": "thirty-two",
-        "ipa": "/ˌθɝːti ˈtuː/",
-        "meaning": "سی‌ودو",
-        "category": "Numbers"
-      },
-      {
-        "word": "thirty-seven",
-        "ipa": "/ˌθɝːti ˈsevən/",
-        "meaning": "سی‌وهفت",
         "category": "Numbers"
       },
       {
@@ -1573,39 +1487,15 @@
         "category": "Numbers"
       },
       {
-        "word": "forty-two",
-        "ipa": "/ˌfɔːrti ˈtuː/",
-        "meaning": "چهل‌ودو",
-        "category": "Numbers"
-      },
-      {
         "word": "fifty",
         "ipa": "/ˈfɪfti/",
         "meaning": "پنجاه",
         "category": "Numbers"
       },
       {
-        "word": "fifty-eight",
-        "ipa": "/ˌfɪfti ˈeɪt/",
-        "meaning": "پنجاه‌وهشت",
-        "category": "Numbers"
-      },
-      {
         "word": "sixty",
         "ipa": "/ˈsɪksti/",
         "meaning": "شصت",
-        "category": "Numbers"
-      },
-      {
-        "word": "sixty-one",
-        "ipa": "/ˌsɪksti ˈwʌn/",
-        "meaning": "شصت‌ویک",
-        "category": "Numbers"
-      },
-      {
-        "word": "sixty-four",
-        "ipa": "/ˌsɪksti ˈfɔːr/",
-        "meaning": "شصت‌وچهار",
         "category": "Numbers"
       },
       {
@@ -1618,18 +1508,6 @@
         "word": "eighty",
         "ipa": "/ˈeɪti/",
         "meaning": "هشتاد",
-        "category": "Numbers"
-      },
-      {
-        "word": "eighty-six",
-        "ipa": "/ˌeɪti ˈsɪks/",
-        "meaning": "هشتاد‌وشش",
-        "category": "Numbers"
-      },
-      {
-        "word": "eighty-seven",
-        "ipa": "/ˌeɪti ˈsevən/",
-        "meaning": "هشتاد‌وهفت",
         "category": "Numbers"
       },
       {
@@ -1650,245 +1528,129 @@
         "meaning": "هر دو"
       },
       {
-        "word": "age",
-        "ipa": "/eɪdʒ/",
-        "meaning": "سن"
+        "word": "family party",
+        "ipa": "/ˈfæməli ˈpɑːrti/",
+        "meaning": "مهمانی خانوادگی"
       },
       {
-        "word": "birthday",
-        "ipa": "/ˈbɝːθdeɪ/",
-        "meaning": "تولد"
+        "word": "Nice to meet you, too.",
+        "ipa": "/naɪs tə miːt juː tuː/",
+        "meaning": "من هم از آشنایی با شما خوشوقتم."
       },
       {
-        "word": "formal",
-        "ipa": "/ˈfɔːrməl/",
-        "meaning": "رسمی"
+        "word": "dog",
+        "ipa": "/dɔːɡ/",
+        "meaning": "سگ"
       },
       {
-        "word": "informal",
-        "ipa": "/ɪnˈfɔːrməl/",
-        "meaning": "غیررسمی"
+        "word": "happy",
+        "ipa": "/ˈhæpi/",
+        "meaning": "خوشحال"
       },
       {
-        "word": "singular",
-        "ipa": "/ˈsɪŋɡjələr/",
-        "meaning": "مفرد"
+        "word": "cold",
+        "ipa": "/koʊld/",
+        "meaning": "سرد"
       },
       {
-        "word": "plural",
-        "ipa": "/ˈplʊrəl/",
-        "meaning": "جمع"
+        "word": "right",
+        "ipa": "/raɪt/",
+        "meaning": "درست؛ حق با کسی بودن"
       },
       {
-        "word": "describe",
-        "ipa": "/dɪˈskraɪb/",
-        "meaning": "توصیف کردن"
-      },
-      {
-        "word": "compare",
-        "ipa": "/kəmˈper/",
-        "meaning": "مقایسه کردن"
-      },
-      {
-        "word": "explain",
-        "ipa": "/ɪkˈspleɪn/",
-        "meaning": "توضیح دادن"
-      },
-      {
-        "word": "born",
-        "ipa": "/bɔːrn/",
-        "meaning": "متولد شده"
-      },
-      {
-        "word": "pass away",
-        "ipa": "/ˌpæs əˈweɪ/",
-        "meaning": "فوت کردن (مؤدبانه)"
-      },
-      {
-        "word": "tired",
-        "ipa": "/ˈtaɪərd/",
-        "meaning": "خسته"
-      },
-      {
-        "word": "angry",
-        "ipa": "/ˈæŋɡri/",
-        "meaning": "عصبانی"
-      },
-      {
-        "word": "hungry",
-        "ipa": "/ˈhʌŋɡri/",
-        "meaning": "گرسنه"
-      },
-      {
-        "word": "dead",
-        "ipa": "/ded/",
-        "meaning": "مرده"
-      },
-      {
-        "word": "alive",
-        "ipa": "/əˈlaɪv/",
-        "meaning": "زنده"
-      },
-      {
-        "word": "at home",
-        "ipa": "/æt hoʊm/",
-        "meaning": "در خانه"
-      },
-      {
-        "word": "at work",
-        "ipa": "/æt wɝːk/",
-        "meaning": "سر کار"
-      },
-      {
-        "word": "how old",
-        "ipa": "/haʊ oʊld/",
-        "meaning": "چند ساله"
-      },
-      {
-        "word": "man",
-        "ipa": "/mæn/",
-        "meaning": "مرد"
-      },
-      {
-        "word": "woman",
-        "ipa": "/ˈwʊmən/",
-        "meaning": "زن"
-      },
-      {
-        "word": "women",
-        "ipa": "/ˈwɪmɪn/",
-        "meaning": "زن‌ها"
-      },
-      {
-        "word": "foot",
-        "ipa": "/fʊt/",
-        "meaning": "پا"
-      },
-      {
-        "word": "feet",
-        "ipa": "/fiːt/",
-        "meaning": "پاها"
-      },
-      {
-        "word": "tooth",
-        "ipa": "/tuːθ/",
-        "meaning": "دندان"
-      },
-      {
-        "word": "teeth",
-        "ipa": "/tiːθ/",
-        "meaning": "دندان‌ها"
-      },
-      {
-        "word": "mouse",
-        "ipa": "/maʊs/",
-        "meaning": "موش"
-      },
-      {
-        "word": "mice",
-        "ipa": "/maɪs/",
-        "meaning": "موش‌ها"
-      },
-      {
-        "word": "goose",
-        "ipa": "/ɡuːs/",
-        "meaning": "غاز"
-      },
-      {
-        "word": "geese",
-        "ipa": "/ɡiːs/",
-        "meaning": "غازها"
-      },
-      {
-        "word": "men",
-        "ipa": "/men/",
-        "meaning": "مردان"
+        "word": "relatives",
+        "ipa": "/ˈrelətɪvz/",
+        "meaning": "خویشاوندان"
       }
     ],
     "sentences": [
       {
-        "en": "What a great party!",
-        "fa": "چه مهمانی فوق‌العاده‌ای!"
-      },
-      {
-        "en": "Are your children here?",
-        "fa": "آیا فرزندانت اینجا هستند؟"
-      },
-      {
-        "en": "Yes, they are.",
-        "fa": "بله، هستند."
+        "en": "He is my son.",
+        "fa": "او پسر من است."
       },
       {
         "en": "He's my son.",
         "fa": "او پسر من است."
       },
       {
-        "en": "He's eight.",
-        "fa": "او هشت ساله است."
+        "en": "She is my daughter.",
+        "fa": "او دختر من است."
       },
       {
         "en": "She's my daughter.",
         "fa": "او دختر من است."
       },
       {
+        "en": "He's eight.",
+        "fa": "او هشت ساله است."
+      },
+      {
         "en": "She's ten.",
         "fa": "او ده ساله است."
       },
       {
+        "en": "They are my parents.",
+        "fa": "آن‌ها والدین من هستند."
+      },
+      {
+        "en": "They are here.",
+        "fa": "آن‌ها اینجا هستند."
+      },
+      {
+        "en": "They are both here.",
+        "fa": "هر دوی آن‌ها اینجا هستند."
+      },
+      {
+        "en": "You are my friend.",
+        "fa": "تو دوست من هستی."
+      },
+      {
+        "en": "We are friends.",
+        "fa": "ما دوست هستیم."
+      },
+      {
+        "en": "It is my dog.",
+        "fa": "آن سگ من است."
+      },
+      {
+        "en": "This is my sister.",
+        "fa": "این خواهر من است."
+      },
+      {
+        "en": "This is my father.",
+        "fa": "این پدر من است."
+      },
+      {
+        "en": "This is my mother.",
+        "fa": "این مادر من است."
+      },
+      {
+        "en": "He is my brother.",
+        "fa": "او برادر من است."
+      },
+      {
+        "en": "She is my sister.",
+        "fa": "او خواهر من است."
+      },
+      {
+        "en": "Are your children here?",
+        "fa": "آیا فرزندانت اینجا هستند؟"
+      },
+      {
         "en": "Is he your husband?",
-        "fa": "آیا او شوهر تو است؟"
-      },
-      {
-        "en": "He's my brother Marcus.",
-        "fa": "او برادرم مارکوس است."
-      },
-      {
-        "en": "My husband isn't here.",
-        "fa": "شوهرم اینجا نیست."
+        "fa": "آیا او شوهر توست؟"
       },
       {
         "en": "Are your parents here?",
         "fa": "آیا والدینت اینجا هستند؟"
       },
       {
-        "en": "Here's my grandmother.",
-        "fa": "این هم مادربزرگ من."
+        "en": "Yes, they are.",
+        "fa": "بله، هستند."
       },
       {
-        "en": "Nice to meet you.",
-        "fa": "از آشنایی با شما خوشبختم."
-      },
-      {
-        "en": "Are you both Elizabeth?",
-        "fa": "آیا هر دوی شما الیزابت هستید؟"
-      },
-      {
-        "en": "Yes, we are.",
-        "fa": "بله، همین‌طور است."
-      },
-      {
-        "en": "Is your mother at home?",
-        "fa": "آیا مادرت در خانه است؟"
-      },
-      {
-        "en": "They were tired.",
-        "fa": "آن‌ها خسته بودند."
-      },
-      {
-        "en": "She was born in 1999.",
-        "fa": "او در سال ۱۹۹۹ متولد شد."
-      },
-      {
-        "en": "How old are you?",
-        "fa": "چند سال داری؟"
-      },
-      {
-        "en": "Where is your mother?",
-        "fa": "مادرت کجاست؟"
-      },
-      {
-        "en": "Who is your brother?",
-        "fa": "برادرت کیست؟"
+        "en": "No, they aren't.",
+        "fa": "نه، نیستند."
       },
       {
         "en": "Yes, he is.",
@@ -1899,34 +1661,84 @@
         "fa": "نه، نیست."
       },
       {
-        "en": "Yes, she is.",
-        "fa": "بله، هست."
-      },
-      {
-        "en": "No, she isn't.",
-        "fa": "نه، نیست."
-      },
-      {
-        "en": "No, they aren't.",
-        "fa": "نه، نیستند."
+        "en": "Yes, I am.",
+        "fa": "بله، هستم."
       },
       {
         "en": "No, I'm not.",
         "fa": "نه، نیستم."
+      },
+      {
+        "en": "Nice to meet you.",
+        "fa": "از آشنایی با شما خوشوقتم."
+      },
+      {
+        "en": "Nice to meet you, too.",
+        "fa": "من هم از آشنایی با شما خوشوقتم."
+      },
+      {
+        "en": "I was at home.",
+        "fa": "من خانه بودم."
+      },
+      {
+        "en": "He was happy.",
+        "fa": "او خوشحال بود."
+      },
+      {
+        "en": "She was here.",
+        "fa": "او اینجا بود."
+      },
+      {
+        "en": "It was cold.",
+        "fa": "هوا سرد بود."
+      },
+      {
+        "en": "You were right.",
+        "fa": "حق با تو بود."
+      },
+      {
+        "en": "We were at school.",
+        "fa": "ما مدرسه بودیم."
+      },
+      {
+        "en": "They were friends.",
+        "fa": "آن‌ها دوست بودند."
+      },
+      {
+        "en": "This is my grandmother.",
+        "fa": "این مادربزرگ من است."
       }
     ],
     "grammar": [
       {
         "title": "جملهٔ خبری با am / is / are",
-        "explanation": "برای گفتن وضعیت یا هویت، بعد از فاعل از am (برای I)، is (برای he/she/it) و are (برای you/we/they) استفاده می‌کنیم.",
+        "explanation": "بعد از فاعل، از am برای I، از is برای he/she/it و از are برای you/we/they استفاده می‌کنیم تا هویت یا وضعیت را بگوییم.",
         "examples": [
           {
-            "en": "He's my son.",
+            "en": "He is my son.",
             "fa": "او پسر من است."
           },
           {
-            "en": "She's my daughter.",
+            "en": "She is my daughter.",
             "fa": "او دختر من است."
+          },
+          {
+            "en": "They are my parents.",
+            "fa": "آن‌ها والدین من هستند."
+          }
+        ]
+      },
+      {
+        "title": "سؤال بله / خیر با am / is / are",
+        "explanation": "برای ساخت سؤال، فعل بودن را قبل از فاعل می‌آوریم: Am / Is / Are + فاعل + …؟",
+        "examples": [
+          {
+            "en": "Are your children here?",
+            "fa": "آیا فرزندانت اینجا هستند؟"
+          },
+          {
+            "en": "Is he your husband?",
+            "fa": "آیا او شوهر توست؟"
           },
           {
             "en": "Are your parents here?",
@@ -1935,26 +1747,8 @@
         ]
       },
       {
-        "title": "سؤال بله / خیر با am / is / are",
-        "explanation": "برای سؤال، فعل بودن را قبل از فاعل می‌آوریم و در پایان علامت سؤال می‌گذاریم.",
-        "examples": [
-          {
-            "en": "Are your children here?",
-            "fa": "آیا فرزندانت اینجا هستند؟"
-          },
-          {
-            "en": "Is he your husband?",
-            "fa": "آیا او شوهر تو است؟"
-          },
-          {
-            "en": "Is your mother at home?",
-            "fa": "آیا مادرت در خانه است؟"
-          }
-        ]
-      },
-      {
         "title": "پاسخ کوتاه",
-        "explanation": "در پاسخ کوتاه، همان فعل بودن را تکرار می‌کنیم؛ در جواب منفی از not یا شکل مخفف آن استفاده می‌کنیم.",
+        "explanation": "بعد از Yes یا No معمولاً فاعل و فعل بودن را تکرار می‌کنیم؛ فقط Yes یا No کافی نیست.",
         "examples": [
           {
             "en": "Yes, they are.",
@@ -1971,34 +1765,38 @@
         ]
       },
       {
-        "title": "گذشتهٔ فعل بودن: was / were",
-        "explanation": "برای زمان گذشته به‌جای am/is/are از was (اکثر ضمایر مفرد) و were (you و جمع) استفاده می‌شود.",
+        "title": "This is …",
+        "explanation": "با This is + اسم مفرد کسی یا چیزی را معرفی می‌کنیم.",
         "examples": [
           {
-            "en": "She was born in 1999.",
-            "fa": "او در سال ۱۹۹۹ متولد شد."
+            "en": "This is my sister.",
+            "fa": "این خواهر من است."
           },
           {
-            "en": "They were tired.",
-            "fa": "آن‌ها خسته بودند."
+            "en": "This is my father.",
+            "fa": "این پدر من است."
+          },
+          {
+            "en": "This is my mother.",
+            "fa": "این مادر من است."
           }
         ]
       },
       {
-        "title": "سؤالات WH با فعل بودن",
-        "explanation": "کلمهٔ پرسشی (مثل who، where، how old) ابتدای جمله می‌آید و بعد am/is/are و فاعل قرار می‌گیرد.",
+        "title": "گذشتهٔ فعل بودن: was / were",
+        "explanation": "در گذشته، به‌جای am/is از was و به‌جای are از were استفاده می‌کنیم. I/he/she/it با was می‌آیند و you/we/they با were.",
         "examples": [
           {
-            "en": "How old are you?",
-            "fa": "چند سال داری؟"
+            "en": "I was at home.",
+            "fa": "من خانه بودم."
           },
           {
-            "en": "Where is your mother?",
-            "fa": "مادرت کجاست؟"
+            "en": "He was happy.",
+            "fa": "او خوشحال بود."
           },
           {
-            "en": "Who is your brother?",
-            "fa": "برادرت کیست؟"
+            "en": "They were friends.",
+            "fa": "آن‌ها دوست بودند."
           }
         ]
       }
@@ -2007,10 +1805,6 @@
       {
         "title": "مکالمه: مهمانی خانوادگی",
         "lines": [
-          {
-            "en": "What a great party!",
-            "fa": "چه مهمانی فوق‌العاده‌ای!"
-          },
           {
             "en": "Are your children here?",
             "fa": "آیا فرزندانت اینجا هستند؟"
@@ -2037,35 +1831,27 @@
           },
           {
             "en": "Is he your husband?",
-            "fa": "آیا او شوهر تو است؟"
+            "fa": "آیا او شوهر توست؟"
           },
           {
-            "en": "He's my brother Marcus.",
-            "fa": "او برادرم مارکوس است."
-          },
-          {
-            "en": "My husband isn't here.",
-            "fa": "شوهرم اینجا نیست."
+            "en": "He is my brother.",
+            "fa": "او برادر من است."
           },
           {
             "en": "Are your parents here?",
             "fa": "آیا والدینت اینجا هستند؟"
           },
           {
-            "en": "Here's my grandmother.",
-            "fa": "این هم مادربزرگ من."
+            "en": "This is my grandmother.",
+            "fa": "این مادربزرگ من است."
           },
           {
             "en": "Nice to meet you.",
-            "fa": "از آشنایی با شما خوشبختم."
+            "fa": "از آشنایی با شما خوشوقتم."
           },
           {
-            "en": "Are you both Elizabeth?",
-            "fa": "آیا هر دوی شما الیزابت هستید؟"
-          },
-          {
-            "en": "Yes, we are.",
-            "fa": "بله، همین‌طور است."
+            "en": "Nice to meet you, too.",
+            "fa": "من هم از آشنایی با شما خوشوقتم."
           }
         ]
       }

@@ -1,0 +1,1315 @@
+{
+  "schema_version": "2.0",
+  "book": "evolve-1",
+  "lesson": "lesson-02-03",
+  "title": "Lesson 2.3 – When Is Your Birthday?",
+  "exercises": [
+    {
+      "id": "evolve-1-l02-03-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-03-tr-01",
+          "time_limit": 60,
+          "expected_answer": "How old are you?",
+          "translation": "چند سالته؟",
+          "question": "چند سالته؟",
+          "explanation": "How old + are + you",
+          "hint": "پرسیدن سن"
+        },
+        {
+          "id": "evolve-1-l02-03-tr-02",
+          "time_limit": 60,
+          "expected_answer": "How old is he?",
+          "translation": "او چند سال دارد؟",
+          "question": "او چند سال دارد؟",
+          "explanation": "با he از is استفاده کن.",
+          "hint": "How old + is + he"
+        },
+        {
+          "id": "evolve-1-l02-03-tr-03",
+          "time_limit": 60,
+          "expected_answer": "I'm 30 years old.",
+          "accepted_answers": [
+            "I am 30 years old."
+          ],
+          "translation": "من ۳۰ ساله‌ام.",
+          "question": "من ۳۰ ساله‌ام.",
+          "explanation": "عدد + years old",
+          "hint": "years old = ساله"
+        },
+        {
+          "id": "evolve-1-l02-03-tr-04",
+          "time_limit": 60,
+          "expected_answer": "When is your birthday?",
+          "translation": "تولدت چه زمانی است؟",
+          "question": "تولدت چه زمانی است؟",
+          "explanation": "When is + your birthday",
+          "hint": "birthday = تولد"
+        },
+        {
+          "id": "evolve-1-l02-03-tr-05",
+          "time_limit": 60,
+          "expected_answer": "My birthday is in February.",
+          "translation": "تولدم در ماه فوریه است.",
+          "question": "تولدم در ماه فوریه است.",
+          "explanation": "برای ماه از in استفاده کن.",
+          "hint": "in + ماه",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-tr-06",
+          "time_limit": 60,
+          "expected_answer": "It's in March.",
+          "accepted_answers": [
+            "It is in March."
+          ],
+          "translation": "در ماه مارس است.",
+          "question": "در ماه مارس است.",
+          "explanation": "in قبل از نام ماه.",
+          "hint": "in + March",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-tr-07",
+          "time_limit": 60,
+          "expected_answer": "It's on March 2nd.",
+          "accepted_answers": [
+            "It is on March 2nd."
+          ],
+          "translation": "در دوم مارس است.",
+          "question": "در دوم مارس است.",
+          "explanation": "برای تاریخ مشخص از on استفاده کن.",
+          "hint": "on + تاریخ",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-tr-08",
+          "time_limit": 60,
+          "expected_answer": "Happy birthday!",
+          "translation": "تولدت مبارک!",
+          "question": "تولدت مبارک!",
+          "explanation": "عبارت تبریک تولد.",
+          "hint": "birthday = تولد"
+        },
+        {
+          "id": "evolve-1-l02-03-tr-09",
+          "time_limit": 60,
+          "expected_answer": "He's three years old.",
+          "accepted_answers": [
+            "He is three years old."
+          ],
+          "translation": "او سه سال دارد.",
+          "question": "او سه سال دارد.",
+          "explanation": "is + عدد + years old",
+          "hint": "years old"
+        },
+        {
+          "id": "evolve-1-l02-03-tr-10",
+          "time_limit": 60,
+          "expected_answer": "No, sorry, twenty-one.",
+          "translation": "نه، ببخشید، بیست‌ویک.",
+          "question": "نه، ببخشید، بیست‌ویک.",
+          "explanation": "برای اصلاح اشتباه در مکالمه.",
+          "hint": "عبارت اصلاح اشتباه"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-03-word_translation",
+      "type": "word_translation",
+      "title": "ترجمه با کلمات فارسی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-03-wt-01",
+          "time_limit": 60,
+          "expected_answer": "When is your birthday?",
+          "translation": "تولدت چه زمانی است؟",
+          "hint": "birthday = تولد",
+          "word_bank": [
+            "تولدت",
+            "چه",
+            "زمانی",
+            "است"
+          ]
+        },
+        {
+          "id": "evolve-1-l02-03-wt-02",
+          "time_limit": 60,
+          "expected_answer": "My birthday is in March.",
+          "translation": "تولد من در ماه مارس است.",
+          "hint": "in + ماه",
+          "word_bank": [
+            "تولد",
+            "من",
+            "در",
+            "مارس",
+            "است"
+          ],
+          "group": "Months"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-03-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-03-vt-01",
+          "time_limit": 60,
+          "expected_answer": "How old are you?",
+          "translation": "چند سالته؟",
+          "question": "چند سالته؟",
+          "explanation": "پرسیدن سن.",
+          "hint": "How old"
+        },
+        {
+          "id": "evolve-1-l02-03-vt-02",
+          "time_limit": 60,
+          "expected_answer": "It's on March 2nd.",
+          "accepted_answers": [
+            "It is on March 2nd."
+          ],
+          "translation": "در دوم مارس است.",
+          "question": "در دوم مارس است.",
+          "explanation": "on برای تاریخ.",
+          "hint": "on + تاریخ",
+          "group": "Months"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-03-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-03-sb-01",
+          "time_limit": 60,
+          "expected_answer": "How old are you?",
+          "translation": "چند سالته؟",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "How old اول می‌آید.",
+          "hint": "پرسیدن سن",
+          "word_bank": [
+            "How",
+            "old",
+            "are",
+            "you?"
+          ]
+        },
+        {
+          "id": "evolve-1-l02-03-sb-02",
+          "time_limit": 60,
+          "expected_answer": "My birthday is in February.",
+          "translation": "تولدم در ماه فوریه است.",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "in قبل از ماه.",
+          "hint": "in + ماه",
+          "word_bank": [
+            "My",
+            "birthday",
+            "is",
+            "in",
+            "February"
+          ],
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-sb-03",
+          "time_limit": 60,
+          "expected_answer": "It's on March 2nd.",
+          "translation": "در دوم مارس است.",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "on قبل از تاریخ.",
+          "hint": "on + تاریخ",
+          "word_bank": [
+            "It's",
+            "on",
+            "March",
+            "2nd."
+          ],
+          "group": "Months"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-03-grammar_correction",
+      "type": "grammar_correction",
+      "title": "اصلاح جمله",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-03-gc-01",
+          "time_limit": 60,
+          "expected_answer": "It's in March.",
+          "accepted_answers": [
+            "It is in March."
+          ],
+          "translation": "در ماه مارس است.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "برای ماه از in استفاده می‌کنیم، نه on.",
+          "hint": "حرف اضافهٔ ماه",
+          "incorrect_sentence": "It's on March.",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-gc-02",
+          "time_limit": 60,
+          "expected_answer": "It's on March 2nd.",
+          "accepted_answers": [
+            "It is on March 2nd."
+          ],
+          "translation": "در دوم مارس است.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "برای تاریخ مشخص از on استفاده می‌کنیم.",
+          "hint": "حرف اضافهٔ تاریخ",
+          "incorrect_sentence": "It's in March 2nd.",
+          "group": "Months"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-03-positive_negative_question",
+      "type": "positive_negative_question",
+      "title": "منفی و سؤال",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-03-pn-01",
+          "time_limit": 60,
+          "operation": "question",
+          "expected_answer": "How old is he?",
+          "translation": "او چند سال دارد؟",
+          "question": "جمله را سؤالی کن: He is four.",
+          "explanation": "How old + is + he",
+          "hint": "پرسیدن سن"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-03-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-03-mc-01",
+          "time_limit": 60,
+          "expected_answer": "in",
+          "question": "My birthday is ___ February.",
+          "translation": "تولدم در فوریه است.",
+          "explanation": "برای ماه in می‌آید.",
+          "hint": "حرف اضافهٔ ماه",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-mc-02",
+          "time_limit": 60,
+          "expected_answer": "on",
+          "question": "It's ___ March 2nd.",
+          "translation": "در دوم مارس است.",
+          "explanation": "برای تاریخ on می‌آید.",
+          "hint": "حرف اضافهٔ تاریخ",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "by"
+          ],
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-mc-03",
+          "time_limit": 60,
+          "expected_answer": "first",
+          "question": "شکل ترتیبی 1 کدام است؟",
+          "translation": "اول",
+          "explanation": "1st = first",
+          "hint": "عدد ترتیبی",
+          "options": [
+            "one",
+            "first",
+            "oneth",
+            "once"
+          ],
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-mc-04",
+          "time_limit": 60,
+          "expected_answer": "twelfth",
+          "question": "شکل ترتیبی 12 کدام است؟",
+          "translation": "دوازدهم",
+          "explanation": "12th = twelfth با th",
+          "hint": "استثنای 12",
+          "options": [
+            "twelveth",
+            "twelfth",
+            "twelve",
+            "second"
+          ],
+          "group": "Ordinals"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-03-vocabulary",
+      "type": "vocabulary",
+      "title": "مترادف و متضاد",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-03-voc-01",
+          "time_limit": 60,
+          "question": "Synonym: birthday",
+          "expected_answer": "date of birth",
+          "translation": "روز تولد",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "birthday = روز تولد"
+        },
+        {
+          "id": "evolve-1-l02-03-voc-02",
+          "time_limit": 60,
+          "question": "Opposite: second",
+          "expected_answer": "first",
+          "translation": "دوم",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "second = دوم",
+          "group": "Ordinals"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-03-dictation",
+      "type": "dictation",
+      "title": "دیکته",
+      "presentation": "audio",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-03-dic-m-01",
+          "time_limit": 60,
+          "expected_answer": "January",
+          "translation": "ژانویه",
+          "question": "January",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ژانویه",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-m-02",
+          "time_limit": 60,
+          "expected_answer": "February",
+          "translation": "فوریه",
+          "question": "February",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "فوریه",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-m-03",
+          "time_limit": 60,
+          "expected_answer": "March",
+          "translation": "مارس",
+          "question": "March",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مارس",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-m-04",
+          "time_limit": 60,
+          "expected_answer": "April",
+          "translation": "آوریل",
+          "question": "April",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "آوریل",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-m-05",
+          "time_limit": 60,
+          "expected_answer": "May",
+          "translation": "مه",
+          "question": "May",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مه",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-m-06",
+          "time_limit": 60,
+          "expected_answer": "June",
+          "translation": "ژوئن",
+          "question": "June",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ژوئن",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-m-07",
+          "time_limit": 60,
+          "expected_answer": "July",
+          "translation": "ژوئیه",
+          "question": "July",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ژوئیه",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-m-08",
+          "time_limit": 60,
+          "expected_answer": "August",
+          "translation": "اوت",
+          "question": "August",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "اوت",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-m-09",
+          "time_limit": 60,
+          "expected_answer": "September",
+          "translation": "سپتامبر",
+          "question": "September",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سپتامبر",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-m-10",
+          "time_limit": 60,
+          "expected_answer": "October",
+          "translation": "اکتبر",
+          "question": "October",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "اکتبر",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-m-11",
+          "time_limit": 60,
+          "expected_answer": "November",
+          "translation": "نوامبر",
+          "question": "November",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "نوامبر",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-m-12",
+          "time_limit": 60,
+          "expected_answer": "December",
+          "translation": "دسامبر",
+          "question": "December",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دسامبر",
+          "presentation": "audio",
+          "group": "Months"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-01",
+          "time_limit": 60,
+          "expected_answer": "second",
+          "translation": "دوم",
+          "question": "second",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دوم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-02",
+          "time_limit": 60,
+          "expected_answer": "third",
+          "translation": "سوم",
+          "question": "third",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سوم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-03",
+          "time_limit": 60,
+          "expected_answer": "fourth",
+          "translation": "چهارم",
+          "question": "fourth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "چهارم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-04",
+          "time_limit": 60,
+          "expected_answer": "fifth",
+          "translation": "پنجم",
+          "question": "fifth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پنجم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-05",
+          "time_limit": 60,
+          "expected_answer": "sixth",
+          "translation": "ششم",
+          "question": "sixth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ششم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-06",
+          "time_limit": 60,
+          "expected_answer": "seventh",
+          "translation": "هفتم",
+          "question": "seventh",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "هفتم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-07",
+          "time_limit": 60,
+          "expected_answer": "eighth",
+          "translation": "هشتم",
+          "question": "eighth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "هشتم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-08",
+          "time_limit": 60,
+          "expected_answer": "ninth",
+          "translation": "نهم",
+          "question": "ninth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "نهم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-09",
+          "time_limit": 60,
+          "expected_answer": "tenth",
+          "translation": "دهم",
+          "question": "tenth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دهم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-10",
+          "time_limit": 60,
+          "expected_answer": "eleventh",
+          "translation": "یازدهم",
+          "question": "eleventh",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "یازدهم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-11",
+          "time_limit": 60,
+          "expected_answer": "twelfth",
+          "translation": "دوازدهم",
+          "question": "twelfth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دوازدهم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-12",
+          "time_limit": 60,
+          "expected_answer": "thirteenth",
+          "translation": "سیزدهم",
+          "question": "thirteenth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سیزدهم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-13",
+          "time_limit": 60,
+          "expected_answer": "fourteenth",
+          "translation": "چهاردهم",
+          "question": "fourteenth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "چهاردهم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-14",
+          "time_limit": 60,
+          "expected_answer": "fifteenth",
+          "translation": "پانزدهم",
+          "question": "fifteenth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پانزدهم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-15",
+          "time_limit": 60,
+          "expected_answer": "sixteenth",
+          "translation": "شانزدهم",
+          "question": "sixteenth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "شانزدهم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-16",
+          "time_limit": 60,
+          "expected_answer": "seventeenth",
+          "translation": "هفدهم",
+          "question": "seventeenth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "هفدهم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-17",
+          "time_limit": 60,
+          "expected_answer": "eighteenth",
+          "translation": "هجدهم",
+          "question": "eighteenth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "هجدهم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-18",
+          "time_limit": 60,
+          "expected_answer": "nineteenth",
+          "translation": "نوزدهم",
+          "question": "nineteenth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "نوزدهم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-19",
+          "time_limit": 60,
+          "expected_answer": "twentieth",
+          "translation": "بیستم",
+          "question": "twentieth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بیستم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-20",
+          "time_limit": 60,
+          "expected_answer": "twenty-first",
+          "translation": "بیست‌ویکم",
+          "question": "twenty-first",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بیست‌ویکم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-21",
+          "time_limit": 60,
+          "expected_answer": "twenty-second",
+          "translation": "بیست‌ودوم",
+          "question": "twenty-second",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بیست‌ودوم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-22",
+          "time_limit": 60,
+          "expected_answer": "thirtieth",
+          "translation": "سی‌ام",
+          "question": "thirtieth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سی‌ام",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-o-23",
+          "time_limit": 60,
+          "expected_answer": "thirty-first",
+          "translation": "سی‌ویکم",
+          "question": "thirty-first",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سی‌ویکم",
+          "presentation": "audio",
+          "group": "Ordinals"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-x-01",
+          "time_limit": 60,
+          "expected_answer": "birthday",
+          "translation": "روز تولد",
+          "question": "birthday",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "روز تولد",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-x-02",
+          "time_limit": 60,
+          "expected_answer": "birthday party",
+          "translation": "جشن تولد",
+          "question": "birthday party",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "جشن تولد",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-x-03",
+          "time_limit": 60,
+          "expected_answer": "age",
+          "translation": "سن",
+          "question": "age",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سن",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-x-04",
+          "time_limit": 60,
+          "expected_answer": "month",
+          "translation": "ماه",
+          "question": "month",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ماه",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-x-05",
+          "time_limit": 60,
+          "expected_answer": "date",
+          "translation": "تاریخ؛ روز مشخص از ماه",
+          "question": "date",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "تاریخ؛ روز مشخص از ماه",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-x-06",
+          "time_limit": 60,
+          "expected_answer": "mistake",
+          "translation": "اشتباه",
+          "question": "mistake",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "اشتباه",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-x-07",
+          "time_limit": 60,
+          "expected_answer": "years old",
+          "translation": "ساله",
+          "question": "years old",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ساله",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-03-dic-x-08",
+          "time_limit": 60,
+          "expected_answer": "date of birth",
+          "translation": "تاریخ تولد (رسمی‌تر)",
+          "question": "date of birth",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "تاریخ تولد (رسمی‌تر)",
+          "presentation": "audio"
+        }
+      ]
+    }
+  ],
+  "lesson_content": {
+    "vocabulary": [
+      {
+        "word": "January",
+        "ipa": "/ˈdʒænjuˌeri/",
+        "meaning": "ژانویه",
+        "category": "Months"
+      },
+      {
+        "word": "February",
+        "ipa": "/ˈfebruˌeri/",
+        "meaning": "فوریه",
+        "category": "Months"
+      },
+      {
+        "word": "March",
+        "ipa": "/mɑːrtʃ/",
+        "meaning": "مارس",
+        "category": "Months"
+      },
+      {
+        "word": "April",
+        "ipa": "/ˈeɪprəl/",
+        "meaning": "آوریل",
+        "category": "Months"
+      },
+      {
+        "word": "May",
+        "ipa": "/meɪ/",
+        "meaning": "مه",
+        "category": "Months"
+      },
+      {
+        "word": "June",
+        "ipa": "/dʒuːn/",
+        "meaning": "ژوئن",
+        "category": "Months"
+      },
+      {
+        "word": "July",
+        "ipa": "/dʒuˈlaɪ/",
+        "meaning": "ژوئیه",
+        "category": "Months"
+      },
+      {
+        "word": "August",
+        "ipa": "/ˈɔːɡəst/",
+        "meaning": "اوت",
+        "category": "Months"
+      },
+      {
+        "word": "September",
+        "ipa": "/sepˈtembər/",
+        "meaning": "سپتامبر",
+        "category": "Months"
+      },
+      {
+        "word": "October",
+        "ipa": "/ɑːkˈtoʊbər/",
+        "meaning": "اکتبر",
+        "category": "Months"
+      },
+      {
+        "word": "November",
+        "ipa": "/noʊˈvembər/",
+        "meaning": "نوامبر",
+        "category": "Months"
+      },
+      {
+        "word": "December",
+        "ipa": "/dɪˈsembər/",
+        "meaning": "دسامبر",
+        "category": "Months"
+      },
+      {
+        "word": "second",
+        "ipa": "/ˈsekənd/",
+        "meaning": "دوم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "third",
+        "ipa": "/θɝːd/",
+        "meaning": "سوم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "fourth",
+        "ipa": "/fɔːrθ/",
+        "meaning": "چهارم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "fifth",
+        "ipa": "/fɪfθ/",
+        "meaning": "پنجم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "sixth",
+        "ipa": "/sɪksθ/",
+        "meaning": "ششم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "seventh",
+        "ipa": "/ˈsevənθ/",
+        "meaning": "هفتم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "eighth",
+        "ipa": "/eɪtθ/",
+        "meaning": "هشتم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "ninth",
+        "ipa": "/naɪnθ/",
+        "meaning": "نهم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "tenth",
+        "ipa": "/tenθ/",
+        "meaning": "دهم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "eleventh",
+        "ipa": "/ɪˈlevənθ/",
+        "meaning": "یازدهم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "twelfth",
+        "ipa": "/twelfθ/",
+        "meaning": "دوازدهم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "thirteenth",
+        "ipa": "/ˌθɝːˈtiːnθ/",
+        "meaning": "سیزدهم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "fourteenth",
+        "ipa": "/ˌfɔːrˈtiːnθ/",
+        "meaning": "چهاردهم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "fifteenth",
+        "ipa": "/ˌfɪfˈtiːnθ/",
+        "meaning": "پانزدهم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "sixteenth",
+        "ipa": "/ˌsɪkˈstiːnθ/",
+        "meaning": "شانزدهم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "seventeenth",
+        "ipa": "/ˌsevənˈtiːnθ/",
+        "meaning": "هفدهم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "eighteenth",
+        "ipa": "/ˌeɪˈtiːnθ/",
+        "meaning": "هجدهم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "nineteenth",
+        "ipa": "/ˌnaɪnˈtiːnθ/",
+        "meaning": "نوزدهم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "twentieth",
+        "ipa": "/ˈtwentiəθ/",
+        "meaning": "بیستم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "twenty-first",
+        "ipa": "/ˌtwenti ˈfɝːst/",
+        "meaning": "بیست‌ویکم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "twenty-second",
+        "ipa": "/ˌtwenti ˈsekənd/",
+        "meaning": "بیست‌ودوم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "thirtieth",
+        "ipa": "/ˈθɝːtiəθ/",
+        "meaning": "سی‌ام",
+        "category": "Ordinals"
+      },
+      {
+        "word": "thirty-first",
+        "ipa": "/ˌθɝːti ˈfɝːst/",
+        "meaning": "سی‌ویکم",
+        "category": "Ordinals"
+      },
+      {
+        "word": "birthday",
+        "ipa": "/ˈbɝːθˌdeɪ/",
+        "meaning": "روز تولد"
+      },
+      {
+        "word": "birthday party",
+        "ipa": "/ˈbɝːθˌdeɪ ˈpɑːrti/",
+        "meaning": "جشن تولد"
+      },
+      {
+        "word": "age",
+        "ipa": "/eɪdʒ/",
+        "meaning": "سن"
+      },
+      {
+        "word": "month",
+        "ipa": "/mʌnθ/",
+        "meaning": "ماه"
+      },
+      {
+        "word": "date",
+        "ipa": "/deɪt/",
+        "meaning": "تاریخ؛ روز مشخص از ماه"
+      },
+      {
+        "word": "mistake",
+        "ipa": "/mɪˈsteɪk/",
+        "meaning": "اشتباه"
+      },
+      {
+        "word": "years old",
+        "ipa": "/jɪrz oʊld/",
+        "meaning": "ساله"
+      },
+      {
+        "word": "date of birth",
+        "ipa": "/deɪt əv bɝːθ/",
+        "meaning": "تاریخ تولد (رسمی‌تر)"
+      }
+    ],
+    "sentences": [
+      {
+        "en": "How old are you?",
+        "fa": "چند سالته؟"
+      },
+      {
+        "en": "How old is he?",
+        "fa": "او چند سال دارد؟"
+      },
+      {
+        "en": "How old is your grandmother?",
+        "fa": "مادربزرگت چند سال دارد؟"
+      },
+      {
+        "en": "He's four.",
+        "fa": "او چهار ساله است."
+      },
+      {
+        "en": "He's three years old.",
+        "fa": "او سه سال دارد."
+      },
+      {
+        "en": "I'm 30.",
+        "fa": "من ۳۰ ساله‌ام."
+      },
+      {
+        "en": "I'm 30 years old.",
+        "fa": "من ۳۰ ساله‌ام."
+      },
+      {
+        "en": "When is your birthday?",
+        "fa": "تولدت چه زمانی است؟"
+      },
+      {
+        "en": "When's his birthday?",
+        "fa": "تولد او (مذکر) چه زمانی است؟"
+      },
+      {
+        "en": "When's her birthday?",
+        "fa": "تولد او (مونث) چه زمانی است؟"
+      },
+      {
+        "en": "My birthday is in February.",
+        "fa": "تولدم در ماه فوریه است."
+      },
+      {
+        "en": "It's in March.",
+        "fa": "در ماه مارس است."
+      },
+      {
+        "en": "It's on March 2nd.",
+        "fa": "در دوم مارس است."
+      },
+      {
+        "en": "His party is on March 29th.",
+        "fa": "جشن او در ۲۹ مارس است."
+      },
+      {
+        "en": "My birthday is in March.",
+        "fa": "تولد من در ماه مارس است."
+      },
+      {
+        "en": "Happy birthday!",
+        "fa": "تولدت مبارک!"
+      },
+      {
+        "en": "No, sorry.",
+        "fa": "نه، ببخشید."
+      },
+      {
+        "en": "No, sorry, twenty-one.",
+        "fa": "نه، ببخشید، بیست‌ویک."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "پرسیدن سن: How old …?",
+        "explanation": "برای پرسیدن سن از How old + am/is/are + فاعل؟ استفاده می‌کنیم.",
+        "examples": [
+          {
+            "en": "How old are you?",
+            "fa": "چند سالته؟"
+          },
+          {
+            "en": "How old is he?",
+            "fa": "او چند سال دارد؟"
+          },
+          {
+            "en": "How old is your grandmother?",
+            "fa": "مادربزرگت چند سال دارد؟"
+          }
+        ]
+      },
+      {
+        "title": "گفتن سن",
+        "explanation": "سن را با فاعل + am/is/are + عدد (+ years old) می‌گوییم. از has استفاده نمی‌کنیم.",
+        "examples": [
+          {
+            "en": "He's four.",
+            "fa": "او چهار ساله است."
+          },
+          {
+            "en": "He's three years old.",
+            "fa": "او سه سال دارد."
+          },
+          {
+            "en": "I'm 30 years old.",
+            "fa": "من ۳۰ ساله‌ام."
+          }
+        ]
+      },
+      {
+        "title": "پرسیدن و گفتن تاریخ تولد",
+        "explanation": "با When is / When’s … birthday؟ تاریخ تولد را می‌پرسیم. When’s شکل کوتاه When is است.",
+        "examples": [
+          {
+            "en": "When is your birthday?",
+            "fa": "تولدت چه زمانی است؟"
+          },
+          {
+            "en": "When's his birthday?",
+            "fa": "تولد او (مذکر) چه زمانی است؟"
+          },
+          {
+            "en": "My birthday is in February.",
+            "fa": "تولدم در ماه فوریه است."
+          }
+        ]
+      },
+      {
+        "title": "حرف اضافهٔ زمان: in و on",
+        "explanation": "برای ماه و سال از in و برای تاریخ مشخص از on استفاده می‌کنیم: in March / on March 2nd.",
+        "examples": [
+          {
+            "en": "It's in March.",
+            "fa": "در ماه مارس است."
+          },
+          {
+            "en": "It's on March 2nd.",
+            "fa": "در دوم مارس است."
+          },
+          {
+            "en": "His party is on March 29th.",
+            "fa": "جشن او در ۲۹ مارس است."
+          }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "title": "سن و تولد",
+        "lines": [
+          {
+            "en": "How old are you?",
+            "fa": "چند سالته؟"
+          },
+          {
+            "en": "I'm 30 years old.",
+            "fa": "من ۳۰ ساله‌ام."
+          },
+          {
+            "en": "When is your birthday?",
+            "fa": "تولدت چه زمانی است؟"
+          },
+          {
+            "en": "My birthday is in March.",
+            "fa": "تولد من در ماه مارس است."
+          },
+          {
+            "en": "It's on March 2nd.",
+            "fa": "در دوم مارس است."
+          },
+          {
+            "en": "Happy birthday!",
+            "fa": "تولدت مبارک!"
+          },
+          {
+            "en": "No, sorry, twenty-one.",
+            "fa": "نه، ببخشید، بیست‌ویک."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,981 @@
+{
+  "schema_version": "2.0",
+  "book": "evolve-1",
+  "lesson": "lesson-02-04",
+  "title": "Lesson 2.4 – Here's My Band",
+  "exercises": [
+    {
+      "id": "evolve-1-l02-04-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-04-tr-01",
+          "time_limit": 60,
+          "expected_answer": "Here's my band.",
+          "accepted_answers": [
+            "Here is my band."
+          ],
+          "translation": "این گروه موسیقی من است.",
+          "question": "این گروه موسیقی من است.",
+          "explanation": "Here's شکل کوتاه Here is است.",
+          "hint": "band = گروه موسیقی"
+        },
+        {
+          "id": "evolve-1-l02-04-tr-02",
+          "time_limit": 60,
+          "expected_answer": "I'm next to my friend.",
+          "accepted_answers": [
+            "I am next to my friend."
+          ],
+          "translation": "من کنار دوستم هستم.",
+          "question": "من کنار دوستم هستم.",
+          "explanation": "next to یعنی کنار.",
+          "hint": "next to = کنار",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-tr-03",
+          "time_limit": 60,
+          "expected_answer": "My friend is between my brother and me.",
+          "translation": "دوست من بین برادرم و من است.",
+          "question": "دوست من بین برادرم و من است.",
+          "explanation": "بعد از حرف اضافه me می‌آید، نه I.",
+          "hint": "between A and me",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-tr-04",
+          "time_limit": 60,
+          "expected_answer": "My brother is on the left.",
+          "translation": "برادر من سمت چپ است.",
+          "question": "برادر من سمت چپ است.",
+          "explanation": "on the left یعنی سمت چپ.",
+          "hint": "on the left",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-tr-05",
+          "time_limit": 60,
+          "expected_answer": "My sister is on the right.",
+          "translation": "خواهر من سمت راست است.",
+          "question": "خواهر من سمت راست است.",
+          "explanation": "on the right یعنی سمت راست.",
+          "hint": "on the right",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-tr-06",
+          "time_limit": 60,
+          "expected_answer": "The bag is under the chair.",
+          "translation": "کیف زیر صندلی است.",
+          "question": "کیف زیر صندلی است.",
+          "explanation": "under یعنی زیر.",
+          "hint": "under = زیر",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-tr-07",
+          "time_limit": 60,
+          "expected_answer": "The bag is behind the chair.",
+          "translation": "کیف پشت صندلی است.",
+          "question": "کیف پشت صندلی است.",
+          "explanation": "behind یعنی پشت.",
+          "hint": "behind = پشت",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-tr-08",
+          "time_limit": 60,
+          "expected_answer": "The car is in front of the house.",
+          "translation": "ماشین جلوی خانه است.",
+          "question": "ماشین جلوی خانه است.",
+          "explanation": "in front of یعنی جلوی.",
+          "hint": "in front of = جلوی",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-tr-09",
+          "time_limit": 60,
+          "expected_answer": "The bank is across from the school.",
+          "translation": "بانک روبه‌روی مدرسه است.",
+          "question": "بانک روبه‌روی مدرسه است.",
+          "explanation": "across from یعنی روبه‌رو.",
+          "hint": "across from = روبه‌روی",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-tr-10",
+          "time_limit": 60,
+          "expected_answer": "She's interesting and smart.",
+          "accepted_answers": [
+            "She is interesting and smart."
+          ],
+          "translation": "او جالب و باهوش است.",
+          "question": "او جالب و باهوش است.",
+          "explanation": "and دو صفت را وصل می‌کند.",
+          "hint": "and برای وصل کردن"
+        },
+        {
+          "id": "evolve-1-l02-04-tr-11",
+          "time_limit": 60,
+          "expected_answer": "Sit by me.",
+          "translation": "کنار من بنشین.",
+          "question": "کنار من بنشین.",
+          "explanation": "by یعنی کنار؛ بعد از آن me.",
+          "hint": "by = کنار",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-tr-12",
+          "time_limit": 60,
+          "expected_answer": "My father is behind me.",
+          "translation": "پدر من پشت من است.",
+          "question": "پدر من پشت من است.",
+          "explanation": "behind + ضمیر مفعولی",
+          "hint": "behind = پشت",
+          "group": "Prepositions"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-04-word_translation",
+      "type": "word_translation",
+      "title": "ترجمه با کلمات فارسی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-04-wt-01",
+          "time_limit": 60,
+          "expected_answer": "I'm next to my friend.",
+          "accepted_answers": [
+            "I am next to my friend."
+          ],
+          "translation": "من کنار دوستم هستم.",
+          "hint": "next to = کنار",
+          "word_bank": [
+            "من",
+            "کنار",
+            "دوست",
+            "هستم"
+          ],
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-wt-02",
+          "time_limit": 60,
+          "expected_answer": "The bag is under the chair.",
+          "translation": "کیف زیر صندلی است.",
+          "hint": "under = زیر",
+          "word_bank": [
+            "کیف",
+            "زیر",
+            "صندلی",
+            "است"
+          ],
+          "group": "Prepositions"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-04-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-04-vt-01",
+          "time_limit": 60,
+          "expected_answer": "My sister is on the right.",
+          "translation": "خواهر من سمت راست است.",
+          "question": "خواهر من سمت راست است.",
+          "explanation": "on the right",
+          "hint": "on the right",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-vt-02",
+          "time_limit": 60,
+          "expected_answer": "Here's my band.",
+          "accepted_answers": [
+            "Here is my band."
+          ],
+          "translation": "این گروه موسیقی من است.",
+          "question": "این گروه موسیقی من است.",
+          "explanation": "Here's = Here is",
+          "hint": "band از درس‌های قبل"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-04-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-04-sb-01",
+          "time_limit": 60,
+          "expected_answer": "I'm next to my friend.",
+          "translation": "من کنار دوستم هستم.",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "next to قبل از اسم.",
+          "hint": "next to",
+          "word_bank": [
+            "I'm",
+            "next",
+            "to",
+            "my",
+            "friend."
+          ],
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-sb-02",
+          "time_limit": 60,
+          "expected_answer": "The bag is behind the chair.",
+          "translation": "کیف پشت صندلی است.",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "behind قبل از the chair.",
+          "hint": "behind",
+          "word_bank": [
+            "The",
+            "bag",
+            "is",
+            "behind",
+            "the",
+            "chair"
+          ],
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-sb-03",
+          "time_limit": 60,
+          "expected_answer": "Sit by me.",
+          "translation": "کنار من بنشین.",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "by + me",
+          "hint": "ضمیر مفعولی",
+          "word_bank": [
+            "Sit",
+            "by",
+            "me"
+          ],
+          "group": "Prepositions"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-04-grammar_correction",
+      "type": "grammar_correction",
+      "title": "اصلاح جمله",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-04-gc-01",
+          "time_limit": 60,
+          "expected_answer": "My friend is between my brother and me.",
+          "translation": "دوست من بین برادرم و من است.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "بعد از حرف اضافه me درست است، نه I.",
+          "hint": "ضمیر مفعولی",
+          "incorrect_sentence": "My friend is between my brother and I.",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-gc-02",
+          "time_limit": 60,
+          "expected_answer": "The clock is above the door.",
+          "translation": "ساعت بالای در است.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "above یعنی بالای.",
+          "hint": "above",
+          "incorrect_sentence": "The clock is under the door.",
+          "group": "Prepositions"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-04-positive_negative_question",
+      "type": "positive_negative_question",
+      "title": "منفی و سؤال",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-04-pn-01",
+          "time_limit": 60,
+          "operation": "negative",
+          "expected_answer": "We're not in Seattle.",
+          "accepted_answers": [
+            "We are not in Seattle."
+          ],
+          "translation": "ما در سیاتل نیستیم.",
+          "question": "جمله را منفی کن: We are in Seattle.",
+          "explanation": "not بعد از are",
+          "hint": "منفی be"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-04-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-04-mc-01",
+          "time_limit": 60,
+          "expected_answer": "me",
+          "question": "Guy is next to ___.",
+          "translation": "کنار من",
+          "explanation": "بعد از حرف اضافه ضمیر مفعولی می‌آید.",
+          "hint": "ضمیر مفعولی",
+          "options": [
+            "I",
+            "me",
+            "my",
+            "he"
+          ]
+        },
+        {
+          "id": "evolve-1-l02-04-mc-02",
+          "time_limit": 60,
+          "expected_answer": "behind",
+          "question": "The bag is ___ the chair.",
+          "translation": "کیف پشت صندلی است.",
+          "explanation": "behind یعنی پشت.",
+          "hint": "حرف اضافهٔ مکان",
+          "options": [
+            "behind",
+            "between",
+            "above",
+            "across"
+          ],
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-mc-03",
+          "time_limit": 60,
+          "expected_answer": "between",
+          "question": "My friend is ___ my brother and me.",
+          "translation": "بین",
+          "explanation": "between برای بین دو نفر.",
+          "hint": "بین دو نفر",
+          "options": [
+            "next to",
+            "between",
+            "behind",
+            "above"
+          ],
+          "group": "Prepositions"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-04-vocabulary",
+      "type": "vocabulary",
+      "title": "مترادف و متضاد",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-04-voc-01",
+          "time_limit": 60,
+          "question": "Synonym: next to",
+          "expected_answer": "by",
+          "translation": "کنار",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "next to = کنار",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-voc-02",
+          "time_limit": 60,
+          "question": "Opposite: in front of",
+          "expected_answer": "behind",
+          "translation": "جلوی",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "in front of = جلوی",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-voc-03",
+          "time_limit": 60,
+          "question": "Opposite: above",
+          "expected_answer": "below",
+          "translation": "بالای",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "above = بالای",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-voc-04",
+          "time_limit": 60,
+          "question": "Opposite: on the left",
+          "expected_answer": "on the right",
+          "translation": "سمت چپ",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "on the left = سمت چپ",
+          "group": "Prepositions"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-04-dictation",
+      "type": "dictation",
+      "title": "دیکته",
+      "presentation": "audio",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-04-dic-p-01",
+          "time_limit": 60,
+          "expected_answer": "under",
+          "translation": "زیر",
+          "question": "under",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "زیر",
+          "presentation": "audio",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-p-02",
+          "time_limit": 60,
+          "expected_answer": "above",
+          "translation": "بالای چیزی، در ارتفاع بالاتر",
+          "question": "above",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بالای چیزی، در ارتفاع بالاتر",
+          "presentation": "audio",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-p-03",
+          "time_limit": 60,
+          "expected_answer": "below",
+          "translation": "پایین‌تر از",
+          "question": "below",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پایین‌تر از",
+          "presentation": "audio",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-p-04",
+          "time_limit": 60,
+          "expected_answer": "next to",
+          "translation": "کنارِ، چسبیده به",
+          "question": "next to",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "کنارِ، چسبیده به",
+          "presentation": "audio",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-p-05",
+          "time_limit": 60,
+          "expected_answer": "between",
+          "translation": "بینِ دو نفر یا دو چیز",
+          "question": "between",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بینِ دو نفر یا دو چیز",
+          "presentation": "audio",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-p-06",
+          "time_limit": 60,
+          "expected_answer": "in front of",
+          "translation": "جلویِ",
+          "question": "in front of",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "جلویِ",
+          "presentation": "audio",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-p-07",
+          "time_limit": 60,
+          "expected_answer": "behind",
+          "translation": "پشتِ، عقبِ",
+          "question": "behind",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پشتِ، عقبِ",
+          "presentation": "audio",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-p-08",
+          "time_limit": 60,
+          "expected_answer": "across from",
+          "translation": "روبه‌رویِ",
+          "question": "across from",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "روبه‌رویِ",
+          "presentation": "audio",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-p-09",
+          "time_limit": 60,
+          "expected_answer": "on the left",
+          "translation": "در سمت چپ",
+          "question": "on the left",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "در سمت چپ",
+          "presentation": "audio",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-p-10",
+          "time_limit": 60,
+          "expected_answer": "on the right",
+          "translation": "در سمت راست",
+          "question": "on the right",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "در سمت راست",
+          "presentation": "audio",
+          "group": "Prepositions"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-x-01",
+          "time_limit": 60,
+          "expected_answer": "post",
+          "translation": "پست در شبکهٔ اجتماعی",
+          "question": "post",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پست در شبکهٔ اجتماعی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-x-02",
+          "time_limit": 60,
+          "expected_answer": "letter",
+          "translation": "حرف الفبا؛ نامه",
+          "question": "letter",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "حرف الفبا؛ نامه",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-x-03",
+          "time_limit": 60,
+          "expected_answer": "Seattle",
+          "translation": "سیاتل",
+          "question": "Seattle",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سیاتل",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-x-04",
+          "time_limit": 60,
+          "expected_answer": "him",
+          "translation": "او را (مذکر؛ مفعولی)",
+          "question": "him",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "او را (مذکر؛ مفعولی)",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-x-05",
+          "time_limit": 60,
+          "expected_answer": "us",
+          "translation": "ما را (مفعولی)",
+          "question": "us",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ما را (مفعولی)",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-x-06",
+          "time_limit": 60,
+          "expected_answer": "them",
+          "translation": "آن‌ها را (مفعولی)",
+          "question": "them",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "آن‌ها را (مفعولی)",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-x-07",
+          "time_limit": 60,
+          "expected_answer": "bag",
+          "translation": "کیف",
+          "question": "bag",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "کیف",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-x-08",
+          "time_limit": 60,
+          "expected_answer": "clock",
+          "translation": "ساعت دیواری",
+          "question": "clock",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ساعت دیواری",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-x-09",
+          "time_limit": 60,
+          "expected_answer": "car",
+          "translation": "ماشین",
+          "question": "car",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ماشین",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-x-10",
+          "time_limit": 60,
+          "expected_answer": "bank",
+          "translation": "بانک",
+          "question": "bank",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بانک",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-04-dic-x-11",
+          "time_limit": 60,
+          "expected_answer": "left",
+          "translation": "چپ",
+          "question": "left",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "چپ",
+          "presentation": "audio"
+        }
+      ]
+    }
+  ],
+  "lesson_content": {
+    "vocabulary": [
+      {
+        "word": "under",
+        "ipa": "/ˈʌndər/",
+        "meaning": "زیر",
+        "category": "Prepositions"
+      },
+      {
+        "word": "above",
+        "ipa": "/əˈbʌv/",
+        "meaning": "بالای چیزی، در ارتفاع بالاتر",
+        "category": "Prepositions"
+      },
+      {
+        "word": "below",
+        "ipa": "/bɪˈloʊ/",
+        "meaning": "پایین‌تر از",
+        "category": "Prepositions"
+      },
+      {
+        "word": "next to",
+        "ipa": "/ˈnekst tə/",
+        "meaning": "کنارِ، چسبیده به",
+        "category": "Prepositions"
+      },
+      {
+        "word": "between",
+        "ipa": "/bɪˈtwiːn/",
+        "meaning": "بینِ دو نفر یا دو چیز",
+        "category": "Prepositions"
+      },
+      {
+        "word": "in front of",
+        "ipa": "/ɪn ˈfrʌnt əv/",
+        "meaning": "جلویِ",
+        "category": "Prepositions"
+      },
+      {
+        "word": "behind",
+        "ipa": "/bɪˈhaɪnd/",
+        "meaning": "پشتِ، عقبِ",
+        "category": "Prepositions"
+      },
+      {
+        "word": "across from",
+        "ipa": "/əˈkrɔːs frəm/",
+        "meaning": "روبه‌رویِ",
+        "category": "Prepositions"
+      },
+      {
+        "word": "on the left",
+        "ipa": "/ɑːn ðə left/",
+        "meaning": "در سمت چپ",
+        "category": "Prepositions"
+      },
+      {
+        "word": "on the right",
+        "ipa": "/ɑːn ðə raɪt/",
+        "meaning": "در سمت راست",
+        "category": "Prepositions"
+      },
+      {
+        "word": "post",
+        "ipa": "/poʊst/",
+        "meaning": "پست در شبکهٔ اجتماعی"
+      },
+      {
+        "word": "letter",
+        "ipa": "/ˈletər/",
+        "meaning": "حرف الفبا؛ نامه"
+      },
+      {
+        "word": "Seattle",
+        "ipa": "/siˈætəl/",
+        "meaning": "سیاتل"
+      },
+      {
+        "word": "him",
+        "ipa": "/hɪm/",
+        "meaning": "او را (مذکر؛ مفعولی)"
+      },
+      {
+        "word": "us",
+        "ipa": "/ʌs/",
+        "meaning": "ما را (مفعولی)"
+      },
+      {
+        "word": "them",
+        "ipa": "/ðem/",
+        "meaning": "آن‌ها را (مفعولی)"
+      },
+      {
+        "word": "bag",
+        "ipa": "/bæɡ/",
+        "meaning": "کیف"
+      },
+      {
+        "word": "clock",
+        "ipa": "/klɑːk/",
+        "meaning": "ساعت دیواری"
+      },
+      {
+        "word": "car",
+        "ipa": "/kɑːr/",
+        "meaning": "ماشین"
+      },
+      {
+        "word": "bank",
+        "ipa": "/bæŋk/",
+        "meaning": "بانک"
+      },
+      {
+        "word": "left",
+        "ipa": "/left/",
+        "meaning": "چپ"
+      }
+    ],
+    "sentences": [
+      {
+        "en": "Here's my band.",
+        "fa": "این گروه موسیقی من است."
+      },
+      {
+        "en": "I'm next to Joshua.",
+        "fa": "من کنار جاشوا هستم."
+      },
+      {
+        "en": "I'm next to my friend.",
+        "fa": "من کنار دوستم هستم."
+      },
+      {
+        "en": "Guy is next to me.",
+        "fa": "گای کنار من است."
+      },
+      {
+        "en": "Guy is between Nuwa and me.",
+        "fa": "گای بین نوا و من است."
+      },
+      {
+        "en": "My friend is between my brother and me.",
+        "fa": "دوست من بین برادرم و من است."
+      },
+      {
+        "en": "Nuwa is on the left.",
+        "fa": "نوا سمت چپ است."
+      },
+      {
+        "en": "My brother is on the left.",
+        "fa": "برادر من سمت چپ است."
+      },
+      {
+        "en": "My sister is on the right.",
+        "fa": "خواهر من سمت راست است."
+      },
+      {
+        "en": "She's here for school.",
+        "fa": "او برای تحصیل اینجاست."
+      },
+      {
+        "en": "He's really funny.",
+        "fa": "او واقعاً بامزه است."
+      },
+      {
+        "en": "She's interesting and smart.",
+        "fa": "او جالب و باهوش است."
+      },
+      {
+        "en": "My mom and dad are here.",
+        "fa": "مادر و پدرم اینجا هستند."
+      },
+      {
+        "en": "We're four college students in Seattle, and we're in a band.",
+        "fa": "ما چهار دانشجوی کالج در سیاتل هستیم و عضو یک گروه موسیقی هستیم."
+      },
+      {
+        "en": "We're in Seattle.",
+        "fa": "ما در سیاتل هستیم."
+      },
+      {
+        "en": "We're at college.",
+        "fa": "ما در کالج هستیم."
+      },
+      {
+        "en": "The book is on the table.",
+        "fa": "کتاب روی میز است."
+      },
+      {
+        "en": "The bag is under the chair.",
+        "fa": "کیف زیر صندلی است."
+      },
+      {
+        "en": "The clock is above the door.",
+        "fa": "ساعت بالای در است."
+      },
+      {
+        "en": "The picture is below the clock.",
+        "fa": "تصویر پایین‌تر از ساعت است."
+      },
+      {
+        "en": "The car is in front of the house.",
+        "fa": "ماشین جلوی خانه است."
+      },
+      {
+        "en": "The bag is behind the chair.",
+        "fa": "کیف پشت صندلی است."
+      },
+      {
+        "en": "The bank is across from the school.",
+        "fa": "بانک روبه‌روی مدرسه است."
+      },
+      {
+        "en": "Sit by me.",
+        "fa": "کنار من بنشین."
+      },
+      {
+        "en": "My father is behind me.",
+        "fa": "پدر من پشت من است."
+      },
+      {
+        "en": "We're not in Seattle.",
+        "fa": "ما در سیاتل نیستیم."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "حروف اضافهٔ مکان",
+        "explanation": "برای گفتن جای افراد و چیزها از حروف اضافهٔ مکان مثل next to، between، in front of، behind، on the left و on the right استفاده می‌کنیم.",
+        "examples": [
+          {
+            "en": "I'm next to my friend.",
+            "fa": "من کنار دوستم هستم."
+          },
+          {
+            "en": "My friend is between my brother and me.",
+            "fa": "دوست من بین برادرم و من است."
+          },
+          {
+            "en": "The bag is behind the chair.",
+            "fa": "کیف پشت صندلی است."
+          }
+        ]
+      },
+      {
+        "title": "ضمیر مفعولی بعد از حرف اضافه",
+        "explanation": "بعد از حرف اضافه از ضمیر مفعولی استفاده می‌کنیم: me، him، her، us، them — نه I یا he.",
+        "examples": [
+          {
+            "en": "I'm next to my friend.",
+            "fa": "من کنار دوستم هستم."
+          },
+          {
+            "en": "My friend is between my brother and me.",
+            "fa": "دوست من بین برادرم و من است."
+          },
+          {
+            "en": "Sit by me.",
+            "fa": "کنار من بنشین."
+          }
+        ]
+      },
+      {
+        "title": "حرف ربط and",
+        "explanation": "and واژه‌ها، صفت‌ها یا دو بخش جمله را به هم وصل می‌کند.",
+        "examples": [
+          {
+            "en": "She's interesting and smart.",
+            "fa": "او جالب و باهوش است."
+          },
+          {
+            "en": "My mom and dad are here.",
+            "fa": "مادر و پدرم اینجا هستند."
+          },
+          {
+            "en": "We're four college students in Seattle, and we're in a band.",
+            "fa": "ما چهار دانشجوی کالج در سیاتل هستیم و عضو یک گروه موسیقی هستیم."
+          }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "title": "عکس گروه موسیقی",
+        "lines": [
+          {
+            "en": "Here's my band.",
+            "fa": "این گروه موسیقی من است."
+          },
+          {
+            "en": "We're four college students in Seattle, and we're in a band.",
+            "fa": "ما چهار دانشجوی کالج در سیاتل هستیم و عضو یک گروه موسیقی هستیم."
+          },
+          {
+            "en": "I'm next to Joshua.",
+            "fa": "من کنار جاشوا هستم."
+          },
+          {
+            "en": "Nuwa is on the left.",
+            "fa": "نوا سمت چپ است."
+          },
+          {
+            "en": "Guy is between Nuwa and me.",
+            "fa": "گای بین نوا و من است."
+          },
+          {
+            "en": "She's here for school.",
+            "fa": "او برای تحصیل اینجاست."
+          },
+          {
+            "en": "He's really funny.",
+            "fa": "او واقعاً بامزه است."
+          },
+          {
+            "en": "She's interesting and smart.",
+            "fa": "او جالب و باهوش است."
+          }
+        ]
+      }
+    ]
+  }
+}

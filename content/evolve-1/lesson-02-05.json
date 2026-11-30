@@ -1,0 +1,1089 @@
+{
+  "schema_version": "2.0",
+  "book": "evolve-1",
+  "lesson": "lesson-02-05",
+  "title": "Lesson 2.5 – Time to Speak: True for Me",
+  "exercises": [
+    {
+      "id": "evolve-1-l02-05-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-05-tr-01",
+          "time_limit": 60,
+          "expected_answer": "My mom is Brazilian.",
+          "translation": "مادر من برزیلی است.",
+          "question": "مادر من برزیلی است.",
+          "explanation": "My + اسم + is",
+          "hint": "ملیت با is"
+        },
+        {
+          "id": "evolve-1-l02-05-tr-02",
+          "time_limit": 60,
+          "expected_answer": "My dad is 50.",
+          "translation": "پدر من ۵۰ ساله است.",
+          "question": "پدر من ۵۰ ساله است.",
+          "explanation": "سن با is + عدد",
+          "hint": "ساختار سن"
+        },
+        {
+          "id": "evolve-1-l02-05-tr-03",
+          "time_limit": 60,
+          "expected_answer": "True for me.",
+          "translation": "دربارهٔ من هم درست است.",
+          "question": "دربارهٔ من هم درست است.",
+          "explanation": "عبارت مقایسه.",
+          "hint": "true for me"
+        },
+        {
+          "id": "evolve-1-l02-05-tr-04",
+          "time_limit": 60,
+          "expected_answer": "Not true for me.",
+          "translation": "دربارهٔ من درست نیست.",
+          "question": "دربارهٔ من درست نیست.",
+          "explanation": "شکل منفی عبارت.",
+          "hint": "not true for me"
+        },
+        {
+          "id": "evolve-1-l02-05-tr-05",
+          "time_limit": 60,
+          "expected_answer": "How's the weather?",
+          "accepted_answers": [
+            "How is the weather?"
+          ],
+          "translation": "هوا چطور است؟",
+          "question": "هوا چطور است؟",
+          "explanation": "How's = How is",
+          "hint": "weather = آب‌وهوا",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-tr-06",
+          "time_limit": 60,
+          "expected_answer": "It's sunny.",
+          "accepted_answers": [
+            "It is sunny."
+          ],
+          "translation": "هوا آفتابی است.",
+          "question": "هوا آفتابی است.",
+          "explanation": "It's + صفت هوا",
+          "hint": "sunny = آفتابی",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-tr-07",
+          "time_limit": 60,
+          "expected_answer": "It's cloudy and windy.",
+          "accepted_answers": [
+            "It is cloudy and windy."
+          ],
+          "translation": "هوا ابری و بادی است.",
+          "question": "هوا ابری و بادی است.",
+          "explanation": "دو صفت هوا با and",
+          "hint": "cloudy / windy",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-tr-08",
+          "time_limit": 60,
+          "expected_answer": "There is a pen on my desk.",
+          "translation": "یک خودکار روی میز من هست.",
+          "question": "یک خودکار روی میز من هست.",
+          "explanation": "There is + اسم مفرد",
+          "hint": "There is برای مفرد"
+        },
+        {
+          "id": "evolve-1-l02-05-tr-09",
+          "time_limit": 60,
+          "expected_answer": "There are two chairs in the class.",
+          "translation": "دو صندلی در کلاس هست.",
+          "question": "دو صندلی در کلاس هست.",
+          "explanation": "There are + اسم جمع",
+          "hint": "There are برای جمع"
+        },
+        {
+          "id": "evolve-1-l02-05-tr-10",
+          "time_limit": 60,
+          "expected_answer": "The same.",
+          "translation": "یکسان است.",
+          "question": "یکسان است.",
+          "explanation": "عبارت مقایسه.",
+          "hint": "the same"
+        },
+        {
+          "id": "evolve-1-l02-05-tr-11",
+          "time_limit": 60,
+          "expected_answer": "Different.",
+          "translation": "متفاوت است.",
+          "question": "متفاوت است.",
+          "explanation": "عبارت مقایسه.",
+          "hint": "different از درس‌های قبل"
+        },
+        {
+          "id": "evolve-1-l02-05-tr-12",
+          "time_limit": 60,
+          "expected_answer": "Really?",
+          "translation": "واقعاً؟",
+          "question": "واقعاً؟",
+          "explanation": "واکنش تعجبی.",
+          "hint": "واکنش مکالمه"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-05-word_translation",
+      "type": "word_translation",
+      "title": "ترجمه با کلمات فارسی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-05-wt-01",
+          "time_limit": 60,
+          "expected_answer": "It's sunny.",
+          "accepted_answers": [
+            "It is sunny."
+          ],
+          "translation": "هوا آفتابی است.",
+          "hint": "sunny = آفتابی",
+          "word_bank": [
+            "هوا",
+            "آفتابی",
+            "است"
+          ],
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-wt-02",
+          "time_limit": 60,
+          "expected_answer": "True for me.",
+          "translation": "دربارهٔ من درست است.",
+          "hint": "true for me",
+          "word_bank": [
+            "دربارهٔ",
+            "من",
+            "درست",
+            "است"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-05-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-05-vt-01",
+          "time_limit": 60,
+          "expected_answer": "How's the weather?",
+          "accepted_answers": [
+            "How is the weather?"
+          ],
+          "translation": "هوا چطور است؟",
+          "question": "هوا چطور است؟",
+          "explanation": "پرسیدن هوا",
+          "hint": "weather",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-vt-02",
+          "time_limit": 60,
+          "expected_answer": "There are two chairs in the class.",
+          "translation": "دو صندلی در کلاس هست.",
+          "question": "دو صندلی در کلاس هست.",
+          "explanation": "There are + جمع",
+          "hint": "There are"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-05-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-05-sb-01",
+          "time_limit": 60,
+          "expected_answer": "It's rainy.",
+          "translation": "هوا بارانی است.",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "It's + صفت هوا",
+          "hint": "rainy",
+          "word_bank": [
+            "It's",
+            "rainy."
+          ],
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-sb-02",
+          "time_limit": 60,
+          "expected_answer": "There is a pen on my desk.",
+          "translation": "یک خودکار روی میز من هست.",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "There is + مفرد",
+          "hint": "There is",
+          "word_bank": [
+            "There",
+            "is",
+            "a",
+            "pen",
+            "on",
+            "my",
+            "desk"
+          ]
+        },
+        {
+          "id": "evolve-1-l02-05-sb-03",
+          "time_limit": 60,
+          "expected_answer": "Not true for me.",
+          "translation": "دربارهٔ من درست نیست.",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "عبارت کامل",
+          "hint": "not true for me",
+          "word_bank": [
+            "Not",
+            "true",
+            "for",
+            "me"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-05-grammar_correction",
+      "type": "grammar_correction",
+      "title": "اصلاح جمله",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-05-gc-01",
+          "time_limit": 60,
+          "expected_answer": "There is a pen on my desk.",
+          "translation": "یک خودکار روی میز من هست.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "با اسم مفرد There is می‌آید.",
+          "hint": "مفرد یا جمع",
+          "incorrect_sentence": "There are a pen on my desk."
+        },
+        {
+          "id": "evolve-1-l02-05-gc-02",
+          "time_limit": 60,
+          "expected_answer": "There are two chairs in the class.",
+          "translation": "دو صندلی در کلاس هست.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "با اسم جمع There are می‌آید.",
+          "hint": "مفرد یا جمع",
+          "incorrect_sentence": "There is two chairs in the class."
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-05-positive_negative_question",
+      "type": "positive_negative_question",
+      "title": "منفی و سؤال",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-05-pn-01",
+          "time_limit": 60,
+          "operation": "negative",
+          "expected_answer": "Not true for me.",
+          "translation": "دربارهٔ من درست نیست.",
+          "question": "پاسخ مخالف True for me را بگو.",
+          "explanation": "شکل منفی عبارت",
+          "hint": "not true for me"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-05-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-05-mc-01",
+          "time_limit": 60,
+          "expected_answer": "sunny",
+          "question": "It's ___. (آفتابی)",
+          "translation": "آفتابی",
+          "explanation": "sunny یعنی آفتابی.",
+          "hint": "صفت هوا",
+          "options": [
+            "sunny",
+            "rainy",
+            "snowy",
+            "windy"
+          ],
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-mc-02",
+          "time_limit": 60,
+          "expected_answer": "There are",
+          "question": "___ two chairs in the class.",
+          "translation": "وجود دارند",
+          "explanation": "با جمع There are.",
+          "hint": "وجود داشتن",
+          "options": [
+            "There is",
+            "There are",
+            "They are",
+            "It is"
+          ]
+        },
+        {
+          "id": "evolve-1-l02-05-mc-03",
+          "time_limit": 60,
+          "expected_answer": "false",
+          "question": "متضاد true کدام است؟",
+          "translation": "نادرست",
+          "explanation": "false متضاد true است.",
+          "hint": "متضاد",
+          "options": [
+            "false",
+            "same",
+            "sunny",
+            "real"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-05-vocabulary",
+      "type": "vocabulary",
+      "title": "مترادف و متضاد",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-05-voc-01",
+          "time_limit": 60,
+          "question": "Opposite: true",
+          "expected_answer": "false",
+          "translation": "درست",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "true = درست"
+        },
+        {
+          "id": "evolve-1-l02-05-voc-02",
+          "time_limit": 60,
+          "question": "Opposite: same",
+          "expected_answer": "different",
+          "translation": "یکسان",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "same = یکسان"
+        },
+        {
+          "id": "evolve-1-l02-05-voc-03",
+          "time_limit": 60,
+          "question": "Opposite: sunny",
+          "expected_answer": "cloudy",
+          "translation": "آفتابی",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "sunny = آفتابی",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-voc-04",
+          "time_limit": 60,
+          "question": "Synonym: beverage",
+          "expected_answer": "drink",
+          "translation": "نوشیدنی",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "beverage = نوشیدنی"
+        },
+        {
+          "id": "evolve-1-l02-05-voc-05",
+          "time_limit": 60,
+          "question": "Synonym: for example",
+          "expected_answer": "for instance",
+          "translation": "برای مثال",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "for example = برای مثال"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-05-dictation",
+      "type": "dictation",
+      "title": "دیکته",
+      "presentation": "audio",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-05-dic-w-01",
+          "time_limit": 60,
+          "expected_answer": "season",
+          "translation": "فصل",
+          "question": "season",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "فصل",
+          "presentation": "audio",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-w-02",
+          "time_limit": 60,
+          "expected_answer": "weather",
+          "translation": "آب‌وهوا",
+          "question": "weather",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "آب‌وهوا",
+          "presentation": "audio",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-w-03",
+          "time_limit": 60,
+          "expected_answer": "sunny",
+          "translation": "آفتابی",
+          "question": "sunny",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "آفتابی",
+          "presentation": "audio",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-w-04",
+          "time_limit": 60,
+          "expected_answer": "cloudy",
+          "translation": "ابری",
+          "question": "cloudy",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ابری",
+          "presentation": "audio",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-w-05",
+          "time_limit": 60,
+          "expected_answer": "windy",
+          "translation": "بادی",
+          "question": "windy",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بادی",
+          "presentation": "audio",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-w-06",
+          "time_limit": 60,
+          "expected_answer": "rainy",
+          "translation": "بارانی",
+          "question": "rainy",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بارانی",
+          "presentation": "audio",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-w-07",
+          "time_limit": 60,
+          "expected_answer": "snowy",
+          "translation": "برفی",
+          "question": "snowy",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "برفی",
+          "presentation": "audio",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-w-08",
+          "time_limit": 60,
+          "expected_answer": "stormy",
+          "translation": "طوفانی",
+          "question": "stormy",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "طوفانی",
+          "presentation": "audio",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-w-09",
+          "time_limit": 60,
+          "expected_answer": "snow",
+          "translation": "برف؛ برف باریدن",
+          "question": "snow",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "برف؛ برف باریدن",
+          "presentation": "audio",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-w-10",
+          "time_limit": 60,
+          "expected_answer": "rain",
+          "translation": "باران؛ باریدن",
+          "question": "rain",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "باران؛ باریدن",
+          "presentation": "audio",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-w-11",
+          "time_limit": 60,
+          "expected_answer": "wind",
+          "translation": "باد",
+          "question": "wind",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "باد",
+          "presentation": "audio",
+          "group": "Weather"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-01",
+          "time_limit": 60,
+          "expected_answer": "false",
+          "translation": "نادرست، غلط",
+          "question": "false",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "نادرست، غلط",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-02",
+          "time_limit": 60,
+          "expected_answer": "same",
+          "translation": "یکسان، همان",
+          "question": "same",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "یکسان، همان",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-03",
+          "time_limit": 60,
+          "expected_answer": "true for me",
+          "translation": "دربارهٔ من درست است",
+          "question": "true for me",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دربارهٔ من درست است",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-04",
+          "time_limit": 60,
+          "expected_answer": "not true for me",
+          "translation": "دربارهٔ من درست نیست",
+          "question": "not true for me",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دربارهٔ من درست نیست",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-05",
+          "time_limit": 60,
+          "expected_answer": "for example",
+          "translation": "برای مثال",
+          "question": "for example",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "برای مثال",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-06",
+          "time_limit": 60,
+          "expected_answer": "a light meal",
+          "translation": "یک وعدهٔ غذایی سبک",
+          "question": "a light meal",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "یک وعدهٔ غذایی سبک",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-07",
+          "time_limit": 60,
+          "expected_answer": "beverage",
+          "translation": "نوشیدنی",
+          "question": "beverage",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "نوشیدنی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-08",
+          "time_limit": 60,
+          "expected_answer": "refreshments",
+          "translation": "خوراکی و نوشیدنی سبک برای پذیرایی",
+          "question": "refreshments",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "خوراکی و نوشیدنی سبک برای پذیرایی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-09",
+          "time_limit": 60,
+          "expected_answer": "appliance",
+          "translation": "دستگاه یا وسیلهٔ کاربردی",
+          "question": "appliance",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دستگاه یا وسیلهٔ کاربردی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-10",
+          "time_limit": 60,
+          "expected_answer": "appliances",
+          "translation": "وسایل و لوازم خانگی",
+          "question": "appliances",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "وسایل و لوازم خانگی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-11",
+          "time_limit": 60,
+          "expected_answer": "there is",
+          "translation": "وجود دارد (مفرد)",
+          "question": "there is",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "وجود دارد (مفرد)",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-12",
+          "time_limit": 60,
+          "expected_answer": "there are",
+          "translation": "وجود دارند (جمع)",
+          "question": "there are",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "وجود دارند (جمع)",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-13",
+          "time_limit": 60,
+          "expected_answer": "desk",
+          "translation": "میز تحریر",
+          "question": "desk",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "میز تحریر",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-14",
+          "time_limit": 60,
+          "expected_answer": "drink",
+          "translation": "نوشیدنی؛ نوشیدن",
+          "question": "drink",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "نوشیدنی؛ نوشیدن",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-05-dic-x-15",
+          "time_limit": 60,
+          "expected_answer": "for instance",
+          "translation": "برای مثال",
+          "question": "for instance",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "برای مثال",
+          "presentation": "audio"
+        }
+      ]
+    }
+  ],
+  "lesson_content": {
+    "vocabulary": [
+      {
+        "word": "season",
+        "ipa": "/ˈsiːzən/",
+        "meaning": "فصل",
+        "category": "Weather"
+      },
+      {
+        "word": "weather",
+        "ipa": "/ˈweðər/",
+        "meaning": "آب‌وهوا",
+        "category": "Weather"
+      },
+      {
+        "word": "sunny",
+        "ipa": "/ˈsʌni/",
+        "meaning": "آفتابی",
+        "category": "Weather"
+      },
+      {
+        "word": "cloudy",
+        "ipa": "/ˈklaʊdi/",
+        "meaning": "ابری",
+        "category": "Weather"
+      },
+      {
+        "word": "windy",
+        "ipa": "/ˈwɪndi/",
+        "meaning": "بادی",
+        "category": "Weather"
+      },
+      {
+        "word": "rainy",
+        "ipa": "/ˈreɪni/",
+        "meaning": "بارانی",
+        "category": "Weather"
+      },
+      {
+        "word": "snowy",
+        "ipa": "/ˈsnoʊi/",
+        "meaning": "برفی",
+        "category": "Weather"
+      },
+      {
+        "word": "stormy",
+        "ipa": "/ˈstɔːrmi/",
+        "meaning": "طوفانی",
+        "category": "Weather"
+      },
+      {
+        "word": "snow",
+        "ipa": "/snoʊ/",
+        "meaning": "برف؛ برف باریدن",
+        "category": "Weather"
+      },
+      {
+        "word": "rain",
+        "ipa": "/reɪn/",
+        "meaning": "باران؛ باریدن",
+        "category": "Weather"
+      },
+      {
+        "word": "wind",
+        "ipa": "/wɪnd/",
+        "meaning": "باد",
+        "category": "Weather"
+      },
+      {
+        "word": "false",
+        "ipa": "/fɔːls/",
+        "meaning": "نادرست، غلط"
+      },
+      {
+        "word": "same",
+        "ipa": "/seɪm/",
+        "meaning": "یکسان، همان"
+      },
+      {
+        "word": "true for me",
+        "ipa": "/ˈtruː fər miː/",
+        "meaning": "دربارهٔ من درست است"
+      },
+      {
+        "word": "not true for me",
+        "ipa": "/nɑːt ˈtruː fər miː/",
+        "meaning": "دربارهٔ من درست نیست"
+      },
+      {
+        "word": "for example",
+        "ipa": "/fɔːr ɪɡˈzæmpəl/",
+        "meaning": "برای مثال"
+      },
+      {
+        "word": "a light meal",
+        "ipa": "/ə laɪt miːl/",
+        "meaning": "یک وعدهٔ غذایی سبک"
+      },
+      {
+        "word": "beverage",
+        "ipa": "/ˈbevərɪdʒ/",
+        "meaning": "نوشیدنی"
+      },
+      {
+        "word": "refreshments",
+        "ipa": "/rɪˈfreʃmənts/",
+        "meaning": "خوراکی و نوشیدنی سبک برای پذیرایی"
+      },
+      {
+        "word": "appliance",
+        "ipa": "/əˈplaɪəns/",
+        "meaning": "دستگاه یا وسیلهٔ کاربردی"
+      },
+      {
+        "word": "appliances",
+        "ipa": "/əˈplaɪənsɪz/",
+        "meaning": "وسایل و لوازم خانگی"
+      },
+      {
+        "word": "there is",
+        "ipa": "/ðer ɪz/",
+        "meaning": "وجود دارد (مفرد)"
+      },
+      {
+        "word": "there are",
+        "ipa": "/ðer ɑːr/",
+        "meaning": "وجود دارند (جمع)"
+      },
+      {
+        "word": "desk",
+        "ipa": "/desk/",
+        "meaning": "میز تحریر"
+      },
+      {
+        "word": "drink",
+        "ipa": "/drɪŋk/",
+        "meaning": "نوشیدنی؛ نوشیدن"
+      },
+      {
+        "word": "for instance",
+        "ipa": "/fɔːr ˈɪnstəns/",
+        "meaning": "برای مثال"
+      }
+    ],
+    "sentences": [
+      {
+        "en": "My mom is Brazilian.",
+        "fa": "مادر من برزیلی است."
+      },
+      {
+        "en": "My dad is 50.",
+        "fa": "پدر من ۵۰ ساله است."
+      },
+      {
+        "en": "My grandmother is 86 years old.",
+        "fa": "مادربزرگ من ۸۶ ساله است."
+      },
+      {
+        "en": "My best friend is funny.",
+        "fa": "بهترین دوست من بامزه است."
+      },
+      {
+        "en": "My birthday is in March.",
+        "fa": "تولد من در ماه مارس است."
+      },
+      {
+        "en": "True for me.",
+        "fa": "دربارهٔ من هم درست است."
+      },
+      {
+        "en": "Not true for me.",
+        "fa": "دربارهٔ من درست نیست."
+      },
+      {
+        "en": "Really?",
+        "fa": "واقعاً؟"
+      },
+      {
+        "en": "The same.",
+        "fa": "مثل هم / یکسان."
+      },
+      {
+        "en": "Different.",
+        "fa": "متفاوت."
+      },
+      {
+        "en": "How's the weather?",
+        "fa": "هوا چطور است؟"
+      },
+      {
+        "en": "It's sunny.",
+        "fa": "هوا آفتابی است."
+      },
+      {
+        "en": "It's cloudy and windy.",
+        "fa": "هوا ابری و بادی است."
+      },
+      {
+        "en": "It's rainy.",
+        "fa": "هوا بارانی است."
+      },
+      {
+        "en": "There is a pen on my desk.",
+        "fa": "یک خودکار روی میز من هست."
+      },
+      {
+        "en": "There are two chairs in the class.",
+        "fa": "دو صندلی در کلاس هست."
+      },
+      {
+        "en": "I am happy.",
+        "fa": "من خوشحالم."
+      },
+      {
+        "en": "You are my friend.",
+        "fa": "تو دوست من هستی."
+      },
+      {
+        "en": "He is tall.",
+        "fa": "او قدبلند است."
+      },
+      {
+        "en": "She is smart.",
+        "fa": "او باهوش است."
+      },
+      {
+        "en": "It is beautiful.",
+        "fa": "آن زیبا است."
+      },
+      {
+        "en": "We are here.",
+        "fa": "ما اینجا هستیم."
+      },
+      {
+        "en": "They are funny.",
+        "fa": "آن‌ها بامزه هستند."
+      },
+      {
+        "en": "What is your name?",
+        "fa": "اسم تو چیست؟"
+      },
+      {
+        "en": "What is this?",
+        "fa": "این چیست؟"
+      },
+      {
+        "en": "What are their names?",
+        "fa": "اسم آن‌ها چیست؟"
+      },
+      {
+        "en": "My birthday is in July.",
+        "fa": "تولد من در ژوئیه است."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "مرور: My + اسم و فعل be",
+        "explanation": "با My + اسم نسبت یا مالکیت را نشان می‌دهیم و با am/is/are اطلاعات شخصی می‌گوییم.",
+        "examples": [
+          {
+            "en": "My mom is Brazilian.",
+            "fa": "مادر من برزیلی است."
+          },
+          {
+            "en": "My dad is 50.",
+            "fa": "پدر من ۵۰ ساله است."
+          },
+          {
+            "en": "My birthday is in March.",
+            "fa": "تولد من در ماه مارس است."
+          }
+        ]
+      },
+      {
+        "title": "True for me / The same / Different",
+        "explanation": "برای مقایسهٔ پاسخ‌ها می‌گوییم True for me، Not true for me، The same یا Different.",
+        "examples": [
+          {
+            "en": "True for me.",
+            "fa": "دربارهٔ من هم درست است."
+          },
+          {
+            "en": "Not true for me.",
+            "fa": "دربارهٔ من درست نیست."
+          },
+          {
+            "en": "The same.",
+            "fa": "مثل هم / یکسان."
+          }
+        ]
+      },
+      {
+        "title": "There is / There are",
+        "explanation": "برای گفتن وجود داشتن، There is با اسم مفرد و There are با اسم جمع می‌آید.",
+        "examples": [
+          {
+            "en": "There is a pen on my desk.",
+            "fa": "یک خودکار روی میز من هست."
+          },
+          {
+            "en": "There are two chairs in the class.",
+            "fa": "دو صندلی در کلاس هست."
+          }
+        ]
+      },
+      {
+        "title": "سؤال با What + فعل be",
+        "explanation": "الگوی What + am/is/are + فاعل …؟ برای پرسیدن نام یا هویت چیزها و افراد.",
+        "examples": [
+          {
+            "en": "What is your name?",
+            "fa": "اسم تو چیست؟"
+          },
+          {
+            "en": "What is this?",
+            "fa": "این چیست؟"
+          },
+          {
+            "en": "What are their names?",
+            "fa": "اسم آن‌ها چیست؟"
+          }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "title": "True for Me",
+        "lines": [
+          {
+            "en": "My mom is Brazilian.",
+            "fa": "مادر من برزیلی است."
+          },
+          {
+            "en": "True for me.",
+            "fa": "دربارهٔ من هم درست است."
+          },
+          {
+            "en": "My birthday is in July.",
+            "fa": "تولد من در ژوئیه است."
+          },
+          {
+            "en": "Not true for me.",
+            "fa": "دربارهٔ من درست نیست."
+          },
+          {
+            "en": "Really?",
+            "fa": "واقعاً؟"
+          },
+          {
+            "en": "The same.",
+            "fa": "مثل هم / یکسان."
+          },
+          {
+            "en": "Different.",
+            "fa": "متفاوت."
+          }
+        ]
+      },
+      {
+        "title": "آب‌وهوا",
+        "lines": [
+          {
+            "en": "How's the weather?",
+            "fa": "هوا چطور است؟"
+          },
+          {
+            "en": "It's sunny.",
+            "fa": "هوا آفتابی است."
+          },
+          {
+            "en": "It's cloudy and windy.",
+            "fa": "هوا ابری و بادی است."
+          },
+          {
+            "en": "It's rainy.",
+            "fa": "هوا بارانی است."
+          },
+          {
+            "en": "There is a pen on my desk.",
+            "fa": "یک خودکار روی میز من هست."
+          },
+          {
+            "en": "There are two chairs in the class.",
+            "fa": "دو صندلی در کلاس هست."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -2,10 +2,10 @@
   "schema_version": "2.0",
   "book": "evolve-1",
   "lesson": "lesson-02-02",
-  "title": "Lesson 2.2 – Describing people",
+  "title": "Lesson 2.2 – They're Really Funny!",
   "exercises": [
     {
-      "id": "evolve-1-l02-02-translation",
+      "id": "evolve-1-l02-02-quick_translation",
       "type": "quick_translation",
       "title": "ترجمه جمله‌ها و عبارت‌ها",
       "presentation": "text",
@@ -13,213 +13,218 @@
       "items": [
         {
           "id": "evolve-1-l02-02-tr-01",
+          "time_limit": 60,
           "expected_answer": "He is tall.",
           "translation": "او قدبلند است.",
           "question": "او قدبلند است.",
-          "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
+          "explanation": "صفت بعد از is می‌آید.",
           "hint": "tall = قدبلند",
           "group": "Appearance"
         },
         {
           "id": "evolve-1-l02-02-tr-02",
-          "expected_answer": "She is short.",
-          "translation": "او قدکوتاه است.",
-          "question": "او قدکوتاه است.",
           "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
+          "expected_answer": "She is short.",
+          "translation": "او کوتاه‌قد است.",
+          "question": "او کوتاه‌قد است.",
+          "explanation": "صفت بعد از is می‌آید.",
           "hint": "short = کوتاه‌قد",
           "group": "Appearance"
         },
         {
           "id": "evolve-1-l02-02-tr-03",
-          "expected_answer": "She's really funny.",
-          "translation": "او واقعاً بامزه است.",
-          "question": "او واقعاً بامزه است.",
           "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "really قبل از صفت",
+          "expected_answer": "She's really funny.",
           "accepted_answers": [
             "She is really funny."
           ],
+          "translation": "او واقعاً بامزه است.",
+          "question": "او واقعاً بامزه است.",
+          "explanation": "really قبل از صفت می‌آید.",
+          "hint": "funny = بامزه؛ really برای تأکید",
           "group": "Personality"
         },
         {
           "id": "evolve-1-l02-02-tr-04",
-          "expected_answer": "She's very smart.",
-          "translation": "او بسیار باهوش است.",
-          "question": "او بسیار باهوش است.",
           "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "very = خیلی",
+          "expected_answer": "She's very smart.",
           "accepted_answers": [
             "She is very smart."
           ],
-          "group": "Appearance"
+          "translation": "او خیلی باهوش است.",
+          "question": "او خیلی باهوش است.",
+          "explanation": "very قبل از صفت می‌آید.",
+          "hint": "smart = باهوش",
+          "group": "Personality"
         },
         {
           "id": "evolve-1-l02-02-tr-05",
-          "expected_answer": "He's not tall.",
-          "translation": "او قدبلند نیست.",
-          "question": "او قدبلند نیست.",
           "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "منفی: is not یا isn't",
+          "expected_answer": "He's not tall.",
           "accepted_answers": [
             "He is not tall."
           ],
+          "translation": "او قدبلند نیست.",
+          "question": "او قدبلند نیست.",
+          "explanation": "منفی با is not یا isn’t.",
+          "hint": "منفی فعل be",
           "group": "Appearance"
         },
         {
           "id": "evolve-1-l02-02-tr-06",
-          "expected_answer": "She's not old.",
-          "translation": "او پیر نیست.",
-          "question": "او پیر نیست.",
           "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "ساختار: فاعل + am/is/are + (really/very) + صفت",
+          "expected_answer": "They're not boring.",
           "accepted_answers": [
-            "She is not old."
+            "They are not boring."
           ],
-          "group": "Age"
+          "translation": "آن‌ها خسته‌کننده نیستند.",
+          "question": "آن‌ها خسته‌کننده نیستند.",
+          "explanation": "منفی با are not یا aren’t.",
+          "hint": "boring = خسته‌کننده",
+          "group": "Personality"
         },
         {
           "id": "evolve-1-l02-02-tr-07",
-          "expected_answer": "Both my parents are 50.",
-          "translation": "هر دو والد من ۵۰ ساله هستند.",
-          "question": "هر دو والد من ۵۰ ساله هستند.",
           "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "both = هر دو"
+          "expected_answer": "My brother is tall and funny.",
+          "translation": "برادر من قدبلند و بامزه است.",
+          "question": "برادر من قدبلند و بامزه است.",
+          "explanation": "دو صفت را با and وصل کن.",
+          "hint": "and دو صفت را وصل می‌کند",
+          "group": "Appearance"
         },
         {
           "id": "evolve-1-l02-02-tr-08",
-          "expected_answer": "They're both really funny.",
-          "translation": "هر دوی آن‌ها واقعاً بامزه هستند.",
-          "question": "هر دوی آن‌ها واقعاً بامزه هستند.",
           "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "ساختار: فاعل + am/is/are + (really/very) + صفت",
-          "accepted_answers": [
-            "They are both really funny."
-          ],
+          "expected_answer": "My sister is smart and friendly.",
+          "translation": "خواهر من باهوش و خوش‌برخورد است.",
+          "question": "خواهر من باهوش و خوش‌برخورد است.",
+          "explanation": "دو صفت را با and وصل کن.",
+          "hint": "friendly = خوش‌برخورد",
           "group": "Personality"
         },
         {
           "id": "evolve-1-l02-02-tr-09",
-          "expected_answer": "My grandmother is 85.",
-          "translation": "مادربزرگ من ۸۵ ساله است.",
-          "question": "مادربزرگ من ۸۵ ساله است.",
           "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "ساختار: فاعل + am/is/are + (really/very) + صفت",
-          "group": "Numbers"
+          "expected_answer": "I really like chocolate.",
+          "translation": "من واقعاً شکلات دوست دارم.",
+          "question": "من واقعاً شکلات دوست دارم.",
+          "explanation": "really می‌تواند قبل از فعل بیاید.",
+          "hint": "really قبل از فعل"
         },
         {
           "id": "evolve-1-l02-02-tr-10",
-          "expected_answer": "My parents are both 50.",
-          "translation": "والدین من هر دو ۵۰ ساله هستند.",
-          "question": "والدین من هر دو ۵۰ ساله هستند.",
           "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "ساختار: فاعل + am/is/are + (really/very) + صفت"
+          "expected_answer": "My best friend is funny.",
+          "translation": "بهترین دوست من بامزه است.",
+          "question": "بهترین دوست من بامزه است.",
+          "explanation": "best friend یک عبارت است.",
+          "hint": "best friend = بهترین دوست",
+          "group": "Personality"
         },
         {
           "id": "evolve-1-l02-02-tr-11",
-          "expected_answer": "They're not from Texas.",
-          "translation": "آن‌ها اهل تگزاس نیستند.",
-          "question": "آن‌ها اهل تگزاس نیستند.",
           "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "ساختار: فاعل + am/is/are + (really/very) + صفت",
+          "expected_answer": "We're not in Texas.",
           "accepted_answers": [
-            "They are not from Texas."
-          ]
+            "We are not in Texas."
+          ],
+          "translation": "ما در تگزاس نیستیم.",
+          "question": "ما در تگزاس نیستیم.",
+          "explanation": "منفی با are not.",
+          "hint": "منفی فعل be"
         },
         {
           "id": "evolve-1-l02-02-tr-12",
-          "expected_answer": "She's really funny and friendly.",
-          "translation": "او خیلی بامزه و خوش‌برخورد است.",
-          "question": "او خیلی بامزه و خوش‌برخورد است.",
           "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "ساختار: فاعل + am/is/are + (really/very) + صفت",
+          "expected_answer": "My friends aren't boring.",
           "accepted_answers": [
-            "She is really funny and friendly."
+            "My friends are not boring."
           ],
+          "translation": "دوستانم خسته‌کننده نیستند.",
+          "question": "دوستانم خسته‌کننده نیستند.",
+          "explanation": "با اسم جمع از aren’t استفاده کن.",
+          "hint": "اسم جمع + aren’t",
           "group": "Personality"
-        },
-        {
-          "id": "evolve-1-l02-02-tr-13",
-          "expected_answer": "My best friend is very smart.",
-          "translation": "بهترین دوست من خیلی باهوش است.",
-          "question": "بهترین دوست من خیلی باهوش است.",
-          "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "best friend = بهترین دوست",
-          "group": "Appearance"
-        },
-        {
-          "id": "evolve-1-l02-02-tr-14",
-          "expected_answer": "We aren't in Texas.",
-          "translation": "ما در تگزاس نیستیم.",
-          "question": "ما در تگزاس نیستیم.",
-          "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "ساختار: فاعل + am/is/are + (really/very) + صفت",
-          "accepted_answers": [
-            "We are not in Texas."
-          ]
-        },
-        {
-          "id": "evolve-1-l02-02-tr-15",
-          "expected_answer": "My brother isn't boring.",
-          "translation": "برادرم کسل‌کننده نیست.",
-          "question": "برادرم کسل‌کننده نیست.",
-          "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "boring = کسل‌کننده",
-          "accepted_answers": [
-            "My brother is not boring."
-          ],
-          "group": "Personality"
-        },
-        {
-          "id": "evolve-1-l02-02-tr-16",
-          "expected_answer": "They are very friendly.",
-          "translation": "آن‌ها خیلی خوش‌برخورد هستند.",
-          "question": "آن‌ها خیلی خوش‌برخورد هستند.",
-          "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "ساختار: فاعل + am/is/are + (really/very) + صفت"
-        },
-        {
-          "id": "evolve-1-l02-02-tr-17",
-          "expected_answer": "My friend is shy.",
-          "translation": "دوست من خجالتی است.",
-          "question": "دوست من خجالتی است.",
-          "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "shy = خجالتی",
-          "group": "Personality"
-        },
-        {
-          "id": "evolve-1-l02-02-tr-18",
-          "expected_answer": "Erika isn't old.",
-          "translation": "ریکا پیر نیست.",
-          "question": "ریکا پیر نیست.",
-          "time_limit": 60,
-          "explanation": "به ترتیب صفت، really/very و فعل بودن توجه کن.",
-          "hint": "ساختار: فاعل + am/is/are + (really/very) + صفت",
-          "accepted_answers": [
-            "Erika is not old."
-          ],
-          "group": "Age"
         }
       ]
     },
     {
-      "id": "evolve-1-l02-02-builder",
+      "id": "evolve-1-l02-02-word_translation",
+      "type": "word_translation",
+      "title": "ترجمه با کلمات فارسی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-02-wt-01",
+          "time_limit": 60,
+          "expected_answer": "He is tall.",
+          "translation": "او قدبلند است.",
+          "hint": "tall = قدبلند",
+          "word_bank": [
+            "او",
+            "قدبلند",
+            "است"
+          ],
+          "group": "Appearance"
+        },
+        {
+          "id": "evolve-1-l02-02-wt-02",
+          "time_limit": 60,
+          "expected_answer": "She's really funny.",
+          "accepted_answers": [
+            "She is really funny."
+          ],
+          "translation": "او واقعاً بامزه است.",
+          "hint": "funny = بامزه",
+          "word_bank": [
+            "او",
+            "واقعاً",
+            "بامزه",
+            "است"
+          ],
+          "group": "Personality"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-02-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l02-02-vt-01",
+          "time_limit": 60,
+          "expected_answer": "She's very smart.",
+          "accepted_answers": [
+            "She is very smart."
+          ],
+          "translation": "او خیلی باهوش است.",
+          "question": "او خیلی باهوش است.",
+          "explanation": "very قبل از صفت.",
+          "hint": "smart = باهوش",
+          "group": "Personality"
+        },
+        {
+          "id": "evolve-1-l02-02-vt-02",
+          "time_limit": 60,
+          "expected_answer": "They're not boring.",
+          "accepted_answers": [
+            "They are not boring."
+          ],
+          "translation": "آن‌ها خسته‌کننده نیستند.",
+          "question": "آن‌ها خسته‌کننده نیستند.",
+          "explanation": "منفی be.",
+          "hint": "boring = خسته‌کننده",
+          "group": "Personality"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l02-02-sentence_builder",
       "type": "sentence_builder",
       "title": "جمله‌سازی",
       "presentation": "text",
@@ -227,56 +232,53 @@
       "items": [
         {
           "id": "evolve-1-l02-02-sb-01",
-          "expected_answer": "She's really funny.",
-          "translation": "او واقعاً بامزه است.",
-          "question": "کلمات را به ترتیب درست مرتب کن و جمله بساز.",
-          "hint": "really قبل از صفت funny",
-          "word_bank": [
-            "funny.",
-            "She's",
-            "really"
-          ],
-          "group": "Personality",
           "time_limit": 60,
-          "explanation": "She + is + really + adjective"
+          "expected_answer": "He is tall.",
+          "translation": "او قدبلند است.",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "فاعل + is + صفت",
+          "hint": "tall = قدبلند",
+          "word_bank": [
+            "He",
+            "is",
+            "tall"
+          ],
+          "group": "Appearance"
         },
         {
           "id": "evolve-1-l02-02-sb-02",
-          "expected_answer": "They're both really funny.",
-          "translation": "هر دوی آن‌ها واقعاً بامزه هستند.",
-          "question": "کلمات را به ترتیب درست مرتب کن و جمله بساز.",
-          "hint": "both بعد از فعل بودن",
-          "word_bank": [
-            "funny.",
-            "both",
-            "They're",
-            "really"
-          ],
-          "group": "Personality",
           "time_limit": 60,
-          "explanation": "They are both + really + adjective"
+          "expected_answer": "She's really funny.",
+          "translation": "او واقعاً بامزه است.",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "really قبل از صفت",
+          "hint": "really + صفت",
+          "word_bank": [
+            "She's",
+            "really",
+            "funny."
+          ],
+          "group": "Personality"
         },
         {
           "id": "evolve-1-l02-02-sb-03",
-          "expected_answer": "My best friend is very smart.",
-          "translation": "بهترین دوست من خیلی باهوش است.",
-          "question": "کلمات را به ترتیب درست مرتب کن و جمله بساز.",
-          "hint": "best friend = بهترین دوست",
-          "word_bank": [
-            "smart.",
-            "friend",
-            "My",
-            "very",
-            "best",
-            "is"
-          ],
           "time_limit": 60,
-          "explanation": "My best friend + is + very + smart"
+          "expected_answer": "I really like chocolate.",
+          "translation": "من واقعاً شکلات دوست دارم.",
+          "question": "کلمات را مرتب کن.",
+          "explanation": "really قبل از فعل",
+          "hint": "really + فعل",
+          "word_bank": [
+            "I",
+            "really",
+            "like",
+            "chocolate"
+          ]
         }
       ]
     },
     {
-      "id": "evolve-1-l02-02-grammar-correction",
+      "id": "evolve-1-l02-02-grammar_correction",
       "type": "grammar_correction",
       "title": "اصلاح جمله",
       "presentation": "text",
@@ -284,153 +286,123 @@
       "items": [
         {
           "id": "evolve-1-l02-02-gc-01",
-          "incorrect_sentence": "She are funny.",
-          "expected_answer": "She is funny.",
-          "accepted_answers": [
-            "She's funny."
-          ],
-          "translation": "او بامزه است.",
-          "question": "جملهٔ اشتباه را اصلاح کن.",
-          "hint": "She با is می‌آید.",
           "time_limit": 60,
-          "explanation": "She + is + adjective",
-          "group": "Personality"
+          "expected_answer": "He is tall.",
+          "translation": "او قدبلند است.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "بعد از He از is استفاده کن.",
+          "hint": "فعل بعد از He",
+          "incorrect_sentence": "He are tall.",
+          "group": "Appearance"
         },
         {
           "id": "evolve-1-l02-02-gc-02",
-          "incorrect_sentence": "They is friendly.",
-          "expected_answer": "They are friendly.",
-          "accepted_answers": [
-            "They're friendly."
-          ],
-          "translation": "آن‌ها خوش‌برخورد هستند.",
-          "question": "جملهٔ اشتباه را اصلاح کن.",
-          "hint": "They با are",
           "time_limit": 60,
-          "explanation": "They + are + adjective",
-          "group": "Personality"
-        },
-        {
-          "id": "evolve-1-l02-02-gc-03",
-          "incorrect_sentence": "She's very funnies.",
-          "expected_answer": "She's very funny.",
+          "expected_answer": "My friends aren't boring.",
           "accepted_answers": [
-            "She is very funny."
+            "My friends are not boring."
           ],
-          "translation": "او خیلی بامزه است.",
+          "translation": "دوستانم خسته‌کننده نیستند.",
           "question": "جملهٔ اشتباه را اصلاح کن.",
-          "hint": "صفات جمع نمی‌شوند.",
-          "time_limit": 60,
-          "explanation": "funny بدون s",
+          "explanation": "با اسم جمع aren’t درست است.",
+          "hint": "اسم جمع",
+          "incorrect_sentence": "My friends isn't boring.",
           "group": "Personality"
         }
       ]
     },
     {
-      "id": "evolve-1-l02-02-pnq",
+      "id": "evolve-1-l02-02-positive_negative_question",
       "type": "positive_negative_question",
-      "title": "منفی کردن",
+      "title": "منفی و سؤال",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l02-02-neg-01",
+          "id": "evolve-1-l02-02-pn-01",
+          "time_limit": 60,
           "operation": "negative",
-          "question": "جمله را منفی کن: He's tall.",
-          "expected_answer": "He isn't tall.",
+          "expected_answer": "He's not tall.",
           "accepted_answers": [
-            "He's not tall.",
-            "He is not tall."
+            "He is not tall.",
+            "He isn't tall."
           ],
           "translation": "او قدبلند نیست.",
-          "hint": "is + not",
-          "group": "Appearance",
-          "time_limit": 60,
-          "explanation": "isn't / is not"
+          "question": "جمله را منفی کن: He is tall.",
+          "explanation": "not را بعد از is بگذار.",
+          "hint": "منفی فعل be",
+          "group": "Appearance"
         },
         {
-          "id": "evolve-1-l02-02-neg-02",
-          "operation": "negative",
-          "question": "جمله را منفی کن: They're boring.",
-          "expected_answer": "They aren't boring.",
-          "accepted_answers": [
-            "They're not boring.",
-            "They are not boring."
-          ],
-          "translation": "آن‌ها کسل‌کننده نیستند.",
-          "hint": "are + not",
-          "group": "Personality",
+          "id": "evolve-1-l02-02-pn-02",
           "time_limit": 60,
-          "explanation": "aren't / are not"
-        },
-        {
-          "id": "evolve-1-l02-02-neg-03",
           "operation": "negative",
-          "question": "جمله را منفی کن: She's old.",
-          "expected_answer": "She isn't old.",
+          "expected_answer": "She's not old.",
           "accepted_answers": [
-            "She's not old.",
-            "She is not old."
+            "She is not old.",
+            "She isn't old."
           ],
           "translation": "او پیر نیست.",
-          "hint": "is + not",
-          "group": "Age",
-          "time_limit": 60,
-          "explanation": "isn't / is not"
+          "question": "جمله را منفی کن: She is old.",
+          "explanation": "not را بعد از is بگذار.",
+          "hint": "منفی فعل be",
+          "group": "Age"
         }
       ]
     },
     {
-      "id": "evolve-1-l02-02-choice",
+      "id": "evolve-1-l02-02-multiple_choice",
       "type": "multiple_choice",
-      "title": "سؤالات چندگزینه‌ای",
+      "title": "چندگزینه‌ای",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
           "id": "evolve-1-l02-02-mc-01",
-          "question": "Really و Very با صفت چه می‌کنند؟",
-          "expected_answer": "They make the adjective stronger.",
-          "translation": "صفت را قوی‌تر می‌کنند.",
-          "hint": "درس ۲B کتاب",
-          "options": [
-            "They make the adjective stronger.",
-            "They make the adjective weaker.",
-            "They change the adjective to a verb."
-          ],
           "time_limit": 60,
-          "explanation": "Stronger (++).",
-          "group": "Personality"
+          "expected_answer": "tall",
+          "question": "متضاد short کدام است؟",
+          "translation": "قدبلند",
+          "explanation": "tall متضاد short است.",
+          "hint": "صفت ظاهر",
+          "options": [
+            "tall",
+            "shy",
+            "old",
+            "cool"
+          ],
+          "group": "Appearance"
         },
         {
           "id": "evolve-1-l02-02-mc-02",
-          "question": "کدام جمله درست است؟",
-          "expected_answer": "They're very friendly.",
-          "translation": "آن‌ها خیلی خوش‌برخورد هستند.",
-          "hint": "They با are",
-          "options": [
-            "They're very friendly.",
-            "They're very friendlies.",
-            "They is very friendly."
-          ],
           "time_limit": 60,
-          "explanation": "They are + very + friendly",
+          "expected_answer": "boring",
+          "question": "متضاد interesting کدام است؟",
+          "translation": "خسته‌کننده",
+          "explanation": "boring متضاد interesting است.",
+          "hint": "صفت شخصیت",
+          "options": [
+            "funny",
+            "boring",
+            "smart",
+            "cool"
+          ],
           "group": "Personality"
         },
         {
           "id": "evolve-1-l02-02-mc-03",
-          "question": "متضاد shy چیست؟",
-          "expected_answer": "bold",
-          "translation": "جسور",
-          "hint": "شخصیت",
-          "options": [
-            "bold",
-            "boring",
-            "short"
-          ],
           "time_limit": 60,
-          "explanation": "shy ↔ bold",
-          "group": "Personality"
+          "expected_answer": "really",
+          "question": "I ___ like chocolate.",
+          "translation": "من واقعاً شکلات دوست دارم.",
+          "explanation": "really قبل از فعل برای تأکید.",
+          "hint": "قید شدت قبل از فعل",
+          "options": [
+            "very",
+            "really",
+            "so",
+            "short"
+          ]
         }
       ]
     },
@@ -442,528 +414,516 @@
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l02-02-voc-syn-01",
-          "question": "Synonym: smart",
-          "expected_answer": "clever",
-          "translation": "باهوش، زیرک",
-          "hint": "مترادف نزدیک در همین درس یا درس‌های قبل",
-          "group": "Appearance",
+          "id": "evolve-1-l02-02-voc-01",
           "time_limit": 60,
-          "explanation": "smart و clever در این زمینه نزدیک‌اند."
-        },
-        {
-          "id": "evolve-1-l02-02-voc-syn-02",
-          "question": "Synonym: funny",
-          "expected_answer": "humorous",
-          "translation": "شوخ‌طبع",
-          "hint": "مترادف نزدیک در همین درس یا درس‌های قبل",
-          "group": "Personality",
-          "time_limit": 60,
-          "explanation": "funny و humorous در این زمینه نزدیک‌اند."
-        },
-        {
-          "id": "evolve-1-l02-02-voc-syn-03",
-          "question": "Synonym: pretty",
-          "expected_answer": "lovely",
-          "translation": "دوست‌داشتنی، زیبا",
-          "hint": "مترادف نزدیک در همین درس یا درس‌های قبل",
-          "group": "Appearance",
-          "time_limit": 60,
-          "explanation": "pretty و lovely در این زمینه نزدیک‌اند."
-        },
-        {
-          "id": "evolve-1-l02-02-voc-syn-04",
-          "question": "Synonym: buddy",
-          "expected_answer": "friend",
-          "translation": "دوست",
-          "hint": "مترادف نزدیک در همین درس یا درس‌های قبل",
-          "time_limit": 60,
-          "explanation": "buddy و friend در این زمینه نزدیک‌اند."
-        },
-        {
-          "id": "evolve-1-l02-02-voc-syn-05",
-          "question": "Synonym: personality",
-          "expected_answer": "character",
-          "translation": "شخصیت، ویژگی‌های شخصیتی",
-          "hint": "مترادف نزدیک در همین درس یا درس‌های قبل",
-          "time_limit": 60,
-          "explanation": "personality و character در این زمینه نزدیک‌اند."
-        },
-        {
-          "id": "evolve-1-l02-02-voc-syn-06",
-          "question": "Synonym: fam",
-          "expected_answer": "family",
-          "translation": "خانواده",
-          "hint": "مترادف نزدیک در همین درس یا درس‌های قبل",
-          "time_limit": 60,
-          "explanation": "fam و family در این زمینه نزدیک‌اند."
-        },
-        {
-          "id": "evolve-1-l02-02-voc-syn-07",
-          "question": "Synonym: seem",
-          "expected_answer": "look",
-          "translation": "نگاه کردن",
-          "hint": "مترادف نزدیک در همین درس یا درس‌های قبل",
-          "time_limit": 60,
-          "explanation": "seem و look در این زمینه نزدیک‌اند."
-        },
-        {
-          "id": "evolve-1-l02-02-voc-opp-01",
-          "question": "Opposite: elderly",
-          "expected_answer": "young",
-          "translation": "جوان",
-          "hint": "متضاد را از واژگان درس انتخاب کن",
-          "time_limit": 60,
-          "explanation": "elderly ↔ young"
-        },
-        {
-          "id": "evolve-1-l02-02-voc-opp-02",
           "question": "Opposite: short",
           "expected_answer": "tall",
-          "translation": "قدبلند",
-          "hint": "متضاد صفت یا فعل",
-          "group": "Appearance",
-          "time_limit": 60,
-          "explanation": "short ↔ tall"
+          "translation": "کوتاه‌قد",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "short = کوتاه‌قد",
+          "group": "Appearance"
         },
         {
-          "id": "evolve-1-l02-02-voc-opp-03",
+          "id": "evolve-1-l02-02-voc-02",
+          "time_limit": 60,
+          "question": "Opposite: tall",
+          "expected_answer": "short",
+          "translation": "قدبلند",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "tall = قدبلند",
+          "group": "Appearance"
+        },
+        {
+          "id": "evolve-1-l02-02-voc-03",
+          "time_limit": 60,
+          "question": "Synonym: pretty",
+          "expected_answer": "beautiful",
+          "translation": "زیبا",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "pretty = زیبا",
+          "group": "Appearance"
+        },
+        {
+          "id": "evolve-1-l02-02-voc-04",
+          "time_limit": 60,
           "question": "Opposite: boring",
           "expected_answer": "interesting",
-          "translation": "جالب",
-          "hint": "متضاد صفت یا فعل",
-          "group": "Personality",
-          "time_limit": 60,
-          "explanation": "boring ↔ interesting"
+          "translation": "خسته‌کننده",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "boring = خسته‌کننده",
+          "group": "Personality"
         },
         {
-          "id": "evolve-1-l02-02-voc-opp-04",
+          "id": "evolve-1-l02-02-voc-05",
+          "time_limit": 60,
+          "question": "Synonym: funny",
+          "expected_answer": "humorous",
+          "translation": "بامزه",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "funny = بامزه",
+          "group": "Personality"
+        },
+        {
+          "id": "evolve-1-l02-02-voc-06",
+          "time_limit": 60,
+          "question": "Synonym: smart",
+          "expected_answer": "clever",
+          "translation": "باهوش",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "smart = باهوش",
+          "group": "Personality"
+        },
+        {
+          "id": "evolve-1-l02-02-voc-07",
+          "time_limit": 60,
           "question": "Opposite: smart",
           "expected_answer": "stupid",
-          "translation": "احمق، کم‌عقل",
-          "hint": "متضاد صفت یا فعل",
-          "group": "Appearance",
-          "time_limit": 60,
-          "explanation": "smart ↔ stupid"
+          "translation": "باهوش",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "smart = باهوش",
+          "group": "Personality"
         },
         {
-          "id": "evolve-1-l02-02-voc-opp-05",
+          "id": "evolve-1-l02-02-voc-08",
+          "time_limit": 60,
           "question": "Opposite: shy",
           "expected_answer": "bold",
-          "translation": "جسور، بی‌باک",
-          "hint": "متضاد صفت یا فعل",
-          "group": "Personality",
-          "time_limit": 60,
-          "explanation": "shy ↔ bold"
+          "translation": "خجالتی",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "shy = خجالتی",
+          "group": "Personality"
         },
         {
-          "id": "evolve-1-l02-02-voc-opp-06",
-          "question": "Opposite: find",
-          "expected_answer": "lose",
-          "translation": "گم کردن",
-          "hint": "متضاد صفت یا فعل",
+          "id": "evolve-1-l02-02-voc-09",
           "time_limit": 60,
-          "explanation": "find ↔ lose"
+          "question": "Opposite: funny",
+          "expected_answer": "serious",
+          "translation": "بامزه",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "funny = بامزه",
+          "group": "Personality"
+        },
+        {
+          "id": "evolve-1-l02-02-voc-10",
+          "time_limit": 60,
+          "question": "Synonym: elderly",
+          "expected_answer": "old",
+          "translation": "سالمند",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "elderly = سالمند",
+          "group": "Age"
+        },
+        {
+          "id": "evolve-1-l02-02-voc-11",
+          "time_limit": 60,
+          "question": "Opposite: elderly",
+          "expected_answer": "young",
+          "translation": "سالمند",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "elderly = سالمند",
+          "group": "Age"
+        },
+        {
+          "id": "evolve-1-l02-02-voc-12",
+          "time_limit": 60,
+          "question": "Synonym: buddy",
+          "expected_answer": "friend",
+          "translation": "رفیق",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "buddy = رفیق"
+        },
+        {
+          "id": "evolve-1-l02-02-voc-13",
+          "time_limit": 60,
+          "question": "Opposite: far",
+          "expected_answer": "near",
+          "translation": "دور",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "far = دور"
+        },
+        {
+          "id": "evolve-1-l02-02-voc-14",
+          "time_limit": 60,
+          "question": "Synonym: a little bit",
+          "expected_answer": "slightly",
+          "translation": "کمی",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "a little bit = کمی"
+        },
+        {
+          "id": "evolve-1-l02-02-voc-15",
+          "time_limit": 60,
+          "question": "Synonym: like",
+          "expected_answer": "love",
+          "translation": "دوست داشتن",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "like = دوست داشتن"
+        },
+        {
+          "id": "evolve-1-l02-02-voc-16",
+          "time_limit": 60,
+          "question": "Synonym: character",
+          "expected_answer": "personality",
+          "translation": "شخصیت",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "character = شخصیت"
         }
       ]
     },
     {
       "id": "evolve-1-l02-02-dictation",
       "type": "dictation",
-      "title": "املای واژه‌ها",
+      "title": "دیکته",
       "presentation": "audio",
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l02-02-dic-a-01",
+          "id": "evolve-1-l02-02-dic-age-01",
+          "time_limit": 60,
           "expected_answer": "elderly",
-          "translation": "سالخورده",
+          "translation": "سالمند، سالخورده",
           "question": "elderly",
-          "hint": "سالخورده",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سالمند، سالخورده",
           "presentation": "audio",
-          "group": "Age",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Age"
         },
         {
-          "id": "evolve-1-l02-02-dic-a-02",
-          "expected_answer": "aged",
-          "translation": "مسن، سالخورده",
-          "question": "aged",
-          "hint": "مسن، سالخورده",
-          "presentation": "audio",
-          "group": "Age",
+          "id": "evolve-1-l02-02-dic-age-02",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-a-03",
           "expected_answer": "youth",
-          "translation": "جوانی، دورهٔ جوانی",
+          "translation": "جوانی؛ دوران جوانی",
           "question": "youth",
-          "hint": "جوانی، دورهٔ جوانی",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "جوانی؛ دوران جوانی",
           "presentation": "audio",
-          "group": "Age",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Age"
         },
         {
-          "id": "evolve-1-l02-02-dic-a-04",
-          "expected_answer": "young people",
-          "translation": "جوانان",
-          "question": "young people",
-          "hint": "جوانان",
-          "presentation": "audio",
-          "group": "Age",
+          "id": "evolve-1-l02-02-dic-app-01",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-p-01",
           "expected_answer": "short",
-          "translation": "کوتاه‌قد",
+          "translation": "کوتاه‌قد؛ کوتاه",
           "question": "short",
-          "hint": "کوتاه‌قد",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "کوتاه‌قد؛ کوتاه",
           "presentation": "audio",
-          "group": "Appearance",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Appearance"
         },
         {
-          "id": "evolve-1-l02-02-dic-p-02",
+          "id": "evolve-1-l02-02-dic-app-02",
+          "time_limit": 60,
           "expected_answer": "tall",
           "translation": "قدبلند",
           "question": "tall",
+          "explanation": "واژه را با املای درست بنویس.",
           "hint": "قدبلند",
           "presentation": "audio",
-          "group": "Appearance",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Appearance"
         },
         {
-          "id": "evolve-1-l02-02-dic-p-03",
+          "id": "evolve-1-l02-02-dic-app-03",
+          "time_limit": 60,
           "expected_answer": "pretty",
           "translation": "زیبا، خوشگل",
           "question": "pretty",
+          "explanation": "واژه را با املای درست بنویس.",
           "hint": "زیبا، خوشگل",
           "presentation": "audio",
-          "group": "Appearance",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Appearance"
         },
         {
-          "id": "evolve-1-l02-02-dic-p-04",
-          "expected_answer": "lovely",
-          "translation": "دوست‌داشتنی، زیبا",
-          "question": "lovely",
-          "hint": "دوست‌داشتنی، زیبا",
+          "id": "evolve-1-l02-02-dic-per-01",
+          "time_limit": 60,
+          "expected_answer": "boring",
+          "translation": "خسته‌کننده، حوصله‌سربر",
+          "question": "boring",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "خسته‌کننده، حوصله‌سربر",
           "presentation": "audio",
-          "group": "Appearance",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Personality"
         },
         {
-          "id": "evolve-1-l02-02-dic-p-05",
-          "expected_answer": "smart",
-          "translation": "باهوش",
-          "question": "smart",
-          "hint": "باهوش",
-          "presentation": "audio",
-          "group": "Appearance",
+          "id": "evolve-1-l02-02-dic-per-02",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-r-01",
           "expected_answer": "funny",
           "translation": "بامزه، خنده‌دار",
           "question": "funny",
+          "explanation": "واژه را با املای درست بنویس.",
           "hint": "بامزه، خنده‌دار",
           "presentation": "audio",
-          "group": "Personality",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Personality"
         },
         {
-          "id": "evolve-1-l02-02-dic-r-02",
-          "expected_answer": "boring",
-          "translation": "کسل‌کننده",
-          "question": "boring",
-          "hint": "کسل‌کننده",
-          "presentation": "audio",
-          "group": "Personality",
+          "id": "evolve-1-l02-02-dic-per-03",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-r-03",
           "expected_answer": "friendly",
-          "translation": "خوش‌برخورد، دوستانه",
+          "translation": "دوستانه، خوش‌برخورد",
           "question": "friendly",
-          "hint": "خوش‌برخورد، دوستانه",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دوستانه، خوش‌برخورد",
           "presentation": "audio",
-          "group": "Personality",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Personality"
         },
         {
-          "id": "evolve-1-l02-02-dic-r-04",
+          "id": "evolve-1-l02-02-dic-per-04",
+          "time_limit": 60,
           "expected_answer": "interesting",
-          "translation": "جالب",
+          "translation": "جالب، جذاب",
           "question": "interesting",
-          "hint": "جالب",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "جالب، جذاب",
           "presentation": "audio",
-          "group": "Personality",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Personality"
         },
         {
-          "id": "evolve-1-l02-02-dic-r-05",
+          "id": "evolve-1-l02-02-dic-per-05",
+          "time_limit": 60,
           "expected_answer": "shy",
-          "translation": "خجالتی",
+          "translation": "خجالتی، کم‌رو",
           "question": "shy",
-          "hint": "خجالتی",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "خجالتی، کم‌رو",
           "presentation": "audio",
-          "group": "Personality",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Personality"
         },
         {
-          "id": "evolve-1-l02-02-dic-r-06",
+          "id": "evolve-1-l02-02-dic-per-06",
+          "time_limit": 60,
+          "expected_answer": "smart",
+          "translation": "باهوش، زرنگ",
+          "question": "smart",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "باهوش، زرنگ",
+          "presentation": "audio",
+          "group": "Personality"
+        },
+        {
+          "id": "evolve-1-l02-02-dic-per-07",
+          "time_limit": 60,
+          "expected_answer": "cool",
+          "translation": "باحال، جذاب",
+          "question": "cool",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "باحال، جذاب",
+          "presentation": "audio",
+          "group": "Personality"
+        },
+        {
+          "id": "evolve-1-l02-02-dic-per-08",
+          "time_limit": 60,
+          "expected_answer": "humorous",
+          "translation": "شوخ‌طبع، بامزه",
+          "question": "humorous",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "شوخ‌طبع، بامزه",
+          "presentation": "audio",
+          "group": "Personality"
+        },
+        {
+          "id": "evolve-1-l02-02-dic-per-09",
+          "time_limit": 60,
           "expected_answer": "clever",
           "translation": "باهوش، زیرک",
           "question": "clever",
+          "explanation": "واژه را با املای درست بنویس.",
           "hint": "باهوش، زیرک",
           "presentation": "audio",
-          "group": "Personality",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Personality"
         },
         {
-          "id": "evolve-1-l02-02-dic-r-07",
-          "expected_answer": "stupid",
-          "translation": "احمق، کم‌عقل",
-          "question": "stupid",
-          "hint": "احمق، کم‌عقل",
-          "presentation": "audio",
-          "group": "Personality",
+          "id": "evolve-1-l02-02-dic-per-10",
           "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-r-08",
           "expected_answer": "bold",
           "translation": "جسور، بی‌باک",
           "question": "bold",
+          "explanation": "واژه را با املای درست بنویس.",
           "hint": "جسور، بی‌باک",
           "presentation": "audio",
-          "group": "Personality",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Personality"
         },
         {
-          "id": "evolve-1-l02-02-dic-r-09",
-          "expected_answer": "humorous",
-          "translation": "شوخ‌طبع",
-          "question": "humorous",
-          "hint": "شوخ‌طبع",
+          "id": "evolve-1-l02-02-dic-per-11",
+          "time_limit": 60,
+          "expected_answer": "serious",
+          "translation": "جدی",
+          "question": "serious",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "جدی",
           "presentation": "audio",
-          "group": "Personality",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Personality"
         },
         {
-          "id": "evolve-1-l02-02-dic-r-10",
+          "id": "evolve-1-l02-02-dic-per-12",
+          "time_limit": 60,
+          "expected_answer": "stupid",
+          "translation": "کم‌هوش؛ احمقانه",
+          "question": "stupid",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "کم‌هوش؛ احمقانه",
+          "presentation": "audio",
+          "group": "Personality"
+        },
+        {
+          "id": "evolve-1-l02-02-dic-per-13",
+          "time_limit": 60,
           "expected_answer": "intimate",
-          "translation": "صمیمی، نزدیک",
+          "translation": "صمیمی، نزدیک و خصوصی",
           "question": "intimate",
-          "hint": "صمیمی، نزدیک",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "صمیمی، نزدیک و خصوصی",
           "presentation": "audio",
-          "group": "Personality",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-n-01",
-          "expected_answer": "twenty-four",
-          "translation": "بیست‌وچهار",
-          "question": "twenty-four",
-          "hint": "بیست‌وچهار",
-          "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-n-02",
-          "expected_answer": "eighty-five",
-          "translation": "هشتاد‌وپنج",
-          "question": "eighty-five",
-          "hint": "هشتاد‌وپنج",
-          "presentation": "audio",
-          "group": "Numbers",
-          "time_limit": 60,
-          "explanation": "املای واژه را با دقت بنویس."
+          "group": "Personality"
         },
         {
           "id": "evolve-1-l02-02-dic-o-01",
-          "expected_answer": "buddy",
-          "translation": "رفیق، دوست",
-          "question": "buddy",
-          "hint": "رفیق، دوست",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
+          "expected_answer": "really",
+          "translation": "واقعاً؛ خیلی",
+          "question": "really",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "واقعاً؛ خیلی",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-02-dic-o-02",
-          "expected_answer": "best friend",
-          "translation": "بهترین دوست",
-          "question": "best friend",
-          "hint": "بهترین دوست",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-o-03",
-          "expected_answer": "fam",
-          "translation": "خانواده (خودمانی)",
-          "question": "fam",
-          "hint": "خانواده (خودمانی)",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-o-04",
-          "expected_answer": "college student",
-          "translation": "دانشجوی دانشگاه",
-          "question": "college student",
-          "hint": "دانشجوی دانشگاه",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-o-05",
-          "expected_answer": "seem",
-          "translation": "به نظر رسیدن",
-          "question": "seem",
-          "hint": "به نظر رسیدن",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-o-06",
-          "expected_answer": "look like",
-          "translation": "شبیه بودن به",
-          "question": "look like",
-          "hint": "شبیه بودن به",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-o-07",
-          "expected_answer": "lose",
-          "translation": "گم کردن",
-          "question": "lose",
-          "hint": "گم کردن",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-o-08",
-          "expected_answer": "really",
-          "translation": "واقعاً، خیلی",
-          "question": "really",
-          "hint": "واقعاً، خیلی",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-o-09",
           "expected_answer": "very",
           "translation": "خیلی، بسیار",
           "question": "very",
+          "explanation": "واژه را با املای درست بنویس.",
           "hint": "خیلی، بسیار",
-          "presentation": "audio",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-02-dic-o-03",
           "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
+          "expected_answer": "so",
+          "translation": "خیلی، آن‌قدر",
+          "question": "so",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "خیلی، آن‌قدر",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-02-dic-o-04",
+          "time_limit": 60,
+          "expected_answer": "best friend",
+          "translation": "بهترین دوست",
+          "question": "best friend",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بهترین دوست",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-02-dic-o-05",
+          "time_limit": 60,
+          "expected_answer": "buddy",
+          "translation": "رفیق، دوست صمیمی",
+          "question": "buddy",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "رفیق، دوست صمیمی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-02-dic-o-06",
+          "time_limit": 60,
+          "expected_answer": "a little bit",
+          "translation": "کمی، اندکی",
+          "question": "a little bit",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "کمی، اندکی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-02-dic-o-07",
+          "time_limit": 60,
+          "expected_answer": "slightly",
+          "translation": "اندکی، کمی",
+          "question": "slightly",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "اندکی، کمی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-02-dic-o-08",
+          "time_limit": 60,
+          "expected_answer": "character",
+          "translation": "شخصیت، منش",
+          "question": "character",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "شخصیت، منش",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l02-02-dic-o-09",
+          "time_limit": 60,
+          "expected_answer": "personality",
+          "translation": "شخصیت، خصوصیات رفتاری",
+          "question": "personality",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "شخصیت، خصوصیات رفتاری",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-02-dic-o-10",
-          "expected_answer": "so",
-          "translation": "خیلی، این‌قدر",
-          "question": "so",
-          "hint": "خیلی، این‌قدر",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
+          "expected_answer": "appearance",
+          "translation": "ظاهر، قیافه",
+          "question": "appearance",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ظاهر، قیافه",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-02-dic-o-11",
-          "expected_answer": "above",
-          "translation": "بالای، بالاتر از",
-          "question": "above",
-          "hint": "بالای، بالاتر از",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
+          "expected_answer": "far",
+          "translation": "دور",
+          "question": "far",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دور",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-02-dic-o-12",
-          "expected_answer": "over",
-          "translation": "بالای، بر فراز",
-          "question": "over",
-          "hint": "بالای، بر فراز",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
+          "expected_answer": "near",
+          "translation": "نزدیک",
+          "question": "near",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "نزدیک",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-02-dic-o-13",
-          "expected_answer": "higher",
-          "translation": "بالاتر",
-          "question": "higher",
-          "hint": "بالاتر",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
+          "expected_answer": "chocolate",
+          "translation": "شکلات",
+          "question": "chocolate",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "شکلات",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-02-dic-o-14",
-          "expected_answer": "character",
-          "translation": "شخصیت، ویژگی‌های شخصیتی",
-          "question": "character",
-          "hint": "شخصیت، ویژگی‌های شخصیتی",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
+          "expected_answer": "like",
+          "translation": "دوست داشتن؛ مانندِ",
+          "question": "like",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دوست داشتن؛ مانندِ",
+          "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-02-dic-o-15",
-          "expected_answer": "personality",
-          "translation": "شخصیت",
-          "question": "personality",
-          "hint": "شخصیت",
-          "presentation": "audio",
           "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
-        },
-        {
-          "id": "evolve-1-l02-02-dic-o-16",
-          "expected_answer": "days",
-          "translation": "روزها",
-          "question": "days",
-          "hint": "روزها",
-          "presentation": "audio",
-          "time_limit": 60,
-          "explanation": "املای واژه یا عبارت را با دقت بنویس."
+          "expected_answer": "love",
+          "translation": "عاشق بودن؛ خیلی دوست داشتن",
+          "question": "love",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "عاشق بودن؛ خیلی دوست داشتن",
+          "presentation": "audio"
         }
       ]
     }
@@ -973,31 +933,19 @@
       {
         "word": "elderly",
         "ipa": "/ˈeldərli/",
-        "meaning": "سالخورده",
-        "category": "Age"
-      },
-      {
-        "word": "aged",
-        "ipa": "/eɪdʒd/",
-        "meaning": "مسن، سالخورده",
+        "meaning": "سالمند، سالخورده",
         "category": "Age"
       },
       {
         "word": "youth",
         "ipa": "/juːθ/",
-        "meaning": "جوانی، دورهٔ جوانی",
-        "category": "Age"
-      },
-      {
-        "word": "young people",
-        "ipa": "/jʌŋ ˈpiːpəl/",
-        "meaning": "جوانان",
+        "meaning": "جوانی؛ دوران جوانی",
         "category": "Age"
       },
       {
         "word": "short",
         "ipa": "/ʃɔːrt/",
-        "meaning": "کوتاه‌قد",
+        "meaning": "کوتاه‌قد؛ کوتاه",
         "category": "Appearance"
       },
       {
@@ -1013,16 +961,10 @@
         "category": "Appearance"
       },
       {
-        "word": "lovely",
-        "ipa": "/ˈlʌvli/",
-        "meaning": "دوست‌داشتنی، زیبا",
-        "category": "Appearance"
-      },
-      {
-        "word": "smart",
-        "ipa": "/smɑːrt/",
-        "meaning": "باهوش",
-        "category": "Appearance"
+        "word": "boring",
+        "ipa": "/ˈbɔːrɪŋ/",
+        "meaning": "خسته‌کننده، حوصله‌سربر",
+        "category": "Personality"
       },
       {
         "word": "funny",
@@ -1031,27 +973,39 @@
         "category": "Personality"
       },
       {
-        "word": "boring",
-        "ipa": "/ˈbɔːrɪŋ/",
-        "meaning": "کسل‌کننده",
-        "category": "Personality"
-      },
-      {
         "word": "friendly",
         "ipa": "/ˈfrendli/",
-        "meaning": "خوش‌برخورد، دوستانه",
+        "meaning": "دوستانه، خوش‌برخورد",
         "category": "Personality"
       },
       {
         "word": "interesting",
         "ipa": "/ˈɪntrəstɪŋ/",
-        "meaning": "جالب",
+        "meaning": "جالب، جذاب",
         "category": "Personality"
       },
       {
         "word": "shy",
         "ipa": "/ʃaɪ/",
-        "meaning": "خجالتی",
+        "meaning": "خجالتی، کم‌رو",
+        "category": "Personality"
+      },
+      {
+        "word": "smart",
+        "ipa": "/smɑːrt/",
+        "meaning": "باهوش، زرنگ",
+        "category": "Personality"
+      },
+      {
+        "word": "cool",
+        "ipa": "/kuːl/",
+        "meaning": "باحال، جذاب",
+        "category": "Personality"
+      },
+      {
+        "word": "humorous",
+        "ipa": "/ˈhjuːmərəs/",
+        "meaning": "شوخ‌طبع، بامزه",
         "category": "Personality"
       },
       {
@@ -1061,80 +1015,33 @@
         "category": "Personality"
       },
       {
-        "word": "stupid",
-        "ipa": "/ˈstuːpɪd/",
-        "meaning": "احمق، کم‌عقل",
-        "category": "Personality"
-      },
-      {
         "word": "bold",
         "ipa": "/boʊld/",
         "meaning": "جسور، بی‌باک",
         "category": "Personality"
       },
       {
-        "word": "humorous",
-        "ipa": "/ˈhjuːmərəs/",
-        "meaning": "شوخ‌طبع",
+        "word": "serious",
+        "ipa": "/ˈsɪriəs/",
+        "meaning": "جدی",
+        "category": "Personality"
+      },
+      {
+        "word": "stupid",
+        "ipa": "/ˈstuːpɪd/",
+        "meaning": "کم‌هوش؛ احمقانه",
         "category": "Personality"
       },
       {
         "word": "intimate",
         "ipa": "/ˈɪntəmət/",
-        "meaning": "صمیمی، نزدیک",
+        "meaning": "صمیمی، نزدیک و خصوصی",
         "category": "Personality"
-      },
-      {
-        "word": "twenty-four",
-        "ipa": "/ˌtwenti ˈfɔːr/",
-        "meaning": "بیست‌وچهار",
-        "category": "Numbers"
-      },
-      {
-        "word": "eighty-five",
-        "ipa": "/ˌeɪti ˈfaɪv/",
-        "meaning": "هشتاد‌وپنج",
-        "category": "Numbers"
-      },
-      {
-        "word": "buddy",
-        "ipa": "/ˈbʌdi/",
-        "meaning": "رفیق، دوست"
-      },
-      {
-        "word": "best friend",
-        "ipa": "/best frend/",
-        "meaning": "بهترین دوست"
-      },
-      {
-        "word": "fam",
-        "ipa": "/fæm/",
-        "meaning": "خانواده (خودمانی)"
-      },
-      {
-        "word": "college student",
-        "ipa": "/ˈkɑːlɪdʒ ˈstuːdənt/",
-        "meaning": "دانشجوی دانشگاه"
-      },
-      {
-        "word": "seem",
-        "ipa": "/siːm/",
-        "meaning": "به نظر رسیدن"
-      },
-      {
-        "word": "look like",
-        "ipa": "/lʊk laɪk/",
-        "meaning": "شبیه بودن به"
-      },
-      {
-        "word": "lose",
-        "ipa": "/luːz/",
-        "meaning": "گم کردن"
       },
       {
         "word": "really",
         "ipa": "/ˈrɪəli/",
-        "meaning": "واقعاً، خیلی"
+        "meaning": "واقعاً؛ خیلی"
       },
       {
         "word": "very",
@@ -1144,103 +1051,145 @@
       {
         "word": "so",
         "ipa": "/soʊ/",
-        "meaning": "خیلی، این‌قدر"
+        "meaning": "خیلی، آن‌قدر"
       },
       {
-        "word": "above",
-        "ipa": "/əˈbʌv/",
-        "meaning": "بالای، بالاتر از"
+        "word": "best friend",
+        "ipa": "/ˌbest ˈfrend/",
+        "meaning": "بهترین دوست"
       },
       {
-        "word": "over",
-        "ipa": "/ˈoʊvər/",
-        "meaning": "بالای، بر فراز"
+        "word": "buddy",
+        "ipa": "/ˈbʌdi/",
+        "meaning": "رفیق، دوست صمیمی"
       },
       {
-        "word": "higher",
-        "ipa": "/ˈhaɪər/",
-        "meaning": "بالاتر"
+        "word": "a little bit",
+        "ipa": "/ə ˈlɪtəl bɪt/",
+        "meaning": "کمی، اندکی"
+      },
+      {
+        "word": "slightly",
+        "ipa": "/ˈslaɪtli/",
+        "meaning": "اندکی، کمی"
       },
       {
         "word": "character",
         "ipa": "/ˈkærəktər/",
-        "meaning": "شخصیت، ویژگی‌های شخصیتی"
+        "meaning": "شخصیت، منش"
       },
       {
         "word": "personality",
-        "ipa": "/ˌpɜːrsəˈnæləti/",
-        "meaning": "شخصیت"
+        "ipa": "/ˌpɝːsəˈnæləti/",
+        "meaning": "شخصیت، خصوصیات رفتاری"
       },
       {
-        "word": "days",
-        "ipa": "/deɪz/",
-        "meaning": "روزها"
+        "word": "appearance",
+        "ipa": "/əˈpɪrəns/",
+        "meaning": "ظاهر، قیافه"
+      },
+      {
+        "word": "far",
+        "ipa": "/fɑːr/",
+        "meaning": "دور"
+      },
+      {
+        "word": "near",
+        "ipa": "/nɪr/",
+        "meaning": "نزدیک"
+      },
+      {
+        "word": "chocolate",
+        "ipa": "/ˈtʃɔːklət/",
+        "meaning": "شکلات"
+      },
+      {
+        "word": "like",
+        "ipa": "/laɪk/",
+        "meaning": "دوست داشتن؛ مانندِ"
+      },
+      {
+        "word": "love",
+        "ipa": "/lʌv/",
+        "meaning": "عاشق بودن؛ خیلی دوست داشتن"
       }
     ],
     "sentences": [
       {
-        "en": "She is funny.",
-        "fa": "او بامزه است."
+        "en": "He's not old. He's young.",
+        "fa": "او پیر نیست؛ جوان است."
+      },
+      {
+        "en": "She's not from Miami.",
+        "fa": "او اهل میامی نیست."
+      },
+      {
+        "en": "We're not in Texas.",
+        "fa": "ما در تگزاس نیستیم."
+      },
+      {
+        "en": "They're not boring.",
+        "fa": "آن‌ها خسته‌کننده نیستند."
+      },
+      {
+        "en": "My friends aren't boring.",
+        "fa": "دوستانم خسته‌کننده نیستند."
       },
       {
         "en": "He is tall.",
         "fa": "او قدبلند است."
       },
       {
-        "en": "My mother is short.",
-        "fa": "مادر من قدکوتاه است."
-      },
-      {
-        "en": "They are friendly.",
-        "fa": "آن‌ها خوش‌برخورد هستند."
-      },
-      {
-        "en": "My sister is smart.",
-        "fa": "خواهر من باهوش است."
+        "en": "She is short.",
+        "fa": "او کوتاه‌قد است."
       },
       {
         "en": "She's really funny.",
         "fa": "او واقعاً بامزه است."
       },
       {
-        "en": "He's really tall.",
-        "fa": "او خیلی قدبلند است."
-      },
-      {
         "en": "She's very smart.",
-        "fa": "او بسیار باهوش است."
+        "fa": "او خیلی باهوش است."
       },
       {
-        "en": "She's very interesting.",
-        "fa": "او خیلی جالب است."
+        "en": "He's really smart.",
+        "fa": "او واقعاً باهوش است."
       },
       {
-        "en": "He is really young.",
-        "fa": "او واقعاً جوان است."
-      },
-      {
-        "en": "They are very friendly.",
+        "en": "They are so friendly.",
         "fa": "آن‌ها خیلی خوش‌برخورد هستند."
-      },
-      {
-        "en": "My brother is really funny.",
-        "fa": "برادرم واقعاً بامزه است."
-      },
-      {
-        "en": "My grandmother is very interesting.",
-        "fa": "مادربزرگ من خیلی جالب است."
       },
       {
         "en": "She's so funny.",
         "fa": "او خیلی بامزه است."
       },
       {
-        "en": "He's so smart.",
-        "fa": "او خیلی باهوش است."
+        "en": "My friend is shy.",
+        "fa": "دوست من خجالتی است."
       },
       {
-        "en": "They are so friendly.",
-        "fa": "آن‌ها خیلی خوش‌برخورد هستند."
+        "en": "I really like chocolate.",
+        "fa": "من واقعاً شکلات دوست دارم."
+      },
+      {
+        "en": "My brother is tall and funny.",
+        "fa": "برادر من قدبلند و بامزه است."
+      },
+      {
+        "en": "My sister is smart and friendly.",
+        "fa": "خواهر من باهوش و خوش‌برخورد است."
+      },
+      {
+        "en": "My friend is shy, but she's very nice.",
+        "fa": "دوست من خجالتی است، اما خیلی مهربان است."
+      },
+      {
+        "en": "My grandfather is old, but he's really interesting.",
+        "fa": "پدربزرگ من پیر است، اما واقعاً جالب است."
+      },
+      {
+        "en": "My best friend is funny.",
+        "fa": "بهترین دوست من بامزه است."
       },
       {
         "en": "He's not tall.",
@@ -1251,136 +1200,40 @@
         "fa": "او پیر نیست."
       },
       {
-        "en": "They're not boring.",
-        "fa": "آن‌ها کسل‌کننده نیستند."
-      },
-      {
-        "en": "We're in Texas.",
-        "fa": "ما در تگزاس هستیم."
-      },
-      {
-        "en": "We're not in Texas.",
-        "fa": "ما در تگزاس نیستیم."
-      },
-      {
-        "en": "Both my parents are 50.",
-        "fa": "هر دو والد من ۵۰ ساله هستند."
-      },
-      {
-        "en": "They're both really funny.",
-        "fa": "هر دوی آن‌ها واقعاً بامزه هستند."
-      },
-      {
-        "en": "She is short.",
-        "fa": "او قدکوتاه است."
-      },
-      {
-        "en": "My father is old.",
-        "fa": "پدر من مسن است."
-      },
-      {
-        "en": "My mother is young.",
-        "fa": "مادر من جوان است."
-      },
-      {
-        "en": "My brother is really tall.",
-        "fa": "برادرم واقعاً قدبلند است."
-      },
-      {
-        "en": "She's very beautiful.",
-        "fa": "او بسیار زیباست."
-      },
-      {
-        "en": "My sister is funny.",
-        "fa": "خواهرم بامزه است."
-      },
-      {
-        "en": "He's really smart.",
-        "fa": "او خیلی باهوش است."
-      },
-      {
-        "en": "She's very friendly.",
-        "fa": "او خیلی خوش‌برخورد است."
-      },
-      {
-        "en": "My friend is shy.",
-        "fa": "دوست من خجالتی است."
-      },
-      {
-        "en": "My brother isn't boring.",
-        "fa": "برادرم کسل‌کننده نیست."
+        "en": "He isn't shy.",
+        "fa": "او خجالتی نیست."
       },
       {
         "en": "They're really interesting.",
         "fa": "آن‌ها واقعاً جالب هستند."
       },
       {
-        "en": "My parents are both 50.",
-        "fa": "والدین من هر دو ۵۰ ساله هستند."
-      },
-      {
-        "en": "They're not from Texas.",
-        "fa": "آن‌ها اهل تگزاس نیستند."
-      },
-      {
-        "en": "My grandmother is 85.",
-        "fa": "مادربزرگ من ۸۵ ساله است."
-      },
-      {
         "en": "She's really funny and friendly.",
         "fa": "او خیلی بامزه و خوش‌برخورد است."
-      },
-      {
-        "en": "My best friend is very smart.",
-        "fa": "بهترین دوست من خیلی باهوش است."
-      },
-      {
-        "en": "He isn't shy.",
-        "fa": "او خجالتی نیست."
-      },
-      {
-        "en": "We're both students.",
-        "fa": "ما هر دو دانشجو هستیم."
-      },
-      {
-        "en": "Erika isn't old.",
-        "fa": "ریکا پیر نیست."
-      },
-      {
-        "en": "My parents aren't from Miami.",
-        "fa": "والدین من اهل میامی نیستند."
-      },
-      {
-        "en": "My friends aren't boring.",
-        "fa": "دوستان من کسل‌کننده نیستند."
-      },
-      {
-        "en": "Filip isn't American.",
-        "fa": "فیلیپ آمریکایی نیست."
       }
     ],
     "grammar": [
       {
-        "title": "صفات با am / is / are",
-        "explanation": "برای توصیف افراد، بعد از فعل بودن صفت می‌آید. صفت برای جمع تغییر نمی‌کند: They are smart (نه smarts).",
+        "title": "منفی کردن فعل be",
+        "explanation": "برای منفی کردن، not را بعد از am/is/are می‌آوریم. شکل‌های کوتاه رایج: I’m not، isn’t، aren’t، یا ’s not / ’re not.",
         "examples": [
           {
-            "en": "He is tall.",
-            "fa": "او قدبلند است."
+            "en": "He's not old. He's young.",
+            "fa": "او پیر نیست؛ جوان است."
           },
           {
-            "en": "They are friendly.",
-            "fa": "آن‌ها خوش‌برخورد هستند."
+            "en": "They're not boring.",
+            "fa": "آن‌ها خسته‌کننده نیستند."
           },
           {
-            "en": "My sister is smart.",
-            "fa": "خواهر من باهوش است."
+            "en": "My friends aren't boring.",
+            "fa": "دوستانم خسته‌کننده نیستند."
           }
         ]
       },
       {
-        "title": "Really و Very قبل از صفت",
-        "explanation": "Really و Very معمولاً قبل از صفت می‌آیند و معنای صفت را قوی‌تر می‌کنند.",
+        "title": "قید شدت: very / really / so + صفت",
+        "explanation": "برای قوی‌تر کردن صفت از very، really یا so قبل از صفت استفاده می‌کنیم. a little bit شدت را کمتر می‌کند.",
         "examples": [
           {
             "en": "She's really funny.",
@@ -1388,128 +1241,60 @@
           },
           {
             "en": "She's very smart.",
-            "fa": "او بسیار باهوش است."
-          },
-          {
-            "en": "My brother is really funny.",
-            "fa": "برادرم واقعاً بامزه است."
-          }
-        ]
-      },
-      {
-        "title": "So + صفت",
-        "explanation": "So قبل از صفت می‌آید و یعنی «خیلی» یا «این‌قدر»؛ بعد از آن فعل نیست.",
-        "examples": [
-          {
-            "en": "She's so funny.",
-            "fa": "او خیلی بامزه است."
-          },
-          {
-            "en": "He's so smart.",
             "fa": "او خیلی باهوش است."
           },
           {
-            "en": "They are so friendly.",
-            "fa": "آن‌ها خیلی خوش‌برخورد هستند."
+            "en": "She's so funny.",
+            "fa": "او خیلی بامزه است."
           }
         ]
       },
       {
-        "title": "منفی با is not / are not",
-        "explanation": "برای منفی کردن، not را بعد از is یا are می‌گذاریم. شکل‌های مخفف: isn't، aren't، 're not.",
+        "title": "really قبل از فعل",
+        "explanation": "really می‌تواند قبل از فعل هم بیاید تا روی فعل تأکید کند.",
         "examples": [
           {
-            "en": "He's not tall.",
-            "fa": "او قدبلند نیست."
-          },
-          {
-            "en": "She's not old.",
-            "fa": "او پیر نیست."
-          },
-          {
-            "en": "They're not boring.",
-            "fa": "آن‌ها کسل‌کننده نیستند."
-          }
-        ]
-      },
-      {
-        "title": "Both",
-        "explanation": "Both یعنی «هر دو». می‌تواند قبل از اسم بیاید یا بعد از فعل بودن: Both my parents… / They're both …",
-        "examples": [
-          {
-            "en": "Both my parents are 50.",
-            "fa": "هر دو والد من ۵۰ ساله هستند."
-          },
-          {
-            "en": "They're both really funny.",
-            "fa": "هر دوی آن‌ها واقعاً بامزه هستند."
-          },
-          {
-            "en": "We're both students.",
-            "fa": "ما هر دو دانشجو هستیم."
+            "en": "I really like chocolate.",
+            "fa": "من واقعاً شکلات دوست دارم."
           }
         ]
       }
     ],
     "stories": [
       {
-        "title": "متن Lara: توصیف خانواده",
+        "title": "توصیف دوستان و خانواده",
         "lines": [
           {
-            "en": "We're in Texas.",
-            "fa": "ما در تگزاس هستیم."
+            "en": "He is tall.",
+            "fa": "او قدبلند است."
           },
           {
-            "en": "My grandmother is 85.",
-            "fa": "مادربزرگ من ۸۵ ساله است."
+            "en": "She is short.",
+            "fa": "او کوتاه‌قد است."
           },
           {
-            "en": "My grandmother is very interesting.",
-            "fa": "مادربزرگ من خیلی جالب است."
+            "en": "She's really funny.",
+            "fa": "او واقعاً بامزه است."
           },
           {
-            "en": "My sister is funny.",
-            "fa": "خواهرم بامزه است."
+            "en": "My brother is tall and funny.",
+            "fa": "برادر من قدبلند و بامزه است."
           },
           {
-            "en": "She's really funny and friendly.",
-            "fa": "او خیلی بامزه و خوش‌برخورد است."
+            "en": "My sister is smart and friendly.",
+            "fa": "خواهر من باهوش و خوش‌برخورد است."
           },
           {
-            "en": "My brother is really tall.",
-            "fa": "برادرم واقعاً قدبلند است."
+            "en": "My friend is shy, but she's very nice.",
+            "fa": "دوست من خجالتی است، اما خیلی مهربان است."
           },
           {
-            "en": "He's really smart.",
-            "fa": "او خیلی باهوش است."
+            "en": "My grandfather is old, but he's really interesting.",
+            "fa": "پدربزرگ من پیر است، اما واقعاً جالب است."
           },
           {
-            "en": "My parents are both 50.",
-            "fa": "والدین من هر دو ۵۰ ساله هستند."
-          },
-          {
-            "en": "They're both really funny.",
-            "fa": "هر دوی آن‌ها واقعاً بامزه هستند."
-          },
-          {
-            "en": "Erika isn't old.",
-            "fa": "ریکا پیر نیست."
-          },
-          {
-            "en": "My friend is shy.",
-            "fa": "دوست من خجالتی است."
-          },
-          {
-            "en": "My best friend is very smart.",
-            "fa": "بهترین دوست من خیلی باهوش است."
-          },
-          {
-            "en": "My parents aren't from Miami.",
-            "fa": "والدین من اهل میامی نیستند."
-          },
-          {
-            "en": "My friends aren't boring.",
-            "fa": "دوستان من کسل‌کننده نیستند."
+            "en": "They're not boring.",
+            "fa": "آن‌ها خسته‌کننده نیستند."
           }
         ]
       }
