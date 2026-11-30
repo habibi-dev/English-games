@@ -829,37 +829,10 @@ async function showSetup(root, restore = null) {
     const openUnitStudy = (page = 'hub') =>
       go({ name: page, book: state.book, unit: unit.key, lessons: [...allKeys] });
     const studyTiles = [
-      {
-        kind: 'words',
-        title: 'Words',
-        count: unitMaterial.words.length,
-        subtitle: plural(unitMaterial.words.length, 'word'),
-        page: 'words',
-      },
-      {
-        kind: 'grammar',
-        title: 'Grammar',
-        count: unitMaterial.grammar.length,
-        subtitle: plural(unitMaterial.grammar.length, 'rule'),
-        page: 'grammar',
-      },
-      {
-        kind: 'sentences',
-        title: 'Sentences',
-        count: unitMaterial.sentences.length,
-        subtitle: plural(unitMaterial.sentences.length, 'sentence'),
-        page: 'sentences',
-      },
-      {
-        kind: 'stories',
-        title: 'Stories',
-        count: unitMaterial.stories.length,
-        subtitle:
-          unitMaterial.stories.length === 1
-            ? '1 story'
-            : `${fa(unitMaterial.stories.length)} stories`,
-        page: 'stories',
-      },
+      { title: 'Words', count: unitMaterial.words.length, page: 'words' },
+      { title: 'Grammar', count: unitMaterial.grammar.length, page: 'grammar' },
+      { title: 'Sentences', count: unitMaterial.sentences.length, page: 'sentences' },
+      { title: 'Stories', count: unitMaterial.stories.length, page: 'stories' },
     ].filter((tile) => tile.count > 0);
     const lessonBox = h('div', { class: 'lesson-list' });
     lessonBox.replaceChildren(
@@ -1362,8 +1335,7 @@ function lessonRow({ title, subtitle, dashed = false, tag = null, progress = nul
 }
 
 /**
- * Study panel for a whole unit: clear heading plus big action tiles for Words / Grammar / Sentences.
- * Separate from the lesson grid so it does not look like unit info.
+ * Minimal study strip for a whole unit: one title and plain links to Words / Grammar / Sentences.
  */
 function unitStudyPanel({ tiles = [], onTile, onOpenAll }) {
   return h(
@@ -1372,38 +1344,23 @@ function unitStudyPanel({ tiles = [], onTile, onOpenAll }) {
     h(
       'div',
       { class: 'unit-study-head' },
-      h(
-        'div',
-        { class: 'unit-study-copy' },
-        h('p', { class: 'unit-study-kicker' }, 'Study'),
-        h('h4', { class: 'unit-study-title' }, 'Study this unit'),
-        h('p', { class: 'unit-study-hint' }, 'All words, grammar and sentences in one place — not one lesson at a time.'),
-      ),
-      h(
-        'button',
-        { type: 'button', class: 'unit-study-all', onclick: onOpenAll },
-        'See all',
-      ),
+      h('h4', { class: 'unit-study-title' }, 'Study this unit'),
+      h('button', { type: 'button', class: 'unit-study-all', onclick: onOpenAll }, 'See all'),
     ),
     tiles.length
       ? h(
           'div',
-          { class: 'unit-study-grid', role: 'group', 'aria-label': 'Unit study pages' },
+          { class: 'unit-study-links', role: 'group', 'aria-label': 'Unit study pages' },
           ...tiles.map((tile) =>
             h(
               'button',
               {
                 type: 'button',
-                class: `unit-study-tile hub-${tile.kind}`,
+                class: 'unit-study-link',
                 onclick: () => onTile(tile.page),
               },
-              h('span', { class: 'unit-study-tile-icon', 'aria-hidden': 'true' }, uiIcon(tile.kind)),
-              h(
-                'span',
-                { class: 'unit-study-tile-text' },
-                h('strong', {}, tile.title),
-                h('span', {}, tile.subtitle),
-              ),
+              h('span', { class: 'unit-study-link-label' }, tile.title),
+              h('span', { class: 'unit-study-link-count' }, fa(tile.count)),
             ),
           ),
         )
