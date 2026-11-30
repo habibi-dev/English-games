@@ -828,27 +828,41 @@ async function showSetup(root, restore = null) {
     );
     const openUnitStudy = (page = 'hub') =>
       go({ name: page, book: state.book, unit: unit.key, lessons: [...allKeys] });
-    const studyBits = [
-      plural(unitMaterial.words.length, 'word'),
-      unitMaterial.grammar.length ? plural(unitMaterial.grammar.length, 'rule') : null,
-      plural(unitMaterial.sentences.length, 'sentence'),
-      unitMaterial.stories.length
-        ? `${fa(unitMaterial.stories.length)} ${unitMaterial.stories.length === 1 ? 'story' : 'stories'}`
-        : null,
-    ].filter(Boolean);
+    const studyTiles = [
+      {
+        kind: 'words',
+        title: 'Words',
+        count: unitMaterial.words.length,
+        subtitle: plural(unitMaterial.words.length, 'word'),
+        page: 'words',
+      },
+      {
+        kind: 'grammar',
+        title: 'Grammar',
+        count: unitMaterial.grammar.length,
+        subtitle: plural(unitMaterial.grammar.length, 'rule'),
+        page: 'grammar',
+      },
+      {
+        kind: 'sentences',
+        title: 'Sentences',
+        count: unitMaterial.sentences.length,
+        subtitle: plural(unitMaterial.sentences.length, 'sentence'),
+        page: 'sentences',
+      },
+      {
+        kind: 'stories',
+        title: 'Stories',
+        count: unitMaterial.stories.length,
+        subtitle:
+          unitMaterial.stories.length === 1
+            ? '1 story'
+            : `${fa(unitMaterial.stories.length)} stories`,
+        page: 'stories',
+      },
+    ].filter((tile) => tile.count > 0);
     const lessonBox = h('div', { class: 'lesson-list' });
     lessonBox.replaceChildren(
-      unitStudyRow({
-        subtitle: studyBits.join(' · '),
-        links: [
-          { label: 'Words', page: 'words', show: unitMaterial.words.length > 0 },
-          { label: 'Grammar', page: 'grammar', show: unitMaterial.grammar.length > 0 },
-          { label: 'Sentences', page: 'sentences', show: unitMaterial.sentences.length > 0 },
-          { label: 'Stories', page: 'stories', show: unitMaterial.stories.length > 0 },
-        ].filter((link) => link.show),
-        onOpen: () => openUnitStudy('hub'),
-        onLink: (page) => openUnitStudy(page),
-      }),
       ...unit.lessons.map((lesson) => {
         const progress = progressOfLessons([lesson.key]);
         return lessonRow({
@@ -869,7 +883,12 @@ async function showSetup(root, restore = null) {
         'section',
         { class: 'card setup game' },
         unitHeader(book, unit, progressOfLessons(allKeys)),
-        stepTitle(unit.title),
+        unitStudyPanel({
+          tiles: studyTiles,
+          onTile: (page) => openUnitStudy(page),
+          onOpenAll: () => openUnitStudy('hub'),
+        }),
+        stepTitle('Lessons'),
         lessonBox,
       ),
     );
@@ -1343,40 +1362,48 @@ function lessonRow({ title, subtitle, dashed = false, tag = null, progress = nul
 }
 
 /**
- * Full-width study entry for a whole unit: opens the combined Words / Grammar / Sentences hub,
- * with short-cut chips for each study page.
+ * Study panel for a whole unit: clear heading plus big action tiles for Words / Grammar / Sentences.
+ * Separate from the lesson grid so it does not look like unit info.
  */
-function unitStudyRow({ subtitle, links = [], onOpen, onLink }) {
+function unitStudyPanel({ tiles = [], onTile, onOpenAll }) {
   return h(
-    'div',
-    { class: 'lesson-row unit-study-row' },
+    'section',
+    { class: 'unit-study-panel', 'aria-label': 'Study this unit' },
     h(
-      'button',
-      { type: 'button', class: 'unit-study-main', onclick: onOpen },
+      'div',
+      { class: 'unit-study-head' },
       h(
-        'span',
-        { class: 'lesson-main' },
-        h('strong', {}, 'Unit study'),
-        h('span', { class: 'muted small' }, subtitle || 'All words, grammar and sentences in this unit'),
+        'div',
+        { class: 'unit-study-copy' },
+        h('p', { class: 'unit-study-kicker' }, 'Study'),
+        h('h4', { class: 'unit-study-title' }, 'Study this unit'),
+        h('p', { class: 'unit-study-hint' }, 'All words, grammar and sentences in one place — not one lesson at a time.'),
       ),
-      h('span', { class: 'unit-study-open' }, 'Open'),
+      h(
+        'button',
+        { type: 'button', class: 'unit-study-all', onclick: onOpenAll },
+        'See all',
+      ),
     ),
-    links.length
+    tiles.length
       ? h(
           'div',
-          { class: 'unit-study-links', role: 'group', 'aria-label': 'Study parts' },
-          ...links.map((link) =>
+          { class: 'unit-study-grid', role: 'group', 'aria-label': 'Unit study pages' },
+          ...tiles.map((tile) =>
             h(
               'button',
               {
                 type: 'button',
-                class: 'unit-study-chip',
-                onclick: (event) => {
-                  event.stopPropagation();
-                  onLink(link.page);
-                },
+                class: `unit-study-tile hub-${tile.kind}`,
+                onclick: () => onTile(tile.page),
               },
-              link.label,
+              h('span', { class: 'unit-study-tile-icon', 'aria-hidden': 'true' }, uiIcon(tile.kind)),
+              h(
+                'span',
+                { class: 'unit-study-tile-text' },
+                h('strong', {}, tile.title),
+                h('span', {}, tile.subtitle),
+              ),
             ),
           ),
         )

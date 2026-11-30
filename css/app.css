@@ -3031,80 +3031,148 @@ textarea {
   background: linear-gradient(160deg, #ede9fe 0%, #faf5ff 100%);
 }
 
-/* Unit study: full-width entry above the lesson tiles. */
-.lesson-row.unit-study-row {
-  grid-column: 1 / -1;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 10px;
-  min-height: 0;
-  padding: 12px 14px;
-  border-color: #93c5fd;
-  background: linear-gradient(160deg, #eff6ff 0%, #f8fafc 100%);
-  cursor: default;
+/* Unit study panel: a clear action block above the lesson list. */
+.unit-study-panel {
+  display: grid;
+  gap: 12px;
+  margin: 14px 0 6px;
+  padding: 14px;
+  border: 2px solid #93c5fd;
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at top right, rgba(96, 165, 250, 0.22), transparent 42%),
+    linear-gradient(160deg, #eff6ff 0%, #f8fafc 72%);
 }
 
-.lesson-row.unit-study-row:hover {
-  transform: none;
-  border-color: #60a5fa;
-  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.12);
+.unit-study-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
 }
 
-.unit-study-main {
+.unit-study-copy {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.unit-study-kicker {
+  margin: 0;
+  color: #1d4ed8;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.unit-study-title {
+  margin: 0;
+  color: #0f172a;
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.unit-study-hint {
+  margin: 2px 0 0;
+  color: #475569;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+
+.unit-study-all {
+  flex: none;
+  align-self: center;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: #1d4ed8;
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 16px rgba(37, 99, 235, 0.22);
+}
+
+.unit-study-all:hover {
+  background: #1e40af;
+}
+
+.unit-study-all:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.unit-study-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.unit-study-tile {
   display: flex;
   align-items: center;
-  gap: 12px;
-  width: 100%;
-  padding: 0;
+  gap: 10px;
+  min-height: 72px;
+  padding: 12px;
   border: 0;
-  background: transparent;
-  color: inherit;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--tile, #4f46e5), var(--tile-2, #6366f1));
+  color: #fff;
   font: inherit;
   text-align: start;
   cursor: pointer;
+  box-shadow: 0 8px 16px rgba(15, 23, 42, 0.14);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.unit-study-main:focus-visible {
+.unit-study-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 20px rgba(15, 23, 42, 0.2);
+}
+
+.unit-study-tile:active {
+  transform: translateY(1px);
+}
+
+.unit-study-tile:focus-visible {
   outline: 3px solid #bfdbfe;
   outline-offset: 2px;
-  border-radius: 10px;
 }
 
-.unit-study-open {
+.unit-study-tile-icon {
   flex: none;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: #dbeafe;
-  color: #1d4ed8;
-  font-size: 0.85rem;
-  font-weight: 600;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.22);
+  font-size: 1.25rem;
 }
 
-.unit-study-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
+.unit-study-tile-text {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
 }
 
-.unit-study-chip {
-  padding: 5px 11px;
-  border: 1px solid #bfdbfe;
-  border-radius: 999px;
-  background: #fff;
-  color: #1e40af;
-  font: inherit;
-  font-size: 0.85rem;
-  cursor: pointer;
+.unit-study-tile-text strong {
+  font-size: 1rem;
+  line-height: 1.2;
 }
 
-.unit-study-chip:hover {
-  background: #dbeafe;
-  border-color: #93c5fd;
+.unit-study-tile-text span {
+  font-size: 0.82rem;
+  opacity: 0.92;
 }
 
-.unit-study-chip:focus-visible {
-  outline: 3px solid #bfdbfe;
-  outline-offset: 2px;
+@media (min-width: 640px) {
+  .unit-study-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
 .lesson-main {
