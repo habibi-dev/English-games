@@ -192,7 +192,10 @@
           "time_limit": 60,
           "translation": "اتاق 6B است.",
           "question": "اتاق 6B است.",
-          "hint": "room = اتاق"
+          "hint": "room = اتاق",
+          "accepted_answers": [
+            "It is room 6B."
+          ]
         },
         {
           "id": "evolve-1-l01-03-nb2-tr-02",
@@ -304,7 +307,10 @@
           "explanation": "ترتیب کلمات فارسی همان ترتیب جمله‌ی انگلیسی است.",
           "time_limit": 60,
           "translation": "اینجا یک خودکار است.",
-          "hint": "pen = خودکار. راهنما: here is را به شکل کوتاه بنویس."
+          "hint": "pen = خودکار. راهنما: here is را به شکل کوتاه بنویس.",
+          "accepted_answers": [
+            "Here is a pen."
+          ]
         },
         {
           "id": "evolve-1-l01-03-wt-03",
@@ -454,7 +460,10 @@
           "translation": "من برای دو شب اینجا هستم.",
           "question": "جملهٔ اشتباه را اصلاح کن.",
           "hint": "night = شب. راهنما: بیش از یک شب یعنی اسم جمع.",
-          "incorrect_sentence": "I'm here for two night."
+          "incorrect_sentence": "I'm here for two night.",
+          "accepted_answers": [
+            "I am here for two nights."
+          ]
         },
         {
           "id": "evolve-1-l01-03-gc-03",
@@ -464,7 +473,10 @@
           "translation": "اینجا یک خودکار است.",
           "question": "جملهٔ اشتباه را اصلاح کن.",
           "hint": "pen = خودکار. راهنما: در شکل کوتاه here is آپاستروف لازم است.",
-          "incorrect_sentence": "Heres a pen."
+          "incorrect_sentence": "Heres a pen.",
+          "accepted_answers": [
+            "Here is a pen."
+          ]
         },
         {
           "id": "evolve-1-l01-03-gc-05",
@@ -504,7 +516,10 @@
           "translation": "شما در اتاق ۳۱۶ هستید.",
           "question": "جملهٔ اشتباه را اصلاح کن.",
           "hint": "به فعل بودن بعد از You توجه کن.",
-          "incorrect_sentence": "You in room 316."
+          "incorrect_sentence": "You in room 316.",
+          "accepted_answers": [
+            "You are in room 316."
+          ]
         },
         {
           "id": "evolve-1-l01-03-gc-01",

@@ -71,7 +71,7 @@
           "question": "شخص موردعلاقه تو کیست؟",
           "hint": "favorite = موردعلاقه",
           "accepted_answers": [
-            "who's your favorite person?"
+            "Who's your favorite person?"
           ]
         },
         {
@@ -115,9 +115,7 @@
             "تو",
             "خوشحالم"
           ],
-          "accepted_answers": [
-            "Nice to meet you."
-          ]
+          "accepted_answers": []
         }
       ]
     },
@@ -165,7 +163,7 @@
           "expected_answer": "She is also a student.",
           "explanation": "also بعد از فعل be می‌آید: She is also a student.",
           "time_limit": 60,
-          "translation": "او هم دانشجو است.",
+          "translation": "او (زن) هم دانشجو است.",
           "question": "کلمات را به ترتیب درست مرتب کن و جمله بساز.",
           "hint": "student = دانشجو. راهنما: also بعد از فعل be می‌آید.",
           "word_bank": [
@@ -181,7 +179,7 @@
           "expected_answer": "He is also an actor.",
           "explanation": "also بعد از فعل be می‌آید: He is also an actor.",
           "time_limit": 60,
-          "translation": "او هم بازیگر است.",
+          "translation": "او (مرد) هم بازیگر است.",
           "question": "کلمات را به ترتیب درست مرتب کن و جمله بساز.",
           "hint": "actor = بازیگر. راهنما: also بعد از فعل be می‌آید.",
           "word_bank": [
@@ -310,7 +308,7 @@
           "expected_answer": "She is also a student.",
           "explanation": "also بعد از فعل be می‌آید: She is also a student.",
           "time_limit": 60,
-          "translation": "او هم دانشجو است.",
+          "translation": "او (زن) هم دانشجو است.",
           "question": "کدام جمله درست است؟",
           "hint": "also بعد از فعل be می‌آید.",
           "options": [

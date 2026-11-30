@@ -126,7 +126,6 @@
           "hint": "کلمه‌ی کلیدی: «کمک» = help؛ تلفظ: /help/ (هِلپ)؛ راهنما: به شکل پرسشی جمله دقت کن.",
           "time_limit": 60,
           "accepted_answers": [
-            "How do you say help in English?",
             "How do you say 'help' in English?"
           ],
           "translation": "چطور به انگلیسی می‌گویی «کمک»؟"
@@ -448,7 +447,7 @@
           "time_limit": 60,
           "translation": "کلاس من کجاست؟",
           "accepted_answers": [
-            "where's my class?"
+            "Where's my class?"
           ]
         },
         {
@@ -1461,7 +1460,10 @@
           "explanation": "برای گفتن نام خانوادگی: My last name is + نام خانوادگی. (last name = نام خانوادگی)",
           "time_limit": 60,
           "translation": "نام خانوادگی من حبیبی است.",
-          "hint": "به نوع نامی که گفته می‌شود و به ترتیب کلمه‌ها در جمله دقت کن."
+          "hint": "به نوع نامی که گفته می‌شود و به ترتیب کلمه‌ها در جمله دقت کن.",
+          "accepted_answers": [
+            "My last name's Habibi."
+          ]
         },
         {
           "id": "evolve-1-l01-wt-109",
@@ -1770,7 +1772,7 @@
           "time_limit": 60,
           "translation": "کلاس من کجاست؟",
           "accepted_answers": [
-            "where's my class?"
+            "Where's my class?"
           ]
         },
         {
@@ -2014,7 +2016,6 @@
           "explanation": "از الگوی How do you say ... in English? برای پرسیدن معادل انگلیسی استفاده می‌کنیم.",
           "time_limit": 60,
           "accepted_answers": [
-            "How do you say help in English?",
             "How do you say 'help' in English?"
           ],
           "hint": "کلمه‌ی کلیدی: «کمک» = help؛ تلفظ: /help/ (هِلپ)؛ راهنما: به شکل پرسشی جمله دقت کن.",
@@ -2337,7 +2338,7 @@
           "hint": "کلمه‌های کلیدی: where = کجا؛ class = کلاس.",
           "translation": "کلاس من کجاست؟",
           "accepted_answers": [
-            "where's my class?"
+            "Where's my class?"
           ]
         },
         {
@@ -2434,7 +2435,10 @@
           "hint": "راهنما: به فعل و فاعل جمله دقت کن.",
           "incorrect_sentence": "My first name are Ali.",
           "time_limit": 60,
-          "translation": "نام کوچک من علی است."
+          "translation": "نام کوچک من علی است.",
+          "accepted_answers": [
+            "My first name's Ali."
+          ]
         },
         {
           "id": "evolve-1-l01-gc-06",
@@ -2520,7 +2524,10 @@
           "hint": "راهنما: به فعل و فاعل جمله دقت کن.",
           "incorrect_sentence": "My last name are Habibi.",
           "time_limit": 60,
-          "translation": "نام خانوادگی من حبیبی است."
+          "translation": "نام خانوادگی من حبیبی است.",
+          "accepted_answers": [
+            "My last name's Habibi."
+          ]
         },
         {
           "id": "evolve-1-l01-gc-105",
@@ -2654,7 +2661,7 @@
           "time_limit": 60,
           "translation": "کلاس من کجاست؟",
           "accepted_answers": [
-            "where's my class?"
+            "Where's my class?"
           ]
         },
         {
@@ -2729,7 +2736,8 @@
           "question": "جمله را منفی کن: My first name is Ali.",
           "expected_answer": "My first name is not Ali.",
           "accepted_answers": [
-            "My first name isn't Ali."
+            "My first name isn't Ali.",
+            "My first name's not Ali."
           ],
           "explanation": "برای منفی کردن، not را بعد از فعل کمکی یا is می‌آوریم.",
           "hint": "کلمه‌های کلیدی: first name = نام کوچک. راهنما: not = نه.",
@@ -2754,7 +2762,8 @@
           "question": "جمله را منفی کن: My last name is Habibi.",
           "expected_answer": "My last name is not Habibi.",
           "accepted_answers": [
-            "My last name isn't Habibi."
+            "My last name isn't Habibi.",
+            "My last name's not Habibi."
           ],
           "explanation": "برای منفی کردن، not را بعد از فعل کمکی یا is می‌آوریم.",
           "hint": "کلمه‌های کلیدی: last name = نام خانوادگی. راهنما: not = نه.",
@@ -5081,7 +5090,7 @@
           "explanation": "He سوم‌شخص مفرد است و فعل در جمله‌ی مثبت s می‌گیرد.",
           "hint": "He = او (مرد)؛ walks = راه می‌رود",
           "time_limit": 60,
-          "translation": "او راه می‌رود."
+          "translation": "او (مرد) راه می‌رود."
         },
         {
           "id": "evolve-1-l01-va-gc-04",

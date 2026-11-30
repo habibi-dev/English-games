@@ -70,8 +70,8 @@
           "expected_answer": "She's American.",
           "explanation": "به ترتیب کلمات و شکل کوتاه فعل‌ها توجه کن.",
           "time_limit": 60,
-          "translation": "او آمریکایی است.",
-          "question": "او آمریکایی است.",
+          "translation": "او (زن) آمریکایی است.",
+          "question": "او (زن) آمریکایی است.",
           "accepted_answers": [
             "She is American."
           ],
@@ -84,9 +84,7 @@
           "time_limit": 60,
           "translation": "خانهٔ من در نیویورک است.",
           "question": "خانهٔ من در نیویورک است.",
-          "accepted_answers": [
-            "My home is in New York."
-          ],
+          "accepted_answers": [],
           "hint": "home = خانه؛ in = در"
         },
         {
@@ -96,9 +94,7 @@
           "time_limit": 60,
           "translation": "معلم من اهل آستین، تگزاس است.",
           "question": "معلم من اهل آستین، تگزاس است.",
-          "accepted_answers": [
-            "My teacher is from Austin, Texas."
-          ],
+          "accepted_answers": [],
           "hint": "teacher = معلم؛ from = اهل"
         },
         {
@@ -180,9 +176,7 @@
           "time_limit": 60,
           "translation": "خانهٔ من در نیویورک است.",
           "question": "خانهٔ من در نیویورک است.",
-          "accepted_answers": [
-            "My home is in New York."
-          ],
+          "accepted_answers": [],
           "hint": "home = خانه؛ in = در"
         }
       ]
@@ -225,12 +219,12 @@
           "expected_answer": "She is American.",
           "explanation": "بعد از She فعل is می‌آید، نه are.",
           "time_limit": 60,
-          "translation": "او آمریکایی است.",
+          "translation": "او (زن) آمریکایی است.",
           "question": "جملهٔ اشتباه را اصلاح کن.",
           "hint": "به فعل بعد از She توجه کن.",
           "incorrect_sentence": "She are American.",
           "accepted_answers": [
-            "she's American."
+            "She's American."
           ]
         },
         {

@@ -259,7 +259,10 @@
           "question": "جملهٔ اشتباه را اصلاح کن.",
           "hint": "به آپاستروف در شکل کوتاه What is توجه کن.",
           "incorrect_sentence": "Whats the name of your company?",
-          "group": "Personal Information"
+          "group": "Personal Information",
+          "accepted_answers": [
+            "What is the name of your company?"
+          ]
         },
         {
           "id": "evolve-1-l01-02-gc-02",
@@ -270,7 +273,10 @@
           "question": "جملهٔ اشتباه را اصلاح کن.",
           "hint": "به شکل کوتاه What is توجه کن؛ یک کلمه جا افتاده است.",
           "incorrect_sentence": "What your last name?",
-          "group": "Personal Information"
+          "group": "Personal Information",
+          "accepted_answers": [
+            "What is your last name?"
+          ]
         },
         {
           "id": "evolve-1-l01-02-gc-03",
@@ -281,7 +287,10 @@
           "question": "جملهٔ اشتباه را اصلاح کن.",
           "hint": "به آپاستروف در شکل کوتاه It is توجه کن.",
           "incorrect_sentence": "Its Garcia College.",
-          "group": "Personal Information"
+          "group": "Personal Information",
+          "accepted_answers": [
+            "It is Garcia College."
+          ]
         }
       ]
     },
