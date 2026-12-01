@@ -1426,10 +1426,12 @@ export function linesPage({
         label,
       ),
     }));
-    categoryBar = h(
-      'div',
-      { class: 'chips lc-cats', role: 'group', 'aria-label': 'Filter the list by category' },
-      ...categoryButtons.map((entry) => entry.element),
+    categoryBar = dragToScroll(
+      h(
+        'div',
+        { class: 'chips lc-cats', role: 'group', 'aria-label': 'Filter the list by category' },
+        ...categoryButtons.map((entry) => entry.element),
+      ),
     );
   }
 
@@ -1466,10 +1468,12 @@ export function linesPage({
         label,
       ),
     }));
-    posBar = h(
-      'div',
-      { class: 'chips lc-pos-filters', role: 'group', 'aria-label': 'Filter the list by part of speech' },
-      ...posButtons.map((entry) => entry.element),
+    posBar = dragToScroll(
+      h(
+        'div',
+        { class: 'chips lc-pos-filters', role: 'group', 'aria-label': 'Filter the list by part of speech' },
+        ...posButtons.map((entry) => entry.element),
+      ),
     );
   }
 

@@ -1,0 +1,1102 @@
+{
+  "schema_version": "2.0",
+  "book": "evolve-1",
+  "lesson": "lesson-03-01",
+  "title": "Lesson 3.1 – Welcome to My Home",
+  "exercises": [
+    {
+      "id": "evolve-1-l03-01-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-01-tr-01",
+          "time_limit": 60,
+          "expected_answer": "Welcome to my home.",
+          "translation": "به خانه من خوش آمدید.",
+          "question": "به خانه من خوش آمدید.",
+          "explanation": "برای خوش‌آمدگویی به خانه از Welcome to استفاده کن.",
+          "hint": "عبارت خوش‌آمدگویی به خانه"
+        },
+        {
+          "id": "evolve-1-l03-01-tr-02",
+          "time_limit": 60,
+          "expected_answer": "We live in an apartment, not a house.",
+          "translation": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل.",
+          "question": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل.",
+          "explanation": "apartment یعنی آپارتمان؛ house یعنی خانه مستقل.",
+          "hint": "apartment = آپارتمان"
+        },
+        {
+          "id": "evolve-1-l03-01-tr-03",
+          "time_limit": 60,
+          "expected_answer": "This is your bedroom.",
+          "translation": "این اتاق‌خواب توست.",
+          "question": "این اتاق‌خواب توست.",
+          "explanation": "صفت ملکی your قبل از bedroom می‌آید.",
+          "hint": "bedroom = اتاق خواب؛ صفت ملکی"
+        },
+        {
+          "id": "evolve-1-l03-01-tr-04",
+          "time_limit": 60,
+          "expected_answer": "This is her bedroom.",
+          "translation": "این اتاق‌خواب او (زن) است.",
+          "question": "این اتاق‌خواب او (زن) است.",
+          "explanation": "برای she از her استفاده کن.",
+          "hint": "صفت ملکی her"
+        },
+        {
+          "id": "evolve-1-l03-01-tr-05",
+          "time_limit": 60,
+          "expected_answer": "And this is my bedroom, with two windows.",
+          "translation": "و این اتاق‌خواب من است که دو پنجره دارد.",
+          "question": "و این اتاق‌خواب من است که دو پنجره دارد.",
+          "explanation": "window یعنی پنجره.",
+          "hint": "window = پنجره"
+        },
+        {
+          "id": "evolve-1-l03-01-tr-06",
+          "time_limit": 60,
+          "expected_answer": "And here, this is my parents' bedroom, with a second bathroom.",
+          "translation": "و اینجا اتاق‌خواب والدینم است که یک حمام دوم هم دارد.",
+          "question": "و اینجا اتاق‌خواب والدینم است که یک حمام دوم هم دارد.",
+          "explanation": "بعد از parents فقط آپاستروف می‌آید: parents'.",
+          "hint": "مالکیت جمع: parents'"
+        },
+        {
+          "id": "evolve-1-l03-01-tr-07",
+          "time_limit": 60,
+          "expected_answer": "She's our cat.",
+          "accepted_answers": [
+            "She is our cat."
+          ],
+          "translation": "او گربه ماست.",
+          "question": "او گربه ماست.",
+          "explanation": "our یعنی مال ما؛ cat یعنی گربه.",
+          "hint": "cat = گربه"
+        },
+        {
+          "id": "evolve-1-l03-01-tr-08",
+          "time_limit": 60,
+          "expected_answer": "Its windows are old.",
+          "translation": "پنجره‌های آن قدیمی هستند.",
+          "question": "پنجره‌های آن قدیمی هستند.",
+          "explanation": "its بدون آپاستروف یعنی مال آن.",
+          "hint": "its = مال آن (بدون آپاستروف)"
+        },
+        {
+          "id": "evolve-1-l03-01-tr-09",
+          "time_limit": 60,
+          "expected_answer": "Its doors are new.",
+          "translation": "درهای آن جدید هستند.",
+          "question": "درهای آن جدید هستند.",
+          "explanation": "its صفت ملکی است؛ it's یعنی it is.",
+          "hint": "its نه it's"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-01-word_translation",
+      "type": "word_translation",
+      "title": "ترجمه با کلمات فارسی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-01-wt-01",
+          "time_limit": 60,
+          "expected_answer": "She's our cat.",
+          "accepted_answers": [
+            "She is our cat."
+          ],
+          "translation": "او گربه ماست.",
+          "hint": "cat = گربه",
+          "word_bank": [
+            "او (زن)",
+            "گربه",
+            "ما",
+            "است"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-01-wt-02",
+          "time_limit": 60,
+          "expected_answer": "We live in an apartment, not a house.",
+          "translation": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل.",
+          "hint": "apartment = آپارتمان",
+          "word_bank": [
+            "ما",
+            "زندگی می‌کنیم",
+            "در",
+            "آپارتمان",
+            "نه",
+            "خانه"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-01-wt-03",
+          "time_limit": 60,
+          "expected_answer": "Its windows are old.",
+          "translation": "پنجره‌های آن قدیمی هستند.",
+          "hint": "its = مال آن",
+          "word_bank": [
+            "پنجره‌های آن",
+            "هستند",
+            "قدیمی"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-01-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "audio",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-01-vt-01",
+          "time_limit": 60,
+          "expected_answer": "Welcome to my home.",
+          "translation": "به خانه من خوش آمدید.",
+          "question": "به خانه من خوش آمدید.",
+          "explanation": "با Welcome to شروع کن.",
+          "hint": "خوش‌آمدگویی"
+        },
+        {
+          "id": "evolve-1-l03-01-vt-02",
+          "time_limit": 60,
+          "expected_answer": "We live in an apartment, not a house.",
+          "translation": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل.",
+          "question": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل.",
+          "explanation": "apartment یعنی آپارتمان.",
+          "hint": "apartment = آپارتمان"
+        },
+        {
+          "id": "evolve-1-l03-01-vt-03",
+          "time_limit": 60,
+          "expected_answer": "She's our cat.",
+          "accepted_answers": [
+            "She is our cat."
+          ],
+          "translation": "او گربه ماست.",
+          "question": "او گربه ماست.",
+          "explanation": "our + cat",
+          "hint": "cat = گربه"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-01-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-01-sb-01",
+          "time_limit": 60,
+          "expected_answer": "Its windows are old.",
+          "translation": "پنجره‌های آن قدیمی هستند.",
+          "explanation": "its بدون آپاستروف.",
+          "hint": "its = مال آن",
+          "word_bank": [
+            "Its",
+            "windows",
+            "are",
+            "old."
+          ]
+        },
+        {
+          "id": "evolve-1-l03-01-sb-02",
+          "time_limit": 60,
+          "expected_answer": "And this is my bedroom, with two windows.",
+          "translation": "و این اتاق‌خواب من است که دو پنجره دارد.",
+          "explanation": "کلمات را به ترتیب درست بچین.",
+          "hint": "window = پنجره",
+          "word_bank": [
+            "And",
+            "this",
+            "is",
+            "my",
+            "bedroom,",
+            "with",
+            "two",
+            "windows."
+          ]
+        },
+        {
+          "id": "evolve-1-l03-01-sb-03",
+          "time_limit": 60,
+          "expected_answer": "She's our cat.",
+          "translation": "او گربه ماست.",
+          "explanation": "She's = She is",
+          "hint": "cat = گربه",
+          "word_bank": [
+            "She's",
+            "our",
+            "cat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-01-grammar_correction",
+      "type": "grammar_correction",
+      "title": "اصلاح جمله",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-01-gc-01",
+          "time_limit": 60,
+          "expected_answer": "This is my mom's favorite picture.",
+          "translation": "این عکس موردعلاقه مادرم است.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "بعد از mom باید 's بیاید.",
+          "hint": "مالکیت اسم مفرد با 's",
+          "incorrect_sentence": "This is my mom favorite picture."
+        },
+        {
+          "id": "evolve-1-l03-01-gc-02",
+          "time_limit": 60,
+          "expected_answer": "And here, this is my parents' bedroom, with a second bathroom.",
+          "translation": "و اینجا اتاق‌خواب والدینم است که یک حمام دوم هم دارد.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "بعد از parents فقط ' می‌آید، نه 's.",
+          "hint": "parents' نه parent's",
+          "incorrect_sentence": "And here, this is my parent's bedroom, with a second bathroom."
+        },
+        {
+          "id": "evolve-1-l03-01-gc-03",
+          "time_limit": 60,
+          "expected_answer": "Its windows are old.",
+          "translation": "پنجره‌های آن قدیمی هستند.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "its برای مالکیت آپاستروف ندارد.",
+          "hint": "its نه it's",
+          "incorrect_sentence": "It's windows are old."
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-01-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-01-mc-01",
+          "time_limit": 60,
+          "expected_answer": "her",
+          "question": "This is ___ bedroom.",
+          "translation": "اتاق‌خواب او (زن)",
+          "explanation": "برای she صفت ملکی her است.",
+          "hint": "صفت ملکی",
+          "options": [
+            "her",
+            "his",
+            "she",
+            "its"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-01-mc-02",
+          "time_limit": 60,
+          "expected_answer": "mom's",
+          "question": "This is my ___ favorite picture.",
+          "translation": "عکس موردعلاقه مادرم",
+          "explanation": "اسم مفرد برای مالکیت 's می‌گیرد.",
+          "hint": "مالکیت با 's",
+          "options": [
+            "mom's",
+            "mom",
+            "moms",
+            "moms'"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-01-mc-03",
+          "time_limit": 60,
+          "expected_answer": "parents'",
+          "question": "And here, this is my ___ bedroom, with a second bathroom.",
+          "translation": "اتاق‌خواب والدین",
+          "explanation": "جمع مختوم به s فقط ' می‌گیرد.",
+          "hint": "parents'",
+          "options": [
+            "parents'",
+            "parent's",
+            "parents",
+            "parent"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-01-mc-04",
+          "time_limit": 60,
+          "expected_answer": "Its",
+          "question": "___ windows are old.",
+          "translation": "پنجره‌های آن",
+          "explanation": "its یعنی مال آن.",
+          "hint": "its یا it's؟",
+          "options": [
+            "Its",
+            "It's",
+            "It",
+            "Their"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-01-mc-05",
+          "time_limit": 60,
+          "expected_answer": "apartment",
+          "question": "We live in an ___, not a house.",
+          "translation": "آپارتمان",
+          "explanation": "apartment یعنی آپارتمان.",
+          "hint": "apartment",
+          "options": [
+            "apartment",
+            "kitchen",
+            "camera",
+            "tour"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-01-mc-06",
+          "time_limit": 60,
+          "expected_answer": "kitchen",
+          "question": "And this is the ___, through the door!",
+          "translation": "آشپزخانه",
+          "explanation": "kitchen یعنی آشپزخانه.",
+          "hint": "kitchen = آشپزخانه",
+          "options": [
+            "kitchen",
+            "camera",
+            "ceiling",
+            "tour"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-01-vocabulary",
+      "type": "vocabulary",
+      "title": "مترادف و متضاد",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-01-voc-01",
+          "time_limit": 60,
+          "question": "Synonym: apartment",
+          "expected_answer": "flat",
+          "translation": "آپارتمان",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "apartment = آپارتمان"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-02",
+          "time_limit": 60,
+          "question": "Synonym: flat",
+          "expected_answer": "apartment",
+          "translation": "آپارتمان (بریتانیایی)",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "flat = آپارتمان"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-03",
+          "time_limit": 60,
+          "question": "Synonym: bathroom",
+          "expected_answer": "washroom",
+          "translation": "حمام / سرویس",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "bathroom = حمام"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-04",
+          "time_limit": 60,
+          "question": "Synonym: washroom",
+          "expected_answer": "bathroom",
+          "translation": "سرویس بهداشتی",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "washroom = سرویس"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-05",
+          "time_limit": 60,
+          "question": "Synonym: living room",
+          "expected_answer": "sitting room",
+          "translation": "اتاق نشیمن",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "living room = اتاق نشیمن"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-06",
+          "time_limit": 60,
+          "question": "Synonym: sitting room",
+          "expected_answer": "living room",
+          "translation": "اتاق نشیمن",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "sitting room = اتاق نشیمن"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-07",
+          "time_limit": 60,
+          "question": "Opposite: floor",
+          "expected_answer": "ceiling",
+          "translation": "کف",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "floor = کف"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-08",
+          "time_limit": 60,
+          "question": "Opposite: ceiling",
+          "expected_answer": "floor",
+          "translation": "سقف",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "ceiling = سقف"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-09",
+          "time_limit": 60,
+          "question": "Synonym: video",
+          "expected_answer": "recording",
+          "translation": "ویدئو",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "video = ویدئو"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-10",
+          "time_limit": 60,
+          "question": "Synonym: recording",
+          "expected_answer": "video",
+          "translation": "ضبط",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "recording = ضبط"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-11",
+          "time_limit": 60,
+          "question": "Synonym: tour",
+          "expected_answer": "visit",
+          "translation": "بازدید، گشت",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "tour = گشت"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-12",
+          "time_limit": 60,
+          "question": "Synonym: dinner",
+          "expected_answer": "supper",
+          "translation": "شام",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "dinner = شام"
+        },
+        {
+          "id": "evolve-1-l03-01-voc-13",
+          "time_limit": 60,
+          "question": "Synonym: supper",
+          "expected_answer": "dinner",
+          "translation": "شام",
+          "explanation": "مترادف یا متضاد مناسب را بنویس.",
+          "hint": "supper = شام"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-01-dictation",
+      "type": "dictation",
+      "title": "دیکته",
+      "presentation": "audio",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-01-dic-01",
+          "time_limit": 60,
+          "expected_answer": "apartment",
+          "translation": "آپارتمان",
+          "question": "apartment",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "آپارتمان",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-02",
+          "time_limit": 60,
+          "expected_answer": "bathroom",
+          "translation": "حمام / سرویس بهداشتی خانه",
+          "question": "bathroom",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "حمام",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-03",
+          "time_limit": 60,
+          "expected_answer": "bed",
+          "translation": "تخت‌خواب",
+          "question": "bed",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "تخت‌خواب",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-04",
+          "time_limit": 60,
+          "expected_answer": "bedroom",
+          "translation": "اتاق خواب",
+          "question": "bedroom",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "اتاق خواب",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-05",
+          "time_limit": 60,
+          "expected_answer": "camera",
+          "translation": "دوربین",
+          "question": "camera",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دوربین",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-06",
+          "time_limit": 60,
+          "expected_answer": "cat",
+          "translation": "گربه",
+          "question": "cat",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "گربه",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-07",
+          "time_limit": 60,
+          "expected_answer": "ceiling",
+          "translation": "سقف",
+          "question": "ceiling",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سقف",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-08",
+          "time_limit": 60,
+          "expected_answer": "dining area",
+          "translation": "فضای غذاخوری",
+          "question": "dining area",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "فضای غذاخوری",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-09",
+          "time_limit": 60,
+          "expected_answer": "dinner",
+          "translation": "شام",
+          "question": "dinner",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "شام",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-10",
+          "time_limit": 60,
+          "expected_answer": "flat",
+          "translation": "آپارتمان (انگلیسی بریتانیایی)",
+          "question": "flat",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "آپارتمان (انگلیسی بریتانیایی)",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-11",
+          "time_limit": 60,
+          "expected_answer": "floor",
+          "translation": "کف اتاق یا طبقه ساختمان",
+          "question": "floor",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "کف اتاق یا طبقه ساختمان",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-12",
+          "time_limit": 60,
+          "expected_answer": "kitchen",
+          "translation": "آشپزخانه",
+          "question": "kitchen",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "آشپزخانه",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-13",
+          "time_limit": 60,
+          "expected_answer": "living room",
+          "translation": "اتاق نشیمن، پذیرایی",
+          "question": "living room",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "اتاق نشیمن، پذیرایی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-14",
+          "time_limit": 60,
+          "expected_answer": "pizza",
+          "translation": "پیتزا",
+          "question": "pizza",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پیتزا",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-15",
+          "time_limit": 60,
+          "expected_answer": "recording",
+          "translation": "ضبط؛ ویدئو یا صدای ضبط‌شده",
+          "question": "recording",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ضبط",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-16",
+          "time_limit": 60,
+          "expected_answer": "sitting room",
+          "translation": "اتاق نشیمن",
+          "question": "sitting room",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "اتاق نشیمن",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-17",
+          "time_limit": 60,
+          "expected_answer": "supper",
+          "translation": "شام",
+          "question": "supper",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "شام",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-18",
+          "time_limit": 60,
+          "expected_answer": "through",
+          "translation": "از داخل، از میان، از طریق",
+          "question": "through",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "از داخل، از میان، از طریق",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-19",
+          "time_limit": 60,
+          "expected_answer": "tour",
+          "translation": "بازدید، گشت",
+          "question": "tour",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بازدید، گشت",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-20",
+          "time_limit": 60,
+          "expected_answer": "video",
+          "translation": "ویدئو",
+          "question": "video",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ویدئو",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-21",
+          "time_limit": 60,
+          "expected_answer": "video tour",
+          "translation": "ویدئوی معرفی و گشت در یک مکان",
+          "question": "video tour",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ویدئوی معرفی و گشت در یک مکان",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-22",
+          "time_limit": 60,
+          "expected_answer": "wall",
+          "translation": "دیوار",
+          "question": "wall",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دیوار",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-23",
+          "time_limit": 60,
+          "expected_answer": "washroom",
+          "translation": "سرویس بهداشتی؛ دستشویی",
+          "question": "washroom",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سرویس بهداشتی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-01-dic-24",
+          "time_limit": 60,
+          "expected_answer": "window",
+          "translation": "پنجره",
+          "question": "window",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پنجره",
+          "presentation": "audio"
+        }
+      ]
+    }
+  ],
+  "lesson_content": {
+    "vocabulary": [
+      {
+        "word": "apartment",
+        "ipa": "/əˈpɑːrtmənt/",
+        "meaning": "آپارتمان",
+        "pos": "n."
+      },
+      {
+        "word": "bathroom",
+        "ipa": "/ˈbæθˌruːm/",
+        "meaning": "حمام / سرویس بهداشتی خانه",
+        "pos": "n."
+      },
+      {
+        "word": "bed",
+        "ipa": "/bed/",
+        "meaning": "تخت‌خواب",
+        "pos": "n."
+      },
+      {
+        "word": "bedroom",
+        "ipa": "/ˈbedˌruːm/",
+        "meaning": "اتاق خواب",
+        "pos": "n."
+      },
+      {
+        "word": "camera",
+        "ipa": "/ˈkæmərə/",
+        "meaning": "دوربین",
+        "pos": "n."
+      },
+      {
+        "word": "cat",
+        "ipa": "/kæt/",
+        "meaning": "گربه",
+        "pos": "n."
+      },
+      {
+        "word": "ceiling",
+        "ipa": "/ˈsiːlɪŋ/",
+        "meaning": "سقف",
+        "pos": "n."
+      },
+      {
+        "word": "dining area",
+        "ipa": "/ˈdaɪnɪŋ ˌeriə/",
+        "meaning": "فضای غذاخوری",
+        "pos": "n."
+      },
+      {
+        "word": "dinner",
+        "ipa": "/ˈdɪnər/",
+        "meaning": "شام",
+        "pos": "n."
+      },
+      {
+        "word": "flat",
+        "ipa": "/flæt/",
+        "meaning": "آپارتمان (انگلیسی بریتانیایی)",
+        "pos": "n."
+      },
+      {
+        "word": "floor",
+        "ipa": "/flɔːr/",
+        "meaning": "کف اتاق یا طبقه ساختمان",
+        "pos": "n."
+      },
+      {
+        "word": "kitchen",
+        "ipa": "/ˈkɪtʃən/",
+        "meaning": "آشپزخانه",
+        "pos": "n."
+      },
+      {
+        "word": "living room",
+        "ipa": "/ˈlɪvɪŋ ˌruːm/",
+        "meaning": "اتاق نشیمن، پذیرایی",
+        "pos": "n."
+      },
+      {
+        "word": "pizza",
+        "ipa": "/ˈpiːtsə/",
+        "meaning": "پیتزا",
+        "pos": "n."
+      },
+      {
+        "word": "recording",
+        "ipa": "/rɪˈkɔːrdɪŋ/",
+        "meaning": "ضبط؛ ویدئو یا صدای ضبط‌شده",
+        "pos": "n."
+      },
+      {
+        "word": "sitting room",
+        "ipa": "/ˈsɪtɪŋ ˌruːm/",
+        "meaning": "اتاق نشیمن",
+        "pos": "n."
+      },
+      {
+        "word": "supper",
+        "ipa": "/ˈsʌpər/",
+        "meaning": "شام",
+        "pos": "n."
+      },
+      {
+        "word": "through",
+        "ipa": "/θruː/",
+        "meaning": "از داخل، از میان، از طریق",
+        "pos": "prep."
+      },
+      {
+        "word": "tour",
+        "ipa": "/tʊr/",
+        "meaning": "بازدید، گشت",
+        "pos": "n."
+      },
+      {
+        "word": "video",
+        "ipa": "/ˈvɪdioʊ/",
+        "meaning": "ویدئو",
+        "pos": "n."
+      },
+      {
+        "word": "video tour",
+        "ipa": "/ˈvɪdioʊ tʊr/",
+        "meaning": "ویدئوی معرفی و گشت در یک مکان",
+        "pos": "phr."
+      },
+      {
+        "word": "wall",
+        "ipa": "/wɔːl/",
+        "meaning": "دیوار",
+        "pos": "n."
+      },
+      {
+        "word": "washroom",
+        "ipa": "/ˈwɑːʃˌruːm/",
+        "meaning": "سرویس بهداشتی؛ دستشویی",
+        "pos": "n."
+      },
+      {
+        "word": "window",
+        "ipa": "/ˈwɪndoʊ/",
+        "meaning": "پنجره",
+        "pos": "n."
+      }
+    ],
+    "sentences": [
+      {
+        "en": "Hi! Welcome to my new home. I mean, my family's new home.",
+        "fa": "سلام! به خانه جدید من خوش آمدید. منظورم خانه جدید خانواده‌ام است."
+      },
+      {
+        "en": "Welcome to my home.",
+        "fa": "به خانه من خوش آمدید."
+      },
+      {
+        "en": "Welcome to my family's new home.",
+        "fa": "به خانه جدید خانواده‌ام خوش آمدید."
+      },
+      {
+        "en": "We live in an apartment, not a house.",
+        "fa": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل."
+      },
+      {
+        "en": "OK. First, this is the living room, with my mom's favorite picture on the wall.",
+        "fa": "خب، اول این اتاق نشیمن است که عکس موردعلاقه مادرم روی دیوار آن قرار دارد."
+      },
+      {
+        "en": "And this is the dining area. It's good for family dinners, or pizza with my friends.",
+        "fa": "و این فضای غذاخوری است. برای شام‌های خانوادگی یا خوردن پیتزا با دوستانم مناسب است."
+      },
+      {
+        "en": "And this is the kitchen, through the door! My mom and her friend are in there now.",
+        "fa": "و این آشپزخانه است، از پشت این در! مادرم و دوستش الان آنجا هستند."
+      },
+      {
+        "en": "OK, and this is the bathroom, the family bathroom.",
+        "fa": "خب، و این حمام / سرویس بهداشتی خانواده است."
+      },
+      {
+        "en": "And here, this is my parents' bedroom, with a second bathroom.",
+        "fa": "و اینجا اتاق‌خواب والدینم است که یک حمام / سرویس بهداشتی دوم هم دارد."
+      },
+      {
+        "en": "And this is my bedroom, with two windows.",
+        "fa": "و این اتاق‌خواب من است که دو پنجره دارد."
+      },
+      {
+        "en": "Oh! This is Milka. She's our cat.",
+        "fa": "اوه! این میلکاست. او گربه ماست."
+      },
+      {
+        "en": "She's our cat.",
+        "fa": "او گربه ماست."
+      },
+      {
+        "en": "And this is Sergei's room. He's my brother.",
+        "fa": "و این اتاق سرگئی است. او برادر من است."
+      },
+      {
+        "en": "Hey! T-Rex is on Sergei's bed! Bad dog! On the floor! Now!",
+        "fa": "هی! تی‌رکس روی تخت سرگئی است! سگ بد! همین حالا برو روی زمین!"
+      },
+      {
+        "en": "T-Rex is Sergei's dog.",
+        "fa": "تی‌رکس سگ سرگئی است."
+      },
+      {
+        "en": "This is your bedroom.",
+        "fa": "این اتاق‌خواب توست."
+      },
+      {
+        "en": "This is his bedroom.",
+        "fa": "این اتاق‌خواب اوست."
+      },
+      {
+        "en": "Milka is our cat.",
+        "fa": "میلکا گربه ماست."
+      },
+      {
+        "en": "Its windows are old.",
+        "fa": "پنجره‌های آن قدیمی هستند."
+      },
+      {
+        "en": "Its doors are new.",
+        "fa": "درهای آن جدید هستند."
+      },
+      {
+        "en": "This is my mom's favorite picture.",
+        "fa": "این عکس موردعلاقه مادرم است."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "مالکیت با 's برای اسم مفرد",
+        "explanation": "برای نشان دادن مالکیت یک شخص یا حیوان، به انتهای اسم مفرد 's اضافه می‌کنیم: اسم مفرد + 's + اسم. هدف این است که بگویی چیزی مالِ چه کسی است.",
+        "examples": [
+          {
+            "en": "T-Rex is Sergei's dog.",
+            "fa": "تی‌رکس سگ سرگئی است."
+          },
+          {
+            "en": "This is my mom's favorite picture.",
+            "fa": "این عکس موردعلاقه مادرم است."
+          }
+        ]
+      },
+      {
+        "title": "مالکیت با ' برای اسم جمع مختوم به s",
+        "explanation": "اگر اسم جمع با s تمام شود، برای مالکیت فقط آپاستروف را بعد از s می‌آوریم: اسم جمع + ' + اسم. مثلاً parents' bedroom یعنی اتاق‌خواب والدین.",
+        "examples": [
+          {
+            "en": "And here, this is my parents' bedroom, with a second bathroom.",
+            "fa": "و اینجا اتاق‌خواب والدینم است که یک حمام / سرویس بهداشتی دوم هم دارد."
+          }
+        ]
+      },
+      {
+        "title": "تفاوت its و it's",
+        "explanation": "its صفت ملکی است و معنی «مال آن» می‌دهد؛ قبل از اسم می‌آید. it's شکل کوتاه it is است. آپاستروف در it's نشانهٔ کوتاه شدن است، نه مالکیت.",
+        "examples": [
+          {
+            "en": "Its windows are old.",
+            "fa": "پنجره‌های آن قدیمی هستند."
+          },
+          {
+            "en": "Its doors are new.",
+            "fa": "درهای آن جدید هستند."
+          }
+        ]
+      },
+      {
+        "title": "the برای چیز مشخص در خانه",
+        "explanation": "وقتی دربارهٔ یک چیز مشخص در خانه صحبت می‌کنیم، از the استفاده می‌کنیم؛ مثلاً the living room یا the kitchen یعنی همان اتاق یا آشپزخانهٔ مشخص.",
+        "examples": [
+          {
+            "en": "OK. First, this is the living room, with my mom's favorite picture on the wall.",
+            "fa": "خب، اول این اتاق نشیمن است که عکس موردعلاقه مادرم روی دیوار آن قرار دارد."
+          },
+          {
+            "en": "And this is the kitchen, through the door! My mom and her friend are in there now.",
+            "fa": "و این آشپزخانه است، از پشت این در! مادرم و دوستش الان آنجا هستند."
+          }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "title": "به خانه من خوش آمدید",
+        "lines": [
+          {
+            "en": "Hi! Welcome to my new home. I mean, my family's new home.",
+            "fa": "سلام! به خانه جدید من خوش آمدید. منظورم خانه جدید خانواده‌ام است."
+          },
+          {
+            "en": "We live in an apartment, not a house.",
+            "fa": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل."
+          },
+          {
+            "en": "OK. First, this is the living room, with my mom's favorite picture on the wall.",
+            "fa": "خب، اول این اتاق نشیمن است که عکس موردعلاقه مادرم روی دیوار آن قرار دارد."
+          },
+          {
+            "en": "And this is the dining area. It's good for family dinners, or pizza with my friends.",
+            "fa": "و این فضای غذاخوری است. برای شام‌های خانوادگی یا خوردن پیتزا با دوستانم مناسب است."
+          },
+          {
+            "en": "And this is the kitchen, through the door! My mom and her friend are in there now.",
+            "fa": "و این آشپزخانه است، از پشت این در! مادرم و دوستش الان آنجا هستند."
+          },
+          {
+            "en": "OK, and this is the bathroom, the family bathroom.",
+            "fa": "خب، و این حمام / سرویس بهداشتی خانواده است."
+          },
+          {
+            "en": "And here, this is my parents' bedroom, with a second bathroom.",
+            "fa": "و اینجا اتاق‌خواب والدینم است که یک حمام / سرویس بهداشتی دوم هم دارد."
+          },
+          {
+            "en": "And this is my bedroom, with two windows.",
+            "fa": "و این اتاق‌خواب من است که دو پنجره دارد."
+          },
+          {
+            "en": "Oh! This is Milka. She's our cat.",
+            "fa": "اوه! این میلکاست. او گربه ماست."
+          },
+          {
+            "en": "And this is Sergei's room. He's my brother.",
+            "fa": "و این اتاق سرگئی است. او برادر من است."
+          },
+          {
+            "en": "Hey! T-Rex is on Sergei's bed! Bad dog! On the floor! Now!",
+            "fa": "هی! تی‌رکس روی تخت سرگئی است! سگ بد! همین حالا برو روی زمین!"
+          },
+          {
+            "en": "T-Rex is Sergei's dog.",
+            "fa": "تی‌رکس سگ سرگئی است."
+          }
+        ]
+      }
+    ]
+  }
+}
