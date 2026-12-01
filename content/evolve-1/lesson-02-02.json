@@ -950,184 +950,217 @@
         "word": "elderly",
         "ipa": "/ˈeldərli/",
         "meaning": "سالمند، سالخورده",
+        "pos": "adj.",
         "category": "Age"
       },
       {
         "word": "youth",
         "ipa": "/juːθ/",
         "meaning": "جوانی؛ دوران جوانی",
+        "pos": "adj.",
         "category": "Age"
       },
       {
         "word": "short",
         "ipa": "/ʃɔːrt/",
         "meaning": "کوتاه‌قد؛ کوتاه",
+        "pos": "adj.",
         "category": "Appearance"
       },
       {
         "word": "tall",
         "ipa": "/tɔːl/",
         "meaning": "قدبلند",
+        "pos": "adj.",
         "category": "Appearance"
       },
       {
         "word": "pretty",
         "ipa": "/ˈprɪti/",
         "meaning": "زیبا، خوشگل",
+        "pos": "adj.",
         "category": "Appearance"
       },
       {
         "word": "boring",
         "ipa": "/ˈbɔːrɪŋ/",
         "meaning": "خسته‌کننده، حوصله‌سربر",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "funny",
         "ipa": "/ˈfʌni/",
         "meaning": "بامزه، خنده‌دار",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "friendly",
         "ipa": "/ˈfrendli/",
         "meaning": "دوستانه، خوش‌برخورد",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "interesting",
         "ipa": "/ˈɪntrəstɪŋ/",
         "meaning": "جالب، جذاب",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "shy",
         "ipa": "/ʃaɪ/",
         "meaning": "خجالتی، کم‌رو",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "smart",
         "ipa": "/smɑːrt/",
         "meaning": "باهوش، زرنگ",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "cool",
         "ipa": "/kuːl/",
         "meaning": "باحال، جذاب",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "humorous",
         "ipa": "/ˈhjuːmərəs/",
         "meaning": "شوخ‌طبع، بامزه",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "clever",
         "ipa": "/ˈklevər/",
         "meaning": "باهوش، زیرک",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "bold",
         "ipa": "/boʊld/",
         "meaning": "جسور، بی‌باک",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "serious",
         "ipa": "/ˈsɪriəs/",
         "meaning": "جدی",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "stupid",
         "ipa": "/ˈstuːpɪd/",
         "meaning": "کم‌هوش؛ احمقانه",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "intimate",
         "ipa": "/ˈɪntəmət/",
         "meaning": "صمیمی، نزدیک و خصوصی",
+        "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "really",
         "ipa": "/ˈrɪəli/",
-        "meaning": "واقعاً؛ خیلی"
+        "meaning": "واقعاً؛ خیلی",
+        "pos": "adv."
       },
       {
         "word": "very",
         "ipa": "/ˈveri/",
-        "meaning": "خیلی، بسیار"
+        "meaning": "خیلی، بسیار",
+        "pos": "adv."
       },
       {
         "word": "so",
         "ipa": "/soʊ/",
-        "meaning": "خیلی، آن‌قدر"
+        "meaning": "خیلی، آن‌قدر",
+        "pos": "adv."
       },
       {
         "word": "best friend",
         "ipa": "/ˌbest ˈfrend/",
-        "meaning": "بهترین دوست"
+        "meaning": "بهترین دوست",
+        "pos": "n."
       },
       {
         "word": "buddy",
         "ipa": "/ˈbʌdi/",
-        "meaning": "رفیق، دوست صمیمی"
+        "meaning": "رفیق، دوست صمیمی",
+        "pos": "n."
       },
       {
         "word": "a little bit",
         "ipa": "/ə ˈlɪtəl bɪt/",
-        "meaning": "کمی، اندکی"
+        "meaning": "کمی، اندکی",
+        "pos": "phr."
       },
       {
         "word": "slightly",
         "ipa": "/ˈslaɪtli/",
-        "meaning": "اندکی، کمی"
+        "meaning": "اندکی، کمی",
+        "pos": "adv."
       },
       {
         "word": "character",
         "ipa": "/ˈkærəktər/",
-        "meaning": "شخصیت، منش"
+        "meaning": "شخصیت، منش",
+        "pos": "n."
       },
       {
         "word": "personality",
         "ipa": "/ˌpɝːsəˈnæləti/",
-        "meaning": "شخصیت، خصوصیات رفتاری"
+        "meaning": "شخصیت، خصوصیات رفتاری",
+        "pos": "n."
       },
       {
         "word": "appearance",
         "ipa": "/əˈpɪrəns/",
-        "meaning": "ظاهر، قیافه"
+        "meaning": "ظاهر، قیافه",
+        "pos": "n."
       },
       {
         "word": "far",
         "ipa": "/fɑːr/",
-        "meaning": "دور"
+        "meaning": "دور",
+        "pos": "n."
       },
       {
         "word": "near",
         "ipa": "/nɪr/",
-        "meaning": "نزدیک"
+        "meaning": "نزدیک",
+        "pos": "prep."
       },
       {
         "word": "chocolate",
         "ipa": "/ˈtʃɔːklət/",
-        "meaning": "شکلات"
+        "meaning": "شکلات",
+        "pos": "n."
       },
       {
         "word": "like",
         "ipa": "/laɪk/",
-        "meaning": "دوست داشتن؛ مانندِ"
+        "meaning": "دوست داشتن؛ مانندِ",
+        "pos": "v."
       },
       {
         "word": "love",
         "ipa": "/lʌv/",
-        "meaning": "عاشق بودن؛ خیلی دوست داشتن"
+        "meaning": "عاشق بودن؛ خیلی دوست داشتن",
+        "pos": "v."
       }
     ],
     "sentences": [

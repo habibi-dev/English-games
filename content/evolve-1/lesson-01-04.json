@@ -779,119 +779,141 @@
         "word": "salesperson",
         "ipa": "/ˈseɪlzpɜːrsn/",
         "meaning": "فروشنده",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "artist",
         "ipa": "/ˈɑːrtɪst/",
         "meaning": "هنرمند",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "pharmacist",
         "ipa": "/ˈfɑːrməsɪst/",
         "meaning": "داروساز",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "doctor",
         "ipa": "/ˈdɑːktər/",
         "meaning": "پزشک",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "chef",
         "ipa": "/ʃef/",
         "meaning": "سرآشپز",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "waiter",
         "ipa": "/ˈweɪtər/",
         "meaning": "پیشخدمت مرد",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "waitress",
         "ipa": "/ˈweɪtrəs/",
         "meaning": "پیشخدمت زن",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "server",
         "ipa": "/ˈsɜːrvər/",
         "meaning": "گارسون / مسئول سرو غذا",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "Texas",
         "ipa": "/ˈteksəs/",
-        "meaning": "تگزاس"
+        "meaning": "تگزاس",
+        "pos": "n."
       },
       {
         "word": "Austin",
         "ipa": "/ˈɔːstɪn/",
-        "meaning": "آستین"
+        "meaning": "آستین",
+        "pos": "n."
       },
       {
         "word": "United States",
         "ipa": "/juˈnaɪtɪd ˈsteɪts/",
-        "meaning": "ایالات متحده"
+        "meaning": "ایالات متحده",
+        "pos": "phr."
       },
       {
         "word": "English student",
         "ipa": "/ˈɪŋɡlɪʃ ˈstuːdnt/",
-        "meaning": "زبان‌آموز انگلیسی"
+        "meaning": "زبان‌آموز انگلیسی",
+        "pos": "phr."
       },
       {
         "word": "hello",
         "ipa": "/həˈloʊ/",
-        "meaning": "سلام (خنثی)"
+        "meaning": "سلام (خنثی)",
+        "pos": "interj."
       },
       {
         "word": "hi",
         "ipa": "/haɪ/",
-        "meaning": "سلام (غیررسمی)"
+        "meaning": "سلام (غیررسمی)",
+        "pos": "interj."
       },
       {
         "word": "hey",
         "ipa": "/heɪ/",
-        "meaning": "سلام (خیلی صمیمی)"
+        "meaning": "سلام (خیلی صمیمی)",
+        "pos": "n."
       },
       {
         "word": "capital letter",
         "ipa": "/ˈkæpɪtl ˈletər/",
-        "meaning": "حرف بزرگ"
+        "meaning": "حرف بزرگ",
+        "pos": "n."
       },
       {
         "word": "personal profile",
         "ipa": "/ˈpɜːrsənl ˈproʊfaɪl/",
-        "meaning": "پروفایل شخصی"
+        "meaning": "پروفایل شخصی",
+        "pos": "n."
       },
       {
         "word": "live",
         "ipa": "/lɪv/",
-        "meaning": "زندگی کردن"
+        "meaning": "زندگی کردن",
+        "pos": "v."
       },
       {
         "word": "but",
         "ipa": "/bʌt/",
-        "meaning": "اما"
+        "meaning": "اما",
+        "pos": "conj."
       },
       {
         "word": "too",
         "ipa": "/tuː/",
-        "meaning": "هم، همچنین"
+        "meaning": "هم، همچنین",
+        "pos": "adv."
       },
       {
         "word": "art",
         "ipa": "/ɑːrt/",
-        "meaning": "هنر"
+        "meaning": "هنر",
+        "pos": "n."
       },
       {
         "word": "also",
         "ipa": "/ˈɔːlsoʊ/",
-        "meaning": "همچنین"
+        "meaning": "همچنین",
+        "pos": "adv."
       }
     ],
     "sentences": [

@@ -1087,175 +1087,208 @@
         "word": "personal information",
         "ipa": "/ˈpɜːrsənl ˌɪnfərˈmeɪʃn/",
         "meaning": "اطلاعات شخصی",
+        "pos": "n.",
         "category": "Personal Information"
       },
       {
         "word": "email address",
         "ipa": "/ˈiːmeɪl əˈdres/",
         "meaning": "آدرس ایمیل",
+        "pos": "n.",
         "category": "Personal Information"
       },
       {
         "word": "address",
         "ipa": "/əˈdres/",
         "meaning": "آدرس / نشانی",
+        "pos": "n.",
         "category": "Personal Information"
       },
       {
         "word": "college",
         "ipa": "/ˈkɑːlɪdʒ/",
         "meaning": "کالج / دانشکده",
+        "pos": "n.",
         "category": "Personal Information"
       },
       {
         "word": "company",
         "ipa": "/ˈkʌmpəni/",
         "meaning": "شرکت",
+        "pos": "n.",
         "category": "Personal Information"
       },
       {
         "word": "alphabet",
         "ipa": "/ˈælfəbet/",
         "meaning": "الفبا",
+        "pos": "n.",
         "category": "Personal Information"
       },
       {
         "word": "conference",
         "ipa": "/ˈkɑːnfərəns/",
         "meaning": "کنفرانس / همایش",
+        "pos": "n.",
         "category": "Personal Information"
       },
       {
         "word": "dot",
         "ipa": "/dɑːt/",
         "meaning": "نقطه (.)",
+        "pos": "n.",
         "category": "Email Vocabulary"
       },
       {
         "word": "underscore",
         "ipa": "/ˌʌndərˈskɔːr/",
         "meaning": "خط زیر (_)",
+        "pos": "n.",
         "category": "Email Vocabulary"
       },
       {
         "word": "uh-huh",
         "ipa": "/ʌˈhʌ/",
-        "meaning": "آها / اوهوم (نشانهٔ موافقت)"
+        "meaning": "آها / اوهوم (نشانهٔ موافقت)",
+        "pos": "n."
       },
       {
         "word": "of",
         "ipa": "/ʌv/",
-        "meaning": "از / متعلق به"
+        "meaning": "از / متعلق به",
+        "pos": "prep."
       },
       {
         "word": "order",
         "ipa": "/ˈɔːrdər/",
-        "meaning": "ترتیب / نظم"
+        "meaning": "ترتیب / نظم",
+        "pos": "n."
       },
       {
         "word": "put",
         "ipa": "/pʊt/",
-        "meaning": "گذاشتن / قرار دادن"
+        "meaning": "گذاشتن / قرار دادن",
+        "pos": "v."
       },
       {
         "word": "conversation",
         "ipa": "/ˌkɑːnvərˈseɪʃn/",
-        "meaning": "گفت‌وگو"
+        "meaning": "گفت‌وگو",
+        "pos": "n."
       },
       {
         "word": "dialog",
         "ipa": "/ˈdaɪəlɔːɡ/",
-        "meaning": "گفت‌وگو / دیالوگ"
+        "meaning": "گفت‌وگو / دیالوگ",
+        "pos": "n."
       },
       {
         "word": "full stop",
         "ipa": "/fʊl stɑːp/",
-        "meaning": "نقطه (پایان جمله)"
+        "meaning": "نقطه (پایان جمله)",
+        "pos": "n."
       },
       {
         "word": "period",
         "ipa": "/ˈpɪriəd/",
-        "meaning": "نقطه (پایان جمله)"
+        "meaning": "نقطه (پایان جمله)",
+        "pos": "n."
       },
       {
         "word": "again",
         "ipa": "/əˈɡen/",
-        "meaning": "دوباره"
+        "meaning": "دوباره",
+        "pos": "adv."
       },
       {
         "word": "anew",
         "ipa": "/əˈnuː/",
-        "meaning": "دوباره، از نو"
+        "meaning": "دوباره، از نو",
+        "pos": "n."
       },
       {
         "word": "re",
         "ipa": "/riː/",
-        "meaning": "دوباره (پیشوند)"
+        "meaning": "دوباره (پیشوند)",
+        "pos": "n."
       },
       {
         "word": "script",
         "ipa": "/skrɪpt/",
-        "meaning": "متن (نمایشنامه / فیلمنامه)"
+        "meaning": "متن (نمایشنامه / فیلمنامه)",
+        "pos": "n."
       },
       {
         "word": "articulate",
         "ipa": "/ɑːrˈtɪkjuleɪt/",
-        "meaning": "واضح ادا کردن"
+        "meaning": "واضح ادا کردن",
+        "pos": "v."
       },
       {
         "word": "university",
         "ipa": "/ˌjuːnɪˈvɜːrsəti/",
-        "meaning": "دانشگاه"
+        "meaning": "دانشگاه",
+        "pos": "n."
       },
       {
         "word": "great",
         "ipa": "/ɡreɪt/",
-        "meaning": "بزرگ / عالی"
+        "meaning": "بزرگ / عالی",
+        "pos": "adj."
       },
       {
         "word": "wonderful",
         "ipa": "/ˈwʌndərfl/",
-        "meaning": "فوق‌العاده"
+        "meaning": "فوق‌العاده",
+        "pos": "adj."
       },
       {
         "word": "firm",
         "ipa": "/fɜːrm/",
-        "meaning": "شرکت / مؤسسه"
+        "meaning": "شرکت / مؤسسه",
+        "pos": "n."
       },
       {
         "word": "Inc.",
         "ipa": "/ɪŋk/",
-        "meaning": "شرکت (مخفف Incorporated)"
+        "meaning": "شرکت (مخفف Incorporated)",
+        "pos": "n."
       },
       {
         "word": "show",
         "ipa": "/ʃoʊ/",
-        "meaning": "نشان دادن"
+        "meaning": "نشان دادن",
+        "pos": "v."
       },
       {
         "word": "demonstrate",
         "ipa": "/ˈdemənstreɪt/",
-        "meaning": "نشان دادن (با عمل)"
+        "meaning": "نشان دادن (با عمل)",
+        "pos": "v."
       },
       {
         "word": "hide",
         "ipa": "/haɪd/",
-        "meaning": "پنهان کردن"
+        "meaning": "پنهان کردن",
+        "pos": "v."
       },
       {
         "word": "insider",
         "ipa": "/ɪnˈsaɪdər/",
-        "meaning": "فرد درونی / عضو داخلی"
+        "meaning": "فرد درونی / عضو داخلی",
+        "pos": "n."
       },
       {
         "word": "outsider",
         "ipa": "/ˌaʊtˈsaɪdər/",
-        "meaning": "فرد بیرونی / غریبه"
+        "meaning": "فرد بیرونی / غریبه",
+        "pos": "n."
       },
       {
         "word": "place",
         "ipa": "/pleɪs/",
-        "meaning": "گذاشتن / جا دادن"
+        "meaning": "گذاشتن / جا دادن",
+        "pos": "v."
       }
     ],
     "sentences": [

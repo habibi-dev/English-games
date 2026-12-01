@@ -1874,347 +1874,416 @@
       {
         "word": "zero",
         "ipa": "/ˈzɪroʊ/",
-        "meaning": "صفر"
+        "meaning": "صفر",
+        "pos": "n."
       },
       {
         "word": "oh",
         "ipa": "/oʊ/",
-        "meaning": "صفر (تلفظ دیگر)"
+        "meaning": "صفر (تلفظ دیگر)",
+        "pos": "n."
       },
       {
         "word": "two",
         "ipa": "/tuː/",
-        "meaning": "دو"
+        "meaning": "دو",
+        "pos": "n."
       },
       {
         "word": "three",
         "ipa": "/θriː/",
-        "meaning": "سه"
+        "meaning": "سه",
+        "pos": "n."
       },
       {
         "word": "five",
         "ipa": "/faɪv/",
-        "meaning": "پنج"
+        "meaning": "پنج",
+        "pos": "adj."
       },
       {
         "word": "six",
         "ipa": "/sɪks/",
-        "meaning": "شش"
+        "meaning": "شش",
+        "pos": "n."
       },
       {
         "word": "seven",
         "ipa": "/ˈsevn/",
-        "meaning": "هفت"
+        "meaning": "هفت",
+        "pos": "n."
       },
       {
         "word": "eight",
         "ipa": "/eɪt/",
-        "meaning": "هشت"
+        "meaning": "هشت",
+        "pos": "n."
       },
       {
         "word": "nine",
         "ipa": "/naɪn/",
-        "meaning": "نه"
+        "meaning": "نه",
+        "pos": "n."
       },
       {
         "word": "ten",
         "ipa": "/ten/",
-        "meaning": "ده"
+        "meaning": "ده",
+        "pos": "n."
       },
       {
         "word": "clerk",
         "ipa": "/klɜːrk/",
-        "meaning": "کارمند پذیرش"
+        "meaning": "کارمند پذیرش",
+        "pos": "n."
       },
       {
         "word": "key",
         "ipa": "/kiː/",
-        "meaning": "کلید"
+        "meaning": "کلید",
+        "pos": "n."
       },
       {
         "word": "cell phone",
         "ipa": "/ˈsel foʊn/",
-        "meaning": "تلفن همراه"
+        "meaning": "تلفن همراه",
+        "pos": "phr."
       },
       {
         "word": "cell phone number",
         "ipa": "/ˈsel foʊn ˈnʌmbər/",
-        "meaning": "شمارهٔ تلفن همراه"
+        "meaning": "شمارهٔ تلفن همراه",
+        "pos": "n."
       },
       {
         "word": "number",
         "ipa": "/ˈnʌmbər/",
-        "meaning": "شماره / عدد"
+        "meaning": "شماره / عدد",
+        "pos": "n."
       },
       {
         "word": "room number",
         "ipa": "/ruːm ˈnʌmbər/",
-        "meaning": "شمارهٔ اتاق"
+        "meaning": "شمارهٔ اتاق",
+        "pos": "n."
       },
       {
         "word": "pen",
         "ipa": "/pen/",
-        "meaning": "خودکار"
+        "meaning": "خودکار",
+        "pos": "n."
       },
       {
         "word": "guest",
         "ipa": "/ɡest/",
-        "meaning": "مهمان"
+        "meaning": "مهمان",
+        "pos": "n."
       },
       {
         "word": "change",
         "ipa": "/tʃeɪndʒ/",
-        "meaning": "تغییر دادن"
+        "meaning": "تغییر دادن",
+        "pos": "v."
       },
       {
         "word": "practice",
         "ipa": "/ˈpræktɪs/",
-        "meaning": "تمرین کردن"
+        "meaning": "تمرین کردن",
+        "pos": "v."
       },
       {
         "word": "sign",
         "ipa": "/saɪn/",
-        "meaning": "امضا کردن"
+        "meaning": "امضا کردن",
+        "pos": "v."
       },
       {
         "word": "welcome",
         "ipa": "/ˈwelkəm/",
-        "meaning": "خوش‌آمد گفتن"
+        "meaning": "خوش‌آمد گفتن",
+        "pos": "v."
       },
       {
         "word": "here",
         "ipa": "/hɪr/",
-        "meaning": "اینجا"
+        "meaning": "اینجا",
+        "pos": "adv."
       },
       {
         "word": "there",
         "ipa": "/ðer/",
-        "meaning": "آنجا"
+        "meaning": "آنجا",
+        "pos": "adv."
       },
       {
         "word": "thanks",
         "ipa": "/θæŋks/",
-        "meaning": "ممنون"
+        "meaning": "ممنون",
+        "pos": "interj."
       },
       {
         "word": "thank you",
         "ipa": "/θæŋk juː/",
-        "meaning": "متشکرم"
+        "meaning": "متشکرم",
+        "pos": "interj."
       },
       {
         "word": "you're welcome",
         "ipa": "/jʊr ˈwelkəm/",
-        "meaning": "خواهش می‌کنم"
+        "meaning": "خواهش می‌کنم",
+        "pos": "interj."
       },
       {
         "word": "one moment",
         "ipa": "/wʌn ˈmoʊmənt/",
-        "meaning": "یک لحظه"
+        "meaning": "یک لحظه",
+        "pos": "phr."
       },
       {
         "word": "OK",
         "ipa": "/ˌoʊˈkeɪ/",
-        "meaning": "باشه"
+        "meaning": "باشه",
+        "pos": "interj."
       },
       {
         "word": "morning",
         "ipa": "/ˈmɔːrnɪŋ/",
-        "meaning": "صبح"
+        "meaning": "صبح",
+        "pos": "n."
       },
       {
         "word": "night",
         "ipa": "/naɪt/",
-        "meaning": "شب"
+        "meaning": "شب",
+        "pos": "n."
       },
       {
         "word": "two nights",
         "ipa": "/tuː naɪts/",
-        "meaning": "دو شب"
+        "meaning": "دو شب",
+        "pos": "n."
       },
       {
         "word": "three nights",
         "ipa": "/θriː naɪts/",
-        "meaning": "سه شب"
+        "meaning": "سه شب",
+        "pos": "n."
       },
       {
         "word": "girl",
         "ipa": "/ɡɜːrl/",
-        "meaning": "دختر"
+        "meaning": "دختر",
+        "pos": "n."
       },
       {
         "word": "beautiful",
         "ipa": "/ˈbjuːtɪfl/",
-        "meaning": "زیبا"
+        "meaning": "زیبا",
+        "pos": "adj."
       },
       {
         "word": "ugly",
         "ipa": "/ˈʌɡli/",
-        "meaning": "زشت"
+        "meaning": "زشت",
+        "pos": "adv."
       },
       {
         "word": "his",
         "ipa": "/hɪz/",
-        "meaning": "او (مال او، مذکر)"
+        "meaning": "او (مال او، مذکر)",
+        "pos": "det."
       },
       {
         "word": "her",
         "ipa": "/hɜːr/",
-        "meaning": "او (مال او، مونث)"
+        "meaning": "او (مال او، مونث)",
+        "pos": "det."
       },
       {
         "word": "its",
         "ipa": "/ɪts/",
-        "meaning": "آن (مال آن)"
+        "meaning": "آن (مال آن)",
+        "pos": "det."
       },
       {
         "word": "our",
         "ipa": "/aʊər/",
-        "meaning": "ما (مال ما)"
+        "meaning": "ما (مال ما)",
+        "pos": "det."
       },
       {
         "word": "their",
         "ipa": "/ðer/",
-        "meaning": "آن‌ها (مال آن‌ها)"
+        "meaning": "آن‌ها (مال آن‌ها)",
+        "pos": "det."
       },
       {
         "word": "an",
         "ipa": "/ən/",
-        "meaning": "یک (قبل از صدای صدادار)"
+        "meaning": "یک (قبل از صدای صدادار)",
+        "pos": "det."
       },
       {
         "word": "chair",
         "ipa": "/tʃer/",
-        "meaning": "صندلی"
+        "meaning": "صندلی",
+        "pos": "n."
       },
       {
         "word": "apple",
         "ipa": "/ˈæpl/",
-        "meaning": "سیب"
+        "meaning": "سیب",
+        "pos": "n."
       },
       {
         "word": "orange",
         "ipa": "/ˈɔːrɪndʒ/",
-        "meaning": "پرتقال"
+        "meaning": "پرتقال",
+        "pos": "n."
       },
       {
         "word": "often",
         "ipa": "/ˈɔːfn/",
-        "meaning": "اغلب"
+        "meaning": "اغلب",
+        "pos": "adv."
       },
       {
         "word": "sometimes",
         "ipa": "/ˈsʌmtaɪmz/",
-        "meaning": "گاهی"
+        "meaning": "گاهی",
+        "pos": "adv."
       },
       {
         "word": "quick",
         "ipa": "/kwɪk/",
-        "meaning": "سریع"
+        "meaning": "سریع",
+        "pos": "n."
       },
       {
         "word": "quickly",
         "ipa": "/ˈkwɪkli/",
-        "meaning": "سریع (قید)"
+        "meaning": "سریع (قید)",
+        "pos": "adv."
       },
       {
         "word": "slow",
         "ipa": "/sloʊ/",
-        "meaning": "آهسته"
+        "meaning": "آهسته",
+        "pos": "n."
       },
       {
         "word": "slowly",
         "ipa": "/ˈsloʊli/",
-        "meaning": "به‌آرامی"
+        "meaning": "به‌آرامی",
+        "pos": "adv."
       },
       {
         "word": "neat",
         "ipa": "/niːt/",
-        "meaning": "مرتب"
+        "meaning": "مرتب",
+        "pos": "n."
       },
       {
         "word": "neatly",
         "ipa": "/ˈniːtli/",
-        "meaning": "مرتب (قید)"
+        "meaning": "مرتب (قید)",
+        "pos": "adv."
       },
       {
         "word": "correctly",
         "ipa": "/kəˈrektli/",
-        "meaning": "به‌درستی"
+        "meaning": "به‌درستی",
+        "pos": "adv."
       },
       {
         "word": "easy",
         "ipa": "/ˈiːzi/",
-        "meaning": "آسان"
+        "meaning": "آسان",
+        "pos": "adj."
       },
       {
         "word": "easily",
         "ipa": "/ˈiːzəli/",
-        "meaning": "به‌آسانی"
+        "meaning": "به‌آسانی",
+        "pos": "adv."
       },
       {
         "word": "meaning",
         "ipa": "/ˈmiːnɪŋ/",
-        "meaning": "معنی"
+        "meaning": "معنی",
+        "pos": "n."
       },
       {
         "word": "maps",
         "ipa": "/mæps/",
-        "meaning": "نقشه‌ها"
+        "meaning": "نقشه‌ها",
+        "pos": "n."
       },
       {
         "word": "hotel clerk",
         "ipa": "/ˈhoʊtel klɜːrk/",
-        "meaning": "متصدی پذیرش هتل"
+        "meaning": "متصدی پذیرش هتل",
+        "pos": "n."
       },
       {
         "word": "hotel guest",
         "ipa": "/ˈhoʊtel ɡest/",
-        "meaning": "مهمان هتل"
+        "meaning": "مهمان هتل",
+        "pos": "n."
       },
       {
         "word": "functional language",
         "ipa": "/ˈfʌŋkʃənl ˈlæŋɡwɪdʒ/",
-        "meaning": "عبارات کاربردی"
+        "meaning": "عبارات کاربردی",
+        "pos": "n."
       },
       {
         "word": "strategy",
         "ipa": "/ˈstrætədʒi/",
-        "meaning": "راهبرد"
+        "meaning": "راهبرد",
+        "pos": "n."
       },
       {
         "word": "checking spelling",
         "ipa": "/ˈtʃekɪŋ ˈspelɪŋ/",
-        "meaning": "بررسی املای کلمات"
+        "meaning": "بررسی املای کلمات",
+        "pos": "phr."
       },
       {
         "word": "hard",
         "ipa": "/hɑːrd/",
-        "meaning": "سخت"
+        "meaning": "سخت",
+        "pos": "adj."
       },
       {
         "word": "messy",
         "ipa": "/ˈmesi/",
-        "meaning": "نامرتب / به‌هم‌ریخته"
+        "meaning": "نامرتب / به‌هم‌ریخته",
+        "pos": "n."
       },
       {
         "word": "rarely",
         "ipa": "/ˈrerli/",
-        "meaning": "به‌ندرت"
+        "meaning": "به‌ندرت",
+        "pos": "adv."
       },
       {
         "word": "boy",
         "ipa": "/bɔɪ/",
-        "meaning": "پسر"
+        "meaning": "پسر",
+        "pos": "n."
       },
       {
         "word": "exercise",
         "ipa": "/ˈeksərsaɪz/",
-        "meaning": "تمرین"
+        "meaning": "تمرین",
+        "pos": "n."
       },
       {
         "word": "host",
         "ipa": "/hoʊst/",
-        "meaning": "میزبان"
+        "meaning": "میزبان",
+        "pos": "n."
       }
     ],
     "sentences": [

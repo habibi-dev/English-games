@@ -665,116 +665,137 @@
         "word": "under",
         "ipa": "/ˈʌndər/",
         "meaning": "زیر",
+        "pos": "prep.",
         "category": "Prepositions"
       },
       {
         "word": "above",
         "ipa": "/əˈbʌv/",
         "meaning": "بالای چیزی، در ارتفاع بالاتر",
+        "pos": "prep.",
         "category": "Prepositions"
       },
       {
         "word": "below",
         "ipa": "/bɪˈloʊ/",
         "meaning": "پایین‌تر از",
+        "pos": "prep.",
         "category": "Prepositions"
       },
       {
         "word": "next to",
         "ipa": "/ˈnekst tə/",
         "meaning": "کنارِ، چسبیده به",
+        "pos": "prep.",
         "category": "Prepositions"
       },
       {
         "word": "between",
         "ipa": "/bɪˈtwiːn/",
         "meaning": "بینِ دو نفر یا دو چیز",
+        "pos": "prep.",
         "category": "Prepositions"
       },
       {
         "word": "in front of",
         "ipa": "/ɪn ˈfrʌnt əv/",
         "meaning": "جلویِ",
+        "pos": "prep.",
         "category": "Prepositions"
       },
       {
         "word": "behind",
         "ipa": "/bɪˈhaɪnd/",
         "meaning": "پشتِ، عقبِ",
+        "pos": "prep.",
         "category": "Prepositions"
       },
       {
         "word": "across from",
         "ipa": "/əˈkrɔːs frəm/",
         "meaning": "روبه‌رویِ",
+        "pos": "prep.",
         "category": "Prepositions"
       },
       {
         "word": "on the left",
         "ipa": "/ɑːn ðə left/",
         "meaning": "در سمت چپ",
+        "pos": "phr.",
         "category": "Prepositions"
       },
       {
         "word": "on the right",
         "ipa": "/ɑːn ðə raɪt/",
         "meaning": "در سمت راست",
+        "pos": "phr.",
         "category": "Prepositions"
       },
       {
         "word": "post",
         "ipa": "/poʊst/",
-        "meaning": "پست در شبکهٔ اجتماعی"
+        "meaning": "پست در شبکهٔ اجتماعی",
+        "pos": "n."
       },
       {
         "word": "letter",
         "ipa": "/ˈletər/",
-        "meaning": "حرف الفبا؛ نامه"
+        "meaning": "حرف الفبا؛ نامه",
+        "pos": "n."
       },
       {
         "word": "Seattle",
         "ipa": "/siˈætəl/",
-        "meaning": "سیاتل"
+        "meaning": "سیاتل",
+        "pos": "n."
       },
       {
         "word": "him",
         "ipa": "/hɪm/",
-        "meaning": "او را (مذکر؛ مفعولی)"
+        "meaning": "او را (مذکر؛ مفعولی)",
+        "pos": "pron."
       },
       {
         "word": "us",
         "ipa": "/ʌs/",
-        "meaning": "ما را (مفعولی)"
+        "meaning": "ما را (مفعولی)",
+        "pos": "pron."
       },
       {
         "word": "them",
         "ipa": "/ðem/",
-        "meaning": "آن‌ها را (مفعولی)"
+        "meaning": "آن‌ها را (مفعولی)",
+        "pos": "pron."
       },
       {
         "word": "bag",
         "ipa": "/bæɡ/",
-        "meaning": "کیف"
+        "meaning": "کیف",
+        "pos": "n."
       },
       {
         "word": "clock",
         "ipa": "/klɑːk/",
-        "meaning": "ساعت دیواری"
+        "meaning": "ساعت دیواری",
+        "pos": "n."
       },
       {
         "word": "car",
         "ipa": "/kɑːr/",
-        "meaning": "ماشین"
+        "meaning": "ماشین",
+        "pos": "n."
       },
       {
         "word": "bank",
         "ipa": "/bæŋk/",
-        "meaning": "بانک"
+        "meaning": "بانک",
+        "pos": "n."
       },
       {
         "word": "left",
         "ipa": "/left/",
-        "meaning": "چپ"
+        "meaning": "چپ",
+        "pos": "adj."
       }
     ],
     "sentences": [

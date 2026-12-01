@@ -16,6 +16,24 @@ import {
 import { setLessonWakeLock } from './wake-lock.js';
 import { uiIcon } from './icons.js';
 import { dragToScroll } from './drag-scroll.js';
+import { POS_ENTRIES, normalizePos, posBadge, posClassKey, posLabel } from '../bank/parts-of-speech.js';
+
+/** Small dictionary-style POS label next to a word (n., v., adj., …). */
+function posTag(code) {
+  const badge = posBadge(code);
+  if (!badge) return null;
+  const key = posClassKey(badge);
+  const label = posLabel(badge);
+  return h(
+    'span',
+    {
+      class: `lc-pos lc-pos-${key}`,
+      title: label,
+      'aria-label': label,
+    },
+    badge,
+  );
+}
 
 const EYE_ICON =
   '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' +
@@ -1082,6 +1100,7 @@ export function linesPage({
   let mode = modeSwitch ? 'english' : 'both';
   let searchQuery = '';
   let categoryFilter = 'all';
+  let posFilter = 'all';
   let deckLastIndex = null;
   const revealed = new Set();
   const body = h('div', { class: 'lc-groups' });
@@ -1141,7 +1160,12 @@ export function linesPage({
             ? h(
                 'span',
                 { class: 'lc-quiz-answer' },
-                h('strong', { class: 'lc-word', dir: 'ltr' }, answer.word),
+                h(
+                  'span',
+                  { class: 'lc-head', dir: 'ltr' },
+                  h('strong', { class: 'lc-word' }, answer.word),
+                  posTag(answer.pos),
+                ),
                 answer.ipa ? h('span', { class: 'lc-ipa', dir: 'ltr' }, answer.ipa) : null,
                 answer.meaning ? h('span', { class: 'lc-sub', dir: 'rtl' }, answer.meaning) : null,
                 speakButtons(answer.word, { label: speakLabel }),
@@ -1189,6 +1213,7 @@ export function linesPage({
         'span',
         { class: `lc-rel-chip lc-rel-chip-${kind}` },
         h('span', { class: 'lc-rel-word' }, item.word),
+        posTag(item.pos),
         item.ipa ? h('span', { class: 'lc-rel-ipa' }, item.ipa) : null,
         item.meaning ? h('span', { class: 'lc-rel-fa', dir: 'rtl' }, persianShown ? item.meaning : '• • •') : null,
         speakActionButton('normal', 'Read aloud', () => speak(item.word)),
@@ -1229,7 +1254,12 @@ export function linesPage({
         'span',
         { class: 'lc-main' },
         englishShown
-          ? h('strong', { class: 'lc-word', dir: 'ltr' }, entry.english)
+          ? h(
+              'span',
+              { class: 'lc-head', dir: 'ltr' },
+              h('strong', { class: 'lc-word' }, entry.english),
+              isWordRow ? posTag(entry.pos) : null,
+            )
           : h('span', { class: 'lc-hidden', dir: 'ltr' }, '• • • • • •'),
         englishShown && entry.ipa ? h('span', { class: 'lc-ipa', dir: 'ltr' }, entry.ipa) : null,
         // Word rows keep the Persian meaning under the word; sentences and rules get their own box below.
@@ -1328,6 +1358,10 @@ export function linesPage({
       element.classList.toggle('active', value === categoryFilter);
       element.setAttribute('aria-pressed', String(value === categoryFilter));
     }
+    for (const { value, element } of posButtons) {
+      element.classList.toggle('active', value === posFilter);
+      element.setAttribute('aria-pressed', String(value === posFilter));
+    }
     itemByKey.clear();
     let visibleRowCount = 0;
     shown.forEach((group, groupIndex) => {
@@ -1366,7 +1400,9 @@ export function linesPage({
 
   // The one rule for which rows show. The category, the search and the list, the play bar and the card view all use it.
   const matchesFilters = (entry) =>
-    (categoryFilter === 'all' || entry.category === categoryFilter) && rowMatchesLessonSearch(entry, searchQuery);
+    (categoryFilter === 'all' || entry.category === categoryFilter) &&
+    (posFilter === 'all' || normalizePos(entry.pos) === posFilter) &&
+    rowMatchesLessonSearch(entry, searchQuery);
 
   let categoryBar = null;
   let categoryButtons = [];
@@ -1394,6 +1430,46 @@ export function linesPage({
       'div',
       { class: 'chips lc-cats', role: 'group', 'aria-label': 'Filter the list by category' },
       ...categoryButtons.map((entry) => entry.element),
+    );
+  }
+
+  // Part-of-speech chips on the words page: dictionary abbreviations, only the kinds that appear in this list.
+  let posBar = null;
+  let posButtons = [];
+  const posCodesPresent = categories
+    ? [
+        ...new Set(
+          groups
+            .flatMap((group) => group.rows.map((row) => normalizePos(row.pos)))
+            .filter(Boolean),
+        ),
+      ].sort((a, b) => POS_ENTRIES.findIndex((e) => e.code === a) - POS_ENTRIES.findIndex((e) => e.code === b))
+    : [];
+  if (posCodesPresent.length) {
+    posButtons = [
+      ['all', 'All'],
+      ...posCodesPresent.map((code) => [code, posBadge(code)]),
+    ].map(([value, label]) => ({
+      value,
+      element: h(
+        'button',
+        {
+          type: 'button',
+          class: `chip-toggle lc-pos-btn${value !== 'all' ? ` lc-pos-btn-${posClassKey(value)}` : ''}`,
+          title: value === 'all' ? 'All parts of speech' : posLabel(value),
+          onclick: () => {
+            stopLinesPlayback();
+            posFilter = value;
+            draw();
+          },
+        },
+        label,
+      ),
+    }));
+    posBar = h(
+      'div',
+      { class: 'chips lc-pos-filters', role: 'group', 'aria-label': 'Filter the list by part of speech' },
+      ...posButtons.map((entry) => entry.element),
     );
   }
 
@@ -1632,7 +1708,7 @@ export function linesPage({
         { class: 'lc-deck-example-list' },
         ...items.map((item, i) =>
           deckExampleRow(
-            { english: item.word, ipa: item.ipa, persian: item.meaning },
+            { english: item.word, ipa: item.ipa, persian: item.meaning, pos: item.pos },
             `${key}#${kind}${i}`,
             'lc-deck-related',
           ),
@@ -1686,7 +1762,12 @@ export function linesPage({
           englishShown ? speakButtons(line.english, { label: speakLabel }) : null,
         ),
         englishShown
-          ? h('p', { class: 'lc-deck-example-en', dir: 'ltr' }, line.english)
+          ? h(
+              'p',
+              { class: 'lc-deck-example-en', dir: 'ltr' },
+              line.english,
+              line.pos ? posTag(line.pos) : null,
+            )
           : h('p', { class: 'lc-deck-example-en lc-deck-hidden', dir: 'ltr' }, '• • • • • •'),
         englishShown && line.ipa ? h('span', { class: 'lc-deck-ipa' }, line.ipa) : null,
         line.persian
@@ -1755,7 +1836,12 @@ export function linesPage({
       'div',
       { class: 'lc-deck-content', dir: 'ltr' },
       englishShown
-        ? h('p', { class: 'lc-deck-en' }, entry.english)
+        ? h(
+            'p',
+            { class: 'lc-deck-en' },
+            entry.english,
+            entry.pos ? posTag(entry.pos) : null,
+          )
         : h('p', { class: 'lc-deck-en lc-deck-hidden' }, '• • • • • •'),
       englishShown && entry.ipa ? h('span', { class: 'lc-deck-ipa' }, entry.ipa) : null,
     );
@@ -2011,6 +2097,7 @@ export function linesPage({
     dockPlaybar(inDeckSession);
     if (searchBar) searchBar.hidden = Boolean(deckPlayback && linesIsPlaying);
     if (categoryBar) categoryBar.hidden = Boolean(deckPlayback && linesIsPlaying);
+    if (posBar) posBar.hidden = Boolean(deckPlayback && linesIsPlaying);
     if (searchEmpty) {
       if (deckPlayback && linesIsPlaying) searchEmpty.hidden = true;
       else {
@@ -2040,7 +2127,7 @@ export function linesPage({
       : []),
     ...(modeSwitch ? [h('div', { class: 'chips lc-modes' }, ...modeButtons.map((entry) => entry.element))] : []),
     // The play bar and the search stay under the header while the list scrolls, in one compact strip.
-    ...(playbar || searchBar || categoryBar
+    ...(playbar || searchBar || categoryBar || posBar
       ? [
           h(
             'div',
@@ -2048,6 +2135,7 @@ export function linesPage({
             ...(playbar ? [playbar] : []),
             ...(searchBar ? [searchBar] : []),
             ...(categoryBar ? [categoryBar] : []),
+            ...(posBar ? [posBar] : []),
           ),
         ]
       : []),

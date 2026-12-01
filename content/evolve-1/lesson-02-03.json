@@ -881,251 +881,294 @@
         "word": "January",
         "ipa": "/ˈdʒænjuˌeri/",
         "meaning": "ژانویه",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "February",
         "ipa": "/ˈfebruˌeri/",
         "meaning": "فوریه",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "March",
         "ipa": "/mɑːrtʃ/",
         "meaning": "مارس",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "April",
         "ipa": "/ˈeɪprəl/",
         "meaning": "آوریل",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "May",
         "ipa": "/meɪ/",
         "meaning": "مه",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "June",
         "ipa": "/dʒuːn/",
         "meaning": "ژوئن",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "July",
         "ipa": "/dʒuˈlaɪ/",
         "meaning": "ژوئیه",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "August",
         "ipa": "/ˈɔːɡəst/",
         "meaning": "اوت",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "September",
         "ipa": "/sepˈtembər/",
         "meaning": "سپتامبر",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "October",
         "ipa": "/ɑːkˈtoʊbər/",
         "meaning": "اکتبر",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "November",
         "ipa": "/noʊˈvembər/",
         "meaning": "نوامبر",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "December",
         "ipa": "/dɪˈsembər/",
         "meaning": "دسامبر",
+        "pos": "n.",
         "category": "Months"
       },
       {
         "word": "second",
         "ipa": "/ˈsekənd/",
         "meaning": "دوم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "third",
         "ipa": "/θɝːd/",
         "meaning": "سوم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "fourth",
         "ipa": "/fɔːrθ/",
         "meaning": "چهارم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "fifth",
         "ipa": "/fɪfθ/",
         "meaning": "پنجم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "sixth",
         "ipa": "/sɪksθ/",
         "meaning": "ششم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "seventh",
         "ipa": "/ˈsevənθ/",
         "meaning": "هفتم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "eighth",
         "ipa": "/eɪtθ/",
         "meaning": "هشتم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "ninth",
         "ipa": "/naɪnθ/",
         "meaning": "نهم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "tenth",
         "ipa": "/tenθ/",
         "meaning": "دهم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "eleventh",
         "ipa": "/ɪˈlevənθ/",
         "meaning": "یازدهم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "twelfth",
         "ipa": "/twelfθ/",
         "meaning": "دوازدهم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "thirteenth",
         "ipa": "/ˌθɝːˈtiːnθ/",
         "meaning": "سیزدهم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "fourteenth",
         "ipa": "/ˌfɔːrˈtiːnθ/",
         "meaning": "چهاردهم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "fifteenth",
         "ipa": "/ˌfɪfˈtiːnθ/",
         "meaning": "پانزدهم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "sixteenth",
         "ipa": "/ˌsɪkˈstiːnθ/",
         "meaning": "شانزدهم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "seventeenth",
         "ipa": "/ˌsevənˈtiːnθ/",
         "meaning": "هفدهم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "eighteenth",
         "ipa": "/ˌeɪˈtiːnθ/",
         "meaning": "هجدهم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "nineteenth",
         "ipa": "/ˌnaɪnˈtiːnθ/",
         "meaning": "نوزدهم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "twentieth",
         "ipa": "/ˈtwentiəθ/",
         "meaning": "بیستم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "twenty-first",
         "ipa": "/ˌtwenti ˈfɝːst/",
         "meaning": "بیست‌ویکم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "twenty-second",
         "ipa": "/ˌtwenti ˈsekənd/",
         "meaning": "بیست‌ودوم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "thirtieth",
         "ipa": "/ˈθɝːtiəθ/",
         "meaning": "سی‌ام",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "thirty-first",
         "ipa": "/ˌθɝːti ˈfɝːst/",
         "meaning": "سی‌ویکم",
+        "pos": "num.",
         "category": "Ordinals"
       },
       {
         "word": "birthday",
         "ipa": "/ˈbɝːθˌdeɪ/",
-        "meaning": "روز تولد"
+        "meaning": "روز تولد",
+        "pos": "n."
       },
       {
         "word": "birthday party",
         "ipa": "/ˈbɝːθˌdeɪ ˈpɑːrti/",
-        "meaning": "جشن تولد"
+        "meaning": "جشن تولد",
+        "pos": "n."
       },
       {
         "word": "age",
         "ipa": "/eɪdʒ/",
-        "meaning": "سن"
+        "meaning": "سن",
+        "pos": "n."
       },
       {
         "word": "month",
         "ipa": "/mʌnθ/",
-        "meaning": "ماه"
+        "meaning": "ماه",
+        "pos": "n."
       },
       {
         "word": "date",
         "ipa": "/deɪt/",
-        "meaning": "تاریخ؛ روز مشخص از ماه"
+        "meaning": "تاریخ؛ روز مشخص از ماه",
+        "pos": "n."
       },
       {
         "word": "mistake",
         "ipa": "/mɪˈsteɪk/",
-        "meaning": "اشتباه"
+        "meaning": "اشتباه",
+        "pos": "n."
       },
       {
         "word": "years old",
         "ipa": "/jɪrz oʊld/",
-        "meaning": "ساله"
+        "meaning": "ساله",
+        "pos": "phr."
       },
       {
         "word": "date of birth",
         "ipa": "/deɪt əv bɝːθ/",
-        "meaning": "تاریخ تولد (رسمی‌تر)"
+        "meaning": "تاریخ تولد (رسمی‌تر)",
+        "pos": "n."
       }
     ],
     "sentences": [

@@ -1936,458 +1936,547 @@
       {
         "word": "good evening",
         "ipa": "/ɡʊd ˈiːvnɪŋ/",
-        "meaning": "عصر بخیر"
+        "meaning": "عصر بخیر",
+        "pos": "interj."
       },
       {
         "word": "fine",
         "ipa": "/faɪn/",
-        "meaning": "خوب"
+        "meaning": "خوب",
+        "pos": "n."
       },
       {
         "word": "nice",
         "ipa": "/naɪs/",
-        "meaning": "خوب، دلپذیر"
+        "meaning": "خوب، دلپذیر",
+        "pos": "adj."
       },
       {
         "word": "nice to meet you",
         "ipa": "/naɪs tuː miːt juː/",
-        "meaning": "از آشنایی با تو خوشحالم"
+        "meaning": "از آشنایی با تو خوشحالم",
+        "pos": "phr."
       },
       {
         "word": "see you later",
         "ipa": "/siː juː ˈleɪtər/",
-        "meaning": "بعداً می‌بینمت"
+        "meaning": "بعداً می‌بینمت",
+        "pos": "interj."
       },
       {
         "word": "bye",
         "ipa": "/baɪ/",
-        "meaning": "خداحافظ (غیررسمی)"
+        "meaning": "خداحافظ (غیررسمی)",
+        "pos": "interj."
       },
       {
         "word": "goodbye",
         "ipa": "/ˌɡʊdˈbaɪ/",
-        "meaning": "خداحافظ"
+        "meaning": "خداحافظ",
+        "pos": "interj."
       },
       {
         "word": "introduction",
         "ipa": "/ˌɪntrəˈdʌkʃn/",
-        "meaning": "معرفی"
+        "meaning": "معرفی",
+        "pos": "n."
       },
       {
         "word": "greeting",
         "ipa": "/ˈɡriːtɪŋ/",
-        "meaning": "احوالپرسی"
+        "meaning": "احوالپرسی",
+        "pos": "n."
       },
       {
         "word": "favorite",
         "ipa": "/ˈfeɪvərɪt/",
-        "meaning": "موردعلاقه"
+        "meaning": "موردعلاقه",
+        "pos": "adj."
       },
       {
         "word": "front desk clerk",
         "ipa": "/ˌfrʌnt ˈdesk klɜːrk/",
         "meaning": "مسئول پذیرش",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "receptionist",
         "ipa": "/rɪˈsepʃənɪst/",
         "meaning": "مسئول پذیرش",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "seller",
         "ipa": "/ˈselər/",
         "meaning": "فروشنده",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "buyer",
         "ipa": "/ˈbaɪər/",
         "meaning": "خریدار",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "writer",
         "ipa": "/ˈraɪtər/",
         "meaning": "نویسنده",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "author",
         "ipa": "/ˈɔːθər/",
         "meaning": "نویسنده",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "visitor",
         "ipa": "/ˈvɪzɪtər/",
         "meaning": "بازدیدکننده",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "actor",
         "ipa": "/ˈæktər/",
         "meaning": "بازیگر",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "performer",
         "ipa": "/pərˈfɔːrmər/",
         "meaning": "اجراکننده",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "banker",
         "ipa": "/ˈbæŋkər/",
         "meaning": "بانکدار",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "cook",
         "ipa": "/kʊk/",
         "meaning": "آشپز",
+        "pos": "n.",
         "category": "Jobs"
       },
       {
         "word": "cooker",
         "ipa": "/ˈkʊkər/",
-        "meaning": "وسیله آشپزی"
+        "meaning": "وسیله آشپزی",
+        "pos": "n."
       },
       {
         "word": "stove",
         "ipa": "/stoʊv/",
-        "meaning": "اجاق گاز"
+        "meaning": "اجاق گاز",
+        "pos": "n."
       },
       {
         "word": "snap a picture",
         "ipa": "/snæp ə ˈpɪktʃər/",
-        "meaning": "عکس گرفتن"
+        "meaning": "عکس گرفتن",
+        "pos": "v."
       },
       {
         "word": "take a picture",
         "ipa": "/teɪk ə ˈpɪktʃər/",
-        "meaning": "عکس گرفتن"
+        "meaning": "عکس گرفتن",
+        "pos": "v."
       },
       {
         "word": "inhabit",
         "ipa": "/ɪnˈhæbɪt/",
-        "meaning": "سکونت داشتن"
+        "meaning": "سکونت داشتن",
+        "pos": "v."
       },
       {
         "word": "live in",
         "ipa": "/lɪv ɪn/",
-        "meaning": "سکونت داشتن"
+        "meaning": "سکونت داشتن",
+        "pos": "v."
       },
       {
         "word": "draw",
         "ipa": "/drɔː/",
-        "meaning": "نقاشی کشیدن"
+        "meaning": "نقاشی کشیدن",
+        "pos": "n."
       },
       {
         "word": "sketch",
         "ipa": "/sketʃ/",
-        "meaning": "طرح اولیه کشیدن / طرح اولیه"
+        "meaning": "طرح اولیه کشیدن / طرح اولیه",
+        "pos": "n."
       },
       {
         "word": "say again",
         "ipa": "/seɪ əˈɡen/",
-        "meaning": "دوباره گفتن"
+        "meaning": "دوباره گفتن",
+        "pos": "v."
       },
       {
         "word": "hold on",
         "ipa": "/hoʊld ɑːn/",
-        "meaning": "صبر کن"
+        "meaning": "صبر کن",
+        "pos": "v."
       },
       {
         "word": "wait",
         "ipa": "/weɪt/",
-        "meaning": "صبر کردن"
+        "meaning": "صبر کردن",
+        "pos": "v."
       },
       {
         "word": "a moment",
         "ipa": "/ə ˈmoʊmənt/",
-        "meaning": "یک لحظه"
+        "meaning": "یک لحظه",
+        "pos": "phr."
       },
       {
         "word": "by",
         "ipa": "/baɪ/",
-        "meaning": "کنار / در نزدیکی"
+        "meaning": "کنار / در نزدیکی",
+        "pos": "prep."
       },
       {
         "word": "similar",
         "ipa": "/ˈsɪmələr/",
-        "meaning": "مشابه"
+        "meaning": "مشابه",
+        "pos": "n."
       },
       {
         "word": "however",
         "ipa": "/haʊˈevər/",
-        "meaning": "با این حال"
+        "meaning": "با این حال",
+        "pos": "n."
       },
       {
         "word": "institute",
         "ipa": "/ˈɪnstɪtuːt/",
-        "meaning": "مؤسسه"
+        "meaning": "مؤسسه",
+        "pos": "n."
       },
       {
         "word": "occupation",
         "ipa": "/ˌɑːkjuˈpeɪʃn/",
-        "meaning": "شغل / حرفه"
+        "meaning": "شغل / حرفه",
+        "pos": "n."
       },
       {
         "word": "locate",
         "ipa": "/ˈloʊkeɪt/",
-        "meaning": "مکان‌یابی، پیدا کردن"
+        "meaning": "مکان‌یابی، پیدا کردن",
+        "pos": "v."
       },
       {
         "word": "world",
         "ipa": "/wɜːrld/",
-        "meaning": "جهان، دنیا"
+        "meaning": "جهان، دنیا",
+        "pos": "n."
       },
       {
         "word": "universe",
         "ipa": "/ˈjuːnɪvɜːrs/",
-        "meaning": "کیهان، جهان هستی"
+        "meaning": "کیهان، جهان هستی",
+        "pos": "n."
       },
       {
         "word": "globe",
         "ipa": "/ɡloʊb/",
-        "meaning": "کره زمین"
+        "meaning": "کره زمین",
+        "pos": "n."
       },
       {
         "word": "path",
         "ipa": "/pæθ/",
-        "meaning": "مسیر، راه"
+        "meaning": "مسیر، راه",
+        "pos": "n."
       },
       {
         "word": "saint",
         "ipa": "/seɪnt/",
-        "meaning": "قدیس"
+        "meaning": "قدیس",
+        "pos": "n."
       },
       {
         "word": "holy",
         "ipa": "/ˈhoʊli/",
-        "meaning": "مقدس"
+        "meaning": "مقدس",
+        "pos": "adv."
       },
       {
         "word": "sacred",
         "ipa": "/ˈseɪkrɪd/",
-        "meaning": "مقدس، متبرک"
+        "meaning": "مقدس، متبرک",
+        "pos": "n."
       },
       {
         "word": "awful",
         "ipa": "/ˈɔːfəl/",
-        "meaning": "وحشتناک، افتضاح"
+        "meaning": "وحشتناک، افتضاح",
+        "pos": "adj."
       },
       {
         "word": "sales",
         "ipa": "/seɪlz/",
-        "meaning": "فروش"
+        "meaning": "فروش",
+        "pos": "n."
       },
       {
         "word": "discount",
         "ipa": "/ˈdɪskaʊnt/",
-        "meaning": "تخفیف"
+        "meaning": "تخفیف",
+        "pos": "n."
       },
       {
         "word": "reduction",
         "ipa": "/rɪˈdʌkʃn/",
-        "meaning": "کاهش، تخفیف"
+        "meaning": "کاهش، تخفیف",
+        "pos": "n."
       },
       {
         "word": "discuss",
         "ipa": "/dɪˈskʌs/",
-        "meaning": "بحث کردن"
+        "meaning": "بحث کردن",
+        "pos": "v."
       },
       {
         "word": "debate",
         "ipa": "/dɪˈbeɪt/",
-        "meaning": "مناظره، بحث"
+        "meaning": "مناظره، بحث",
+        "pos": "n."
       },
       {
         "word": "argue",
         "ipa": "/ˈɑːrɡjuː/",
-        "meaning": "مشاجره کردن"
+        "meaning": "مشاجره کردن",
+        "pos": "v."
       },
       {
         "word": "agree",
         "ipa": "/əˈɡriː/",
-        "meaning": "موافق بودن"
+        "meaning": "موافق بودن",
+        "pos": "v."
       },
       {
         "word": "disagree",
         "ipa": "/ˌdɪsəˈɡriː/",
-        "meaning": "مخالف بودن"
+        "meaning": "مخالف بودن",
+        "pos": "v."
       },
       {
         "word": "rules",
         "ipa": "/ruːlz/",
-        "meaning": "قوانین"
+        "meaning": "قوانین",
+        "pos": "n."
       },
       {
         "word": "regulation",
         "ipa": "/ˌreɡjəˈleɪʃn/",
-        "meaning": "مقررات"
+        "meaning": "مقررات",
+        "pos": "n."
       },
       {
         "word": "note",
         "ipa": "/noʊt/",
-        "meaning": "یادداشت"
+        "meaning": "یادداشت",
+        "pos": "n."
       },
       {
         "word": "comment",
         "ipa": "/ˈkɑːment/",
-        "meaning": "نظر، اظهار نظر"
+        "meaning": "نظر، اظهار نظر",
+        "pos": "n."
       },
       {
         "word": "express",
         "ipa": "/ɪkˈspres/",
-        "meaning": "بیان کردن"
+        "meaning": "بیان کردن",
+        "pos": "v."
       },
       {
         "word": "learning",
         "ipa": "/ˈlɜːrnɪŋ/",
-        "meaning": "یادگیری"
+        "meaning": "یادگیری",
+        "pos": "n."
       },
       {
         "word": "environment",
         "ipa": "/ɪnˈvaɪrənmənt/",
-        "meaning": "محیط"
+        "meaning": "محیط",
+        "pos": "n."
       },
       {
         "word": "learning environment",
         "ipa": "/ˈlɜːrnɪŋ ɪnˈvaɪrənmənt/",
-        "meaning": "محیط یادگیری"
+        "meaning": "محیط یادگیری",
+        "pos": "n."
       },
       {
         "word": "surroundings",
         "ipa": "/səˈraʊndɪŋz/",
-        "meaning": "محیط اطراف"
+        "meaning": "محیط اطراف",
+        "pos": "n."
       },
       {
         "word": "commence",
         "ipa": "/kəˈmens/",
-        "meaning": "آغاز کردن"
+        "meaning": "آغاز کردن",
+        "pos": "v."
       },
       {
         "word": "progress",
         "ipa": "/ˈprɑːɡres/",
-        "meaning": "پیشرفت (اسم)"
+        "meaning": "پیشرفت (اسم)",
+        "pos": "n."
       },
       {
         "word": "develop",
         "ipa": "/dɪˈveləp/",
-        "meaning": "توسعه دادن"
+        "meaning": "توسعه دادن",
+        "pos": "v."
       },
       {
         "word": "about",
         "ipa": "/əˈbaʊt/",
-        "meaning": "درباره"
+        "meaning": "درباره",
+        "pos": "prep."
       },
       {
         "word": "related",
         "ipa": "/rɪˈleɪtɪd/",
-        "meaning": "مرتبط"
+        "meaning": "مرتبط",
+        "pos": "n."
       },
       {
         "word": "beloved",
         "ipa": "/bɪˈlʌvɪd/",
-        "meaning": "محبوب، عزیز"
+        "meaning": "محبوب، عزیز",
+        "pos": "n."
       },
       {
         "word": "role",
         "ipa": "/roʊl/",
-        "meaning": "نقش"
+        "meaning": "نقش",
+        "pos": "n."
       },
       {
         "word": "task",
         "ipa": "/tæsk/",
-        "meaning": "وظیفه، کار"
+        "meaning": "وظیفه، کار",
+        "pos": "n."
       },
       {
         "word": "duty",
         "ipa": "/ˈduːti/",
-        "meaning": "مسئولیت، وظیفه"
+        "meaning": "مسئولیت، وظیفه",
+        "pos": "n."
       },
       {
         "word": "past",
         "ipa": "/pæst/",
-        "meaning": "گذشته"
+        "meaning": "گذشته",
+        "pos": "n."
       },
       {
         "word": "the past",
         "ipa": "/ðə pæst/",
-        "meaning": "گذشته"
+        "meaning": "گذشته",
+        "pos": "n."
       },
       {
         "word": "history",
         "ipa": "/ˈhɪstəri/",
-        "meaning": "تاریخ، تاریخچه"
+        "meaning": "تاریخ، تاریخچه",
+        "pos": "n."
       },
       {
         "word": "useful",
         "ipa": "/ˈjuːsfəl/",
-        "meaning": "مفید"
+        "meaning": "مفید",
+        "pos": "adj."
       },
       {
         "word": "useless",
         "ipa": "/ˈjuːsləs/",
-        "meaning": "بی‌فایده"
+        "meaning": "بی‌فایده",
+        "pos": "adj."
       },
       {
         "word": "alter",
         "ipa": "/ˈɔːltər/",
-        "meaning": "تغییر دادن"
+        "meaning": "تغییر دادن",
+        "pos": "v."
       },
       {
         "word": "research",
         "ipa": "/ˈriːsɜːrtʃ/",
-        "meaning": "تحقیق، پژوهش"
+        "meaning": "تحقیق، پژوهش",
+        "pos": "n."
       },
       {
         "word": "investigation",
         "ipa": "/ɪnˌvestɪˈɡeɪʃn/",
-        "meaning": "بررسی، تحقیق"
+        "meaning": "بررسی، تحقیق",
+        "pos": "n."
       },
       {
         "word": "envision",
         "ipa": "/ɪnˈvɪʒn/",
-        "meaning": "مجسم کردن"
+        "meaning": "مجسم کردن",
+        "pos": "v."
       },
       {
         "word": "party",
         "ipa": "/ˈpɑːrti/",
-        "meaning": "مهمانی، جشن"
+        "meaning": "مهمانی، جشن",
+        "pos": "n."
       },
       {
         "word": "celebration",
         "ipa": "/ˌseləˈbreɪʃn/",
-        "meaning": "جشن، مراسم"
+        "meaning": "جشن، مراسم",
+        "pos": "n."
       },
       {
         "word": "nation",
         "ipa": "/ˈneɪʃn/",
-        "meaning": "ملت، کشور"
+        "meaning": "ملت، کشور",
+        "pos": "n."
       },
       {
         "word": "home city",
         "ipa": "/ˌhoʊm ˈsɪti/",
-        "meaning": "شهر اصلی، شهر محل سکونت"
+        "meaning": "شهر اصلی، شهر محل سکونت",
+        "pos": "n."
       },
       {
         "word": "hometown",
         "ipa": "/ˈhoʊmtaʊn/",
-        "meaning": "زادگاه"
+        "meaning": "زادگاه",
+        "pos": "n."
       },
       {
         "word": "invent",
         "ipa": "/ɪnˈvent/",
-        "meaning": "اختراع کردن"
+        "meaning": "اختراع کردن",
+        "pos": "v."
       },
       {
         "word": "coin",
         "ipa": "/kɔɪn/",
-        "meaning": "سکه؛ ابداع واژه"
+        "meaning": "سکه؛ ابداع واژه",
+        "pos": "n."
       }
     ],
     "sentences": [

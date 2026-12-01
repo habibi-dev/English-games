@@ -703,142 +703,168 @@
         "word": "season",
         "ipa": "/ˈsiːzən/",
         "meaning": "فصل",
+        "pos": "n.",
         "category": "Weather"
       },
       {
         "word": "weather",
         "ipa": "/ˈweðər/",
         "meaning": "آب‌وهوا",
+        "pos": "n.",
         "category": "Weather"
       },
       {
         "word": "sunny",
         "ipa": "/ˈsʌni/",
         "meaning": "آفتابی",
+        "pos": "adj.",
         "category": "Weather"
       },
       {
         "word": "cloudy",
         "ipa": "/ˈklaʊdi/",
         "meaning": "ابری",
+        "pos": "adj.",
         "category": "Weather"
       },
       {
         "word": "windy",
         "ipa": "/ˈwɪndi/",
         "meaning": "بادی",
+        "pos": "adj.",
         "category": "Weather"
       },
       {
         "word": "rainy",
         "ipa": "/ˈreɪni/",
         "meaning": "بارانی",
+        "pos": "adj.",
         "category": "Weather"
       },
       {
         "word": "snowy",
         "ipa": "/ˈsnoʊi/",
         "meaning": "برفی",
+        "pos": "adj.",
         "category": "Weather"
       },
       {
         "word": "stormy",
         "ipa": "/ˈstɔːrmi/",
         "meaning": "طوفانی",
+        "pos": "adj.",
         "category": "Weather"
       },
       {
         "word": "snow",
         "ipa": "/snoʊ/",
         "meaning": "برف؛ برف باریدن",
+        "pos": "n.",
         "category": "Weather"
       },
       {
         "word": "rain",
         "ipa": "/reɪn/",
         "meaning": "باران؛ باریدن",
+        "pos": "n.",
         "category": "Weather"
       },
       {
         "word": "wind",
         "ipa": "/wɪnd/",
         "meaning": "باد",
+        "pos": "n.",
         "category": "Weather"
       },
       {
         "word": "false",
         "ipa": "/fɔːls/",
-        "meaning": "نادرست، غلط"
+        "meaning": "نادرست، غلط",
+        "pos": "adj."
       },
       {
         "word": "same",
         "ipa": "/seɪm/",
-        "meaning": "یکسان، همان"
+        "meaning": "یکسان، همان",
+        "pos": "adj."
       },
       {
         "word": "true for me",
         "ipa": "/ˈtruː fər miː/",
-        "meaning": "دربارهٔ من درست است"
+        "meaning": "دربارهٔ من درست است",
+        "pos": "phr."
       },
       {
         "word": "not true for me",
         "ipa": "/nɑːt ˈtruː fər miː/",
-        "meaning": "دربارهٔ من درست نیست"
+        "meaning": "دربارهٔ من درست نیست",
+        "pos": "phr."
       },
       {
         "word": "for example",
         "ipa": "/fɔːr ɪɡˈzæmpəl/",
-        "meaning": "برای مثال"
+        "meaning": "برای مثال",
+        "pos": "phr."
       },
       {
         "word": "a light meal",
         "ipa": "/ə laɪt miːl/",
-        "meaning": "یک وعدهٔ غذایی سبک"
+        "meaning": "یک وعدهٔ غذایی سبک",
+        "pos": "n."
       },
       {
         "word": "beverage",
         "ipa": "/ˈbevərɪdʒ/",
-        "meaning": "نوشیدنی"
+        "meaning": "نوشیدنی",
+        "pos": "n."
       },
       {
         "word": "refreshments",
         "ipa": "/rɪˈfreʃmənts/",
-        "meaning": "خوراکی و نوشیدنی سبک برای پذیرایی"
+        "meaning": "خوراکی و نوشیدنی سبک برای پذیرایی",
+        "pos": "n."
       },
       {
         "word": "appliance",
         "ipa": "/əˈplaɪəns/",
-        "meaning": "دستگاه یا وسیلهٔ کاربردی"
+        "meaning": "دستگاه یا وسیلهٔ کاربردی",
+        "pos": "n."
       },
       {
         "word": "appliances",
         "ipa": "/əˈplaɪənsɪz/",
-        "meaning": "وسایل و لوازم خانگی"
+        "meaning": "وسایل و لوازم خانگی",
+        "pos": "n."
       },
       {
         "word": "there is",
         "ipa": "/ðer ɪz/",
-        "meaning": "وجود دارد (مفرد)"
+        "meaning": "وجود دارد (مفرد)",
+        "pos": "phr."
       },
       {
         "word": "there are",
         "ipa": "/ðer ɑːr/",
-        "meaning": "وجود دارند (جمع)"
+        "meaning": "وجود دارند (جمع)",
+        "pos": "phr."
       },
       {
         "word": "desk",
         "ipa": "/desk/",
-        "meaning": "میز تحریر"
+        "meaning": "میز تحریر",
+        "pos": "n."
       },
       {
         "word": "drink",
         "ipa": "/drɪŋk/",
-        "meaning": "نوشیدنی؛ نوشیدن"
+        "meaning": "نوشیدنی؛ نوشیدن",
+        "pos": "n."
       },
       {
         "word": "for instance",
         "ipa": "/fɔːr ˈɪnstəns/",
-        "meaning": "برای مثال"
+        "meaning": "برای مثال",
+        "pos": "phr."
       }
     ],
     "sentences": [

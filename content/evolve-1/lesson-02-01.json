@@ -1267,311 +1267,364 @@
         "word": "family tree",
         "ipa": "/ˈfæməli triː/",
         "meaning": "شجره‌نامه، درخت خانوادگی",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "parent",
         "ipa": "/ˈperənt/",
         "meaning": "پدر یا مادر",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "parents",
         "ipa": "/ˈperənts/",
         "meaning": "پدر و مادر، والدین",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "father",
         "ipa": "/ˈfɑːðər/",
         "meaning": "پدر",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "dad",
         "ipa": "/dæd/",
         "meaning": "بابا، پدر (غیررسمی)",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "grandfather",
         "ipa": "/ˈɡrænˌfɑːðər/",
         "meaning": "پدربزرگ",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "grandpa",
         "ipa": "/ˈɡrænˌpɑː/",
         "meaning": "پدربزرگ (غیررسمی)",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "grandmother",
         "ipa": "/ˈɡrænˌmʌðər/",
         "meaning": "مادربزرگ",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "grandma",
         "ipa": "/ˈɡrænˌmɑː/",
         "meaning": "مامان‌بزرگ (غیررسمی)",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "grandparents",
         "ipa": "/ˈɡrænˌperənts/",
         "meaning": "پدربزرگ و مادربزرگ",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "brother",
         "ipa": "/ˈbrʌðər/",
         "meaning": "برادر",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "sister",
         "ipa": "/ˈsɪstər/",
         "meaning": "خواهر",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "son",
         "ipa": "/sʌn/",
         "meaning": "پسر؛ فرزند پسر",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "daughter",
         "ipa": "/ˈdɔːtər/",
         "meaning": "دختر؛ فرزند دختر",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "child",
         "ipa": "/tʃaɪld/",
         "meaning": "کودک، فرزند",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "children",
         "ipa": "/ˈtʃɪldrən/",
         "meaning": "کودکان، فرزندان",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "kid",
         "ipa": "/kɪd/",
         "meaning": "بچه (غیررسمی)",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "kids",
         "ipa": "/kɪdz/",
         "meaning": "بچه‌ها (غیررسمی)",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "uncle",
         "ipa": "/ˈʌŋkəl/",
         "meaning": "عمو یا دایی",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "aunt",
         "ipa": "/ænt/",
         "meaning": "عمه یا خاله",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "cousin",
         "ipa": "/ˈkʌzən/",
         "meaning": "پسرعمو، دخترعمو، پسرخاله، دخترخاله",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "man",
         "ipa": "/mæn/",
         "meaning": "مرد",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "woman",
         "ipa": "/ˈwʊmən/",
         "meaning": "زن",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "adult",
         "ipa": "/ˈædʌlt/",
         "meaning": "بزرگسال",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "adults",
         "ipa": "/ˈædʌlts/",
         "meaning": "بزرگسالان",
+        "pos": "n.",
         "category": "Family"
       },
       {
         "word": "eleven",
         "ipa": "/ɪˈlevən/",
         "meaning": "یازده",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "twelve",
         "ipa": "/twelv/",
         "meaning": "دوازده",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "thirteen",
         "ipa": "/ˌθɝːˈtiːn/",
         "meaning": "سیزده",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "fourteen",
         "ipa": "/ˌfɔːrˈtiːn/",
         "meaning": "چهارده",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "fifteen",
         "ipa": "/ˌfɪfˈtiːn/",
         "meaning": "پانزده",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "sixteen",
         "ipa": "/ˌsɪkˈstiːn/",
         "meaning": "شانزده",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "seventeen",
         "ipa": "/ˌsevənˈtiːn/",
         "meaning": "هفده",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "eighteen",
         "ipa": "/ˌeɪˈtiːn/",
         "meaning": "هجده",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "nineteen",
         "ipa": "/ˌnaɪnˈtiːn/",
         "meaning": "نوزده",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "twenty",
         "ipa": "/ˈtwenti/",
         "meaning": "بیست",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "twenty-one",
         "ipa": "/ˌtwenti ˈwʌn/",
         "meaning": "بیست‌ویک",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "twenty-two",
         "ipa": "/ˌtwenti ˈtuː/",
         "meaning": "بیست‌ودو",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "thirty",
         "ipa": "/ˈθɝːti/",
         "meaning": "سی",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "forty",
         "ipa": "/ˈfɔːrti/",
         "meaning": "چهل",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "fifty",
         "ipa": "/ˈfɪfti/",
         "meaning": "پنجاه",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "sixty",
         "ipa": "/ˈsɪksti/",
         "meaning": "شصت",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "seventy",
         "ipa": "/ˈsevənti/",
         "meaning": "هفتاد",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "eighty",
         "ipa": "/ˈeɪti/",
         "meaning": "هشتاد",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "ninety",
         "ipa": "/ˈnaɪnti/",
         "meaning": "نود",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "one hundred",
         "ipa": "/wʌn ˈhʌndrəd/",
         "meaning": "صد",
+        "pos": "num.",
         "category": "Numbers"
       },
       {
         "word": "both",
         "ipa": "/boʊθ/",
-        "meaning": "هر دو"
+        "meaning": "هر دو",
+        "pos": "n."
       },
       {
         "word": "family party",
         "ipa": "/ˈfæməli ˈpɑːrti/",
-        "meaning": "مهمانی خانوادگی"
+        "meaning": "مهمانی خانوادگی",
+        "pos": "n."
       },
       {
         "word": "Nice to meet you, too.",
         "ipa": "/naɪs tə miːt juː tuː/",
-        "meaning": "من هم از آشنایی با شما خوشوقتم."
+        "meaning": "من هم از آشنایی با شما خوشوقتم.",
+        "pos": "phr."
       },
       {
         "word": "dog",
         "ipa": "/dɔːɡ/",
-        "meaning": "سگ"
+        "meaning": "سگ",
+        "pos": "n."
       },
       {
         "word": "happy",
         "ipa": "/ˈhæpi/",
-        "meaning": "خوشحال"
+        "meaning": "خوشحال",
+        "pos": "adj."
       },
       {
         "word": "cold",
         "ipa": "/koʊld/",
-        "meaning": "سرد"
+        "meaning": "سرد",
+        "pos": "adj."
       },
       {
         "word": "right",
         "ipa": "/raɪt/",
-        "meaning": "درست؛ حق با کسی بودن"
+        "meaning": "درست؛ حق با کسی بودن",
+        "pos": "adj."
       },
       {
         "word": "relatives",
         "ipa": "/ˈrelətɪvz/",
-        "meaning": "خویشاوندان"
+        "meaning": "خویشاوندان",
+        "pos": "n."
       }
     ],
     "sentences": [

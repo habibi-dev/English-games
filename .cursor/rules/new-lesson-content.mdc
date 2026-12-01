@@ -25,7 +25,8 @@ their grammar rules and examples, and their sentence structures.
   examples, because a sentence about a person needs the name to make sense.
 - Do not add a list of people (for example a `profiles` part in `lesson_content` with names, roles and cities). Such a
   list only exists to quiz the learner on people from the book, which the rule above forbids.
-- Every vocabulary word has its pronunciation (IPA between slashes, like `/ˈɡɪvən/`) and its Persian meaning.
+- Every vocabulary word has its pronunciation (IPA between slashes, like `/ˈɡɪvən/`), its Persian meaning, and a
+  part-of-speech label in `pos` (see **Part of speech** below). No vocabulary entry may omit `pos`.
 - Synonyms and antonyms: for every word of the lesson, find its synonyms and antonyms among the words of this lesson
   and of the earlier lessons of the same book. Each one found is written down as a `Synonym: <word>` or
   `Opposite: <word>` vocabulary exercise item, so the study page shows it. An earlier lesson's word that is a synonym
@@ -36,12 +37,43 @@ their grammar rules and examples, and their sentence structures.
   simple, everyday English word (the kind a learner hears in daily life, not a rare, literary or strange word).
   - This is the one exception to "Do not add words on your own": these extra synonym and opposite words are added.
   - An extra word is a new word of the lesson: it gets its own `vocabulary` entry (IPA between slashes, Persian meaning,
-    and a `category` only if it belongs to a group), so the study page shows its pronunciation and meaning. Its
-    `Synonym:` or `Opposite:` vocabulary exercise item is its practice item.
+    a `pos` label, and a `category` only if it belongs to a group), so the study page shows its pronunciation, meaning
+    and part of speech. Its `Synonym:` or `Opposite:` vocabulary exercise item is its practice item.
   - An extra word must not repeat a word of an earlier lesson of the same book (in any form), must not be a person name,
     and must not be a phrase from an earlier lesson. If an earlier lesson already teaches the word, use it without adding it again.
   - Every word counts only once: an extra word that is already in the lesson's word list is not added twice.
 - This rule applies to words added from now on. Earlier lessons are not changed unless the author asks for it.
+
+### Part of speech (`pos`)
+
+- **Required on every vocabulary entry**, including synonym/opposite extras. The Words page shows this label; a missing
+  `pos` is a content bug.
+- Allowed values only (dictionary abbreviations, with the trailing dot):
+  - `n.` — noun
+  - `v.` — verb
+  - `adj.` — adjective
+  - `adv.` — adverb
+  - `prep.` — preposition
+  - `conj.` — conjunction
+  - `pron.` — pronoun
+  - `det.` — determiner / article
+  - `interj.` — interjection
+  - `num.` — number / numeral
+  - `phr.` — phrase (multi-word item that is not one clear part of speech)
+- Codes and helpers live in `js/bank/parts-of-speech.js`. Do not invent new abbreviations.
+- Pick the sense **used in this lesson** (for example `complete` as a verb when the meaning is «کامل کردن»).
+- Field order in each vocabulary object: `word`, `ipa`, `meaning`, `pos`, then `category` only when the word is in a
+  group.
+- Category defaults when they fit the group:
+  - Prepositions → `prep.`
+  - Numbers / Ordinals → `num.`
+  - Jobs / Family / Months → `n.`
+  - Age / Appearance / Personality → `adj.`
+  - Countries: general words (`capital city`, `country`, `nationality`, `nationalities`) and capital/country names →
+    `n.`; nationality words (the third item in each capital–country–nationality triple) → `adj.`
+- Multi-word verbs (`fill in`, `check in`) → `v.`; greetings and short replies (`hello`, `thank you`, `yes`) →
+  `interj.` when that is their role; otherwise use `phr.` only when no single label fits.
+- When adding or changing vocabulary, keep `tests/lesson-vocabulary.test.js` green: every entry must have a valid `pos`.
 
 ### Word categories (groups of words)
 
@@ -169,5 +201,7 @@ their grammar rules and examples, and their sentence structures.
 
 - Add the lesson to `content/index.json`. When an existing lesson changes, bump its `version` there.
 - Lesson titles must follow the existing naming of the book.
+- Before finishing a new or changed lesson, confirm every `lesson_content.vocabulary` entry has `word`, `ipa`,
+  `meaning`, and a valid `pos` (see Part of speech above).
 - Run `npm test` before finishing. A test that fails because of these rules is a real problem to fix, not a number to
   change.

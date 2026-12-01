@@ -90,8 +90,8 @@ export function wordRows(material) {
  * Everything the lesson pages show, for the chosen lessons together.
  * `contents` is one lesson_content part per lesson (null when a lesson has none).
  * Returns:
- *   words:     [{ word, ipa, meaning, category }]
- *   quiz:      [{ word, ipa, meaning, category, quiz: [{ label, word, ipa, meaning }] }]
+ *   words:     [{ word, ipa, meaning, pos, category }]
+ *   quiz:      [{ word, ipa, meaning, pos, category, quiz: [{ label, word, ipa, meaning, pos }] }]
  *              a quiz row shows its capital city (word); its answers stay hidden until the learner checks them.
  *   sentences: [{ english, persian }]
  *   grammar:   [{ title, explanation, examples: [{ english, persian }] }]
@@ -109,27 +109,36 @@ export function lessonMaterial(questions, contents = []) {
             word: text(entry.word),
             ipa: text(entry.ipa),
             meaning: text(entry.meaning),
+            pos: text(entry.pos),
             category: text(entry.category),
           })),
           (entry) => entry.word.toLowerCase(),
         ),
       )
-    : lessonWords(questions).map((entry) => ({ ...entry, ipa: '', category: '' }));
+    : lessonWords(questions).map((entry) => ({ ...entry, ipa: '', pos: '', category: '' }));
 
   // A quiz takes its pronunciation and meanings from the vocabulary, so each word is written only once in the lesson.
   const known = new Map(words.map((word) => [word.word.toLowerCase(), word]));
   const quiz = parts.flatMap((part) =>
     (part.quiz ?? []).map((entry) => {
       const capital = text(entry.capital_city);
+      const capitalKnown = known.get(capital.toLowerCase());
       return {
         word: capital,
-        ipa: known.get(capital.toLowerCase())?.ipa ?? '',
+        ipa: capitalKnown?.ipa ?? '',
         meaning: '',
+        pos: capitalKnown?.pos ?? '',
         category: text(entry.category),
         quiz: (entry.answers ?? []).map((answer) => {
           const word = text(answer.word);
           const found = known.get(word.toLowerCase());
-          return { label: text(answer.label), word, ipa: found?.ipa ?? '', meaning: found?.meaning ?? '' };
+          return {
+            label: text(answer.label),
+            word,
+            ipa: found?.ipa ?? '',
+            meaning: found?.meaning ?? '',
+            pos: found?.pos ?? '',
+          };
         }),
       };
     }),
@@ -175,12 +184,15 @@ export function buildWordStudyIndex(questions, sentences, { maxExamples = 4, voc
   const details = new Map();
   for (const entry of vocabulary) {
     const key = text(entry.word).toLowerCase();
-    if (key && !details.has(key)) details.set(key, { ipa: text(entry.ipa), meaning: text(entry.meaning) });
+    if (key && !details.has(key)) {
+      details.set(key, { ipa: text(entry.ipa), meaning: text(entry.meaning), pos: text(entry.pos) });
+    }
   }
   const detailed = (word) => ({
     word,
     ipa: details.get(word.toLowerCase())?.ipa ?? '',
     meaning: details.get(word.toLowerCase())?.meaning ?? '',
+    pos: details.get(word.toLowerCase())?.pos ?? '',
   });
 
   const addRelation = (map, base, related) => {

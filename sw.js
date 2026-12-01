@@ -30,6 +30,7 @@ const PRECACHE = [
   './js/bank/csv.js',
   './js/bank/importer.js',
   './js/bank/lesson-vocabulary.js',
+  './js/bank/parts-of-speech.js',
   './js/bank/repository.js',
   './js/bank/schema.js',
   './js/engine/game-engine.js',

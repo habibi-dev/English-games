@@ -5147,1012 +5147,1214 @@
       {
         "word": "a",
         "ipa": "/ə/",
-        "meaning": "حرف تعریف نامعین (یک)"
+        "meaning": "حرف تعریف نامعین (یک)",
+        "pos": "det."
       },
       {
         "word": "aid",
         "ipa": "/eɪd/",
-        "meaning": "کمک کردن / مساعدت"
+        "meaning": "کمک کردن / مساعدت",
+        "pos": "v."
       },
       {
         "word": "alley",
         "ipa": "/ˈæli/",
-        "meaning": "کوچه"
+        "meaning": "کوچه",
+        "pos": "n."
       },
       {
         "word": "am",
         "ipa": "/æm/",
-        "meaning": "هستم (فعل بودن برای I)"
+        "meaning": "هستم (فعل بودن برای I)",
+        "pos": "v."
       },
       {
         "word": "and",
         "ipa": "/ænd/",
-        "meaning": "و"
+        "meaning": "و",
+        "pos": "conj."
       },
       {
         "word": "answer",
         "ipa": "/ˈænsər/",
-        "meaning": "پاسخ / جواب دادن"
+        "meaning": "پاسخ / جواب دادن",
+        "pos": "v."
       },
       {
         "word": "any",
         "ipa": "/ˈeni/",
-        "meaning": "هیچ / هر"
+        "meaning": "هیچ / هر",
+        "pos": "det."
       },
       {
         "word": "are",
         "ipa": "/ɑːr/",
-        "meaning": "هستیم / هستید / هستند"
+        "meaning": "هستیم / هستید / هستند",
+        "pos": "v."
       },
       {
         "word": "ask",
         "ipa": "/æsk/",
-        "meaning": "پرسیدن"
+        "meaning": "پرسیدن",
+        "pos": "n."
       },
       {
         "word": "asks",
         "ipa": "/æsks/",
-        "meaning": "می‌پرسد"
+        "meaning": "می‌پرسد",
+        "pos": "n."
       },
       {
         "word": "assist",
         "ipa": "/əˈsɪst/",
-        "meaning": "یاری کردن"
+        "meaning": "یاری کردن",
+        "pos": "v."
       },
       {
         "word": "at",
         "ipa": "/æt/",
-        "meaning": "در / به (مکان)"
+        "meaning": "در / به (مکان)",
+        "pos": "prep."
       },
       {
         "word": "avenue",
         "ipa": "/ˈævənuː/",
-        "meaning": "خیابان پهن و بزرگ"
+        "meaning": "خیابان پهن و بزرگ",
+        "pos": "n."
       },
       {
         "word": "bad",
         "ipa": "/bæd/",
-        "meaning": "بد"
+        "meaning": "بد",
+        "pos": "adj."
       },
       {
         "word": "band",
         "ipa": "/bænd/",
-        "meaning": "گروه موسیقی"
+        "meaning": "گروه موسیقی",
+        "pos": "n."
       },
       {
         "word": "begin",
         "ipa": "/bɪˈɡɪn/",
-        "meaning": "شروع کردن"
+        "meaning": "شروع کردن",
+        "pos": "v."
       },
       {
         "word": "begins",
         "ipa": "/bɪˈɡɪnz/",
-        "meaning": "شروع می‌کند"
+        "meaning": "شروع می‌کند",
+        "pos": "n."
       },
       {
         "word": "book",
         "ipa": "/bʊk/",
-        "meaning": "کتاب"
+        "meaning": "کتاب",
+        "pos": "n."
       },
       {
         "word": "call",
         "ipa": "/kɔːl/",
-        "meaning": "صدا زدن"
+        "meaning": "صدا زدن",
+        "pos": "n."
       },
       {
         "word": "calls",
         "ipa": "/kɔːlz/",
-        "meaning": "صدا می‌زند"
+        "meaning": "صدا می‌زند",
+        "pos": "n."
       },
       {
         "word": "can",
         "ipa": "/kæn/",
-        "meaning": "می‌توانم / توانستن"
+        "meaning": "می‌توانم / توانستن",
+        "pos": "v."
       },
       {
         "word": "chapter",
         "ipa": "/ˈtʃæptər/",
-        "meaning": "فصل (کتاب)"
+        "meaning": "فصل (کتاب)",
+        "pos": "n."
       },
       {
         "word": "check",
         "ipa": "/tʃek/",
-        "meaning": "بررسی کردن"
+        "meaning": "بررسی کردن",
+        "pos": "v."
       },
       {
         "word": "check in",
         "ipa": "/tʃek ɪn/",
-        "meaning": "ثبت ورود (در هتل)"
+        "meaning": "ثبت ورود (در هتل)",
+        "pos": "v."
       },
       {
         "word": "check into",
         "ipa": "/tʃek ˈɪntuː/",
-        "meaning": "وارد هتل شدن / ثبت ورود در هتل"
+        "meaning": "وارد هتل شدن / ثبت ورود در هتل",
+        "pos": "v."
       },
       {
         "word": "check out",
         "ipa": "/tʃek aʊt/",
-        "meaning": "ترک هتل / ثبت خروج"
+        "meaning": "ترک هتل / ثبت خروج",
+        "pos": "v."
       },
       {
         "word": "checks",
         "ipa": "/tʃeks/",
-        "meaning": "بررسی می‌کند"
+        "meaning": "بررسی می‌کند",
+        "pos": "n."
       },
       {
         "word": "class",
         "ipa": "/klæs/",
-        "meaning": "کلاس"
+        "meaning": "کلاس",
+        "pos": "n."
       },
       {
         "word": "close",
         "ipa": "/kloʊz/",
-        "meaning": "بستن / نزدیک"
+        "meaning": "بستن / نزدیک",
+        "pos": "n."
       },
       {
         "word": "closes",
         "ipa": "/ˈkloʊzɪz/",
-        "meaning": "می‌بندد"
+        "meaning": "می‌بندد",
+        "pos": "n."
       },
       {
         "word": "could",
         "ipa": "/kʊd/",
-        "meaning": "می‌توانست"
+        "meaning": "می‌توانست",
+        "pos": "v."
       },
       {
         "word": "couple",
         "ipa": "/ˈkʌpəl/",
-        "meaning": "زوج / جفت"
+        "meaning": "زوج / جفت",
+        "pos": "n."
       },
       {
         "word": "data",
         "ipa": "/ˈdeɪtə/",
-        "meaning": "داده‌ها"
+        "meaning": "داده‌ها",
+        "pos": "n."
       },
       {
         "word": "do",
         "ipa": "/duː/",
-        "meaning": "انجام دادن (فعل کمکی برای سؤال و منفی)"
+        "meaning": "انجام دادن (فعل کمکی برای سؤال و منفی)",
+        "pos": "v."
       },
       {
         "word": "does",
         "ipa": "/dʌz/",
-        "meaning": "فعل کمکی در الگوی What does … mean?"
+        "meaning": "فعل کمکی در الگوی What does … mean?",
+        "pos": "v."
       },
       {
         "word": "don't",
         "ipa": "/doʊnt/",
-        "meaning": "نمی‌کنم"
+        "meaning": "نمی‌کنم",
+        "pos": "n."
       },
       {
         "word": "door",
         "ipa": "/dɔːr/",
-        "meaning": "در (درِ خانه یا اتاق)"
+        "meaning": "در (درِ خانه یا اتاق)",
+        "pos": "n."
       },
       {
         "word": "eat",
         "ipa": "/iːt/",
-        "meaning": "خوردن"
+        "meaning": "خوردن",
+        "pos": "v."
       },
       {
         "word": "eating",
         "ipa": "/ˈiːtɪŋ/",
-        "meaning": "خوردن (در حال)"
+        "meaning": "خوردن (در حال)",
+        "pos": "v."
       },
       {
         "word": "eats",
         "ipa": "/iːts/",
-        "meaning": "می‌خورد"
+        "meaning": "می‌خورد",
+        "pos": "n."
       },
       {
         "word": "english",
         "ipa": "/ˈɪŋɡlɪʃ/",
-        "meaning": "انگلیسی"
+        "meaning": "انگلیسی",
+        "pos": "adj."
       },
       {
         "word": "example",
         "ipa": "/ɪɡˈzæmpəl/",
-        "meaning": "مثال / نمونه"
+        "meaning": "مثال / نمونه",
+        "pos": "n."
       },
       {
         "word": "family",
         "ipa": "/ˈfæməli/",
-        "meaning": "خانواده"
+        "meaning": "خانواده",
+        "pos": "n."
       },
       {
         "word": "family name",
         "ipa": "/ˈfæməli neɪm/",
-        "meaning": "نام خانوادگی"
+        "meaning": "نام خانوادگی",
+        "pos": "n."
       },
       {
         "word": "first",
         "ipa": "/fɜːrst/",
-        "meaning": "اول / نخست"
+        "meaning": "اول / نخست",
+        "pos": "adj."
       },
       {
         "word": "first name",
         "ipa": "/fɜːrst neɪm/",
-        "meaning": "نام کوچک"
+        "meaning": "نام کوچک",
+        "pos": "n."
       },
       {
         "word": "friend",
         "ipa": "/frend/",
-        "meaning": "دوست"
+        "meaning": "دوست",
+        "pos": "n."
       },
       {
         "word": "from",
         "ipa": "/frʌm/",
-        "meaning": "از / اهل"
+        "meaning": "از / اهل",
+        "pos": "prep."
       },
       {
         "word": "get",
         "ipa": "/ɡet/",
-        "meaning": "گرفتن / به دست آوردن"
+        "meaning": "گرفتن / به دست آوردن",
+        "pos": "v."
       },
       {
         "word": "gets",
         "ipa": "/ɡets/",
-        "meaning": "می‌گیرد"
+        "meaning": "می‌گیرد",
+        "pos": "n."
       },
       {
         "word": "give",
         "ipa": "/ɡɪv/",
-        "meaning": "دادن"
+        "meaning": "دادن",
+        "pos": "v."
       },
       {
         "word": "give me a hand",
         "ipa": "/ɡɪv miː ə hænd/",
-        "meaning": "به من کمک کن (اصطلاح)"
+        "meaning": "به من کمک کن (اصطلاح)",
+        "pos": "phr."
       },
       {
         "word": "given",
         "ipa": "/ˈɡɪvən/",
-        "meaning": "داده‌شده"
+        "meaning": "داده‌شده",
+        "pos": "n."
       },
       {
         "word": "given name",
         "ipa": "/ˈɡɪvən neɪm/",
-        "meaning": "نام کوچک"
+        "meaning": "نام کوچک",
+        "pos": "n."
       },
       {
         "word": "gives",
         "ipa": "/ɡɪvz/",
-        "meaning": "می‌دهد"
+        "meaning": "می‌دهد",
+        "pos": "n."
       },
       {
         "word": "go",
         "ipa": "/ɡoʊ/",
-        "meaning": "رفتن"
+        "meaning": "رفتن",
+        "pos": "v."
       },
       {
         "word": "goal",
         "ipa": "/ɡoʊl/",
-        "meaning": "هدف"
+        "meaning": "هدف",
+        "pos": "adj."
       },
       {
         "word": "grasp",
         "ipa": "/ɡræsp/",
-        "meaning": "درک کردن"
+        "meaning": "درک کردن",
+        "pos": "v."
       },
       {
         "word": "group",
         "ipa": "/ɡruːp/",
-        "meaning": "گروه"
+        "meaning": "گروه",
+        "pos": "n."
       },
       {
         "word": "hand",
         "ipa": "/hænd/",
-        "meaning": "دست"
+        "meaning": "دست",
+        "pos": "n."
       },
       {
         "word": "has",
         "ipa": "/hæz/",
-        "meaning": "دارد (برای he، she و it)"
+        "meaning": "دارد (برای he، she و it)",
+        "pos": "v."
       },
       {
         "word": "have",
         "ipa": "/hæv/",
-        "meaning": "داشتن"
+        "meaning": "داشتن",
+        "pos": "v."
       },
       {
         "word": "having",
         "ipa": "/ˈhævɪŋ/",
-        "meaning": "داشتن (در حال)"
+        "meaning": "داشتن (در حال)",
+        "pos": "v."
       },
       {
         "word": "he",
         "ipa": "/hiː/",
-        "meaning": "او (مرد)"
+        "meaning": "او (مرد)",
+        "pos": "pron."
       },
       {
         "word": "hear",
         "ipa": "/hɪr/",
-        "meaning": "شنیدن"
+        "meaning": "شنیدن",
+        "pos": "v."
       },
       {
         "word": "hears",
         "ipa": "/hɪrz/",
-        "meaning": "می‌شنود"
+        "meaning": "می‌شنود",
+        "pos": "n."
       },
       {
         "word": "help",
         "ipa": "/help/",
-        "meaning": "کمک کردن"
+        "meaning": "کمک کردن",
+        "pos": "v."
       },
       {
         "word": "helper",
         "ipa": "/ˈhelpər/",
-        "meaning": "کمک‌کننده"
+        "meaning": "کمک‌کننده",
+        "pos": "n."
       },
       {
         "word": "helps",
         "ipa": "/helps/",
-        "meaning": "کمک می‌کند"
+        "meaning": "کمک می‌کند",
+        "pos": "n."
       },
       {
         "word": "home",
         "ipa": "/hoʊm/",
-        "meaning": "جای زندگی / خانه"
+        "meaning": "جای زندگی / خانه",
+        "pos": "n."
       },
       {
         "word": "hotel",
         "ipa": "/hoʊˈtel/",
-        "meaning": "هتل"
+        "meaning": "هتل",
+        "pos": "n."
       },
       {
         "word": "house",
         "ipa": "/haʊs/",
-        "meaning": "خانه (ساختمان)"
+        "meaning": "خانه (ساختمان)",
+        "pos": "n."
       },
       {
         "word": "how",
         "ipa": "/haʊ/",
-        "meaning": "چطور"
+        "meaning": "چطور",
+        "pos": "adv."
       },
       {
         "word": "husband",
         "ipa": "/ˈhʌzbənd/",
-        "meaning": "شوهر"
+        "meaning": "شوهر",
+        "pos": "n."
       },
       {
         "word": "i",
         "ipa": "/aɪ/",
-        "meaning": "من"
+        "meaning": "من",
+        "pos": "pron."
       },
       {
         "word": "in",
         "ipa": "/ɪn/",
-        "meaning": "در / داخل"
+        "meaning": "در / داخل",
+        "pos": "prep."
       },
       {
         "word": "individuals",
         "ipa": "/ˌɪndɪˈvɪdʒuəlz/",
-        "meaning": "افراد"
+        "meaning": "افراد",
+        "pos": "n."
       },
       {
         "word": "information",
         "ipa": "/ˌɪnfərˈmeɪʃn/",
-        "meaning": "اطلاعات"
+        "meaning": "اطلاعات",
+        "pos": "n."
       },
       {
         "word": "inscribe",
         "ipa": "/ɪnˈskraɪb/",
-        "meaning": "حک کردن"
+        "meaning": "حک کردن",
+        "pos": "v."
       },
       {
         "word": "inscribes",
         "ipa": "/ɪnˈskraɪbz/",
-        "meaning": "حک می‌کند"
+        "meaning": "حک می‌کند",
+        "pos": "n."
       },
       {
         "word": "inside",
         "ipa": "/ɪnˈsaɪd/",
-        "meaning": "داخل"
+        "meaning": "داخل",
+        "pos": "n."
       },
       {
         "word": "instance",
         "ipa": "/ˈɪnstəns/",
-        "meaning": "نمونه"
+        "meaning": "نمونه",
+        "pos": "n."
       },
       {
         "word": "instructor",
         "ipa": "/ɪnˈstrʌktər/",
-        "meaning": "مربی / مدرس"
+        "meaning": "مربی / مدرس",
+        "pos": "n."
       },
       {
         "word": "invention",
         "ipa": "/ɪnˈvenʃn/",
-        "meaning": "اختراع"
+        "meaning": "اختراع",
+        "pos": "n."
       },
       {
         "word": "iran",
         "ipa": "/ɪˈrɑːn/",
-        "meaning": "ایران"
+        "meaning": "ایران",
+        "pos": "n."
       },
       {
         "word": "is",
         "ipa": "/ɪz/",
-        "meaning": "است / هست"
+        "meaning": "است / هست",
+        "pos": "v."
       },
       {
         "word": "it",
         "ipa": "/ɪt/",
-        "meaning": "آن (برای چیز یا حیوان)"
+        "meaning": "آن (برای چیز یا حیوان)",
+        "pos": "pron."
       },
       {
         "word": "last",
         "ipa": "/læst/",
-        "meaning": "آخر (در نام خانوادگی)"
+        "meaning": "آخر (در نام خانوادگی)",
+        "pos": "adj."
       },
       {
         "word": "last name",
         "ipa": "/læst neɪm/",
-        "meaning": "نام خانوادگی"
+        "meaning": "نام خانوادگی",
+        "pos": "n."
       },
       {
         "word": "listen",
         "ipa": "/ˈlɪsən/",
-        "meaning": "گوش دادن"
+        "meaning": "گوش دادن",
+        "pos": "v."
       },
       {
         "word": "listens",
         "ipa": "/ˈlɪsənz/",
-        "meaning": "گوش می‌دهد"
+        "meaning": "گوش می‌دهد",
+        "pos": "n."
       },
       {
         "word": "lock",
         "ipa": "/lɑːk/",
-        "meaning": "قفل کردن"
+        "meaning": "قفل کردن",
+        "pos": "v."
       },
       {
         "word": "locks",
         "ipa": "/lɑːks/",
-        "meaning": "قفل می‌کند"
+        "meaning": "قفل می‌کند",
+        "pos": "n."
       },
       {
         "word": "look",
         "ipa": "/lʊk/",
-        "meaning": "نگاه کردن"
+        "meaning": "نگاه کردن",
+        "pos": "v."
       },
       {
         "word": "look at",
         "ipa": "/lʊk æt/",
-        "meaning": "نگاه کردن به"
+        "meaning": "نگاه کردن به",
+        "pos": "v."
       },
       {
         "word": "me",
         "ipa": "/miː/",
-        "meaning": "به من / مرا"
+        "meaning": "به من / مرا",
+        "pos": "pron."
       },
       {
         "word": "mean",
         "ipa": "/miːn/",
-        "meaning": "معنی دادن"
+        "meaning": "معنی دادن",
+        "pos": "v."
       },
       {
         "word": "meet",
         "ipa": "/miːt/",
-        "meaning": "ملاقات کردن / دیدن"
+        "meaning": "ملاقات کردن / دیدن",
+        "pos": "v."
       },
       {
         "word": "mother",
         "ipa": "/ˈmʌðər/",
-        "meaning": "مادر"
+        "meaning": "مادر",
+        "pos": "n."
       },
       {
         "word": "my",
         "ipa": "/maɪ/",
-        "meaning": "من (مال من)"
+        "meaning": "من (مال من)",
+        "pos": "det."
       },
       {
         "word": "my bad",
         "ipa": "/maɪ bæd/",
-        "meaning": "ببخشید (اشتباه از من بود)"
+        "meaning": "ببخشید (اشتباه از من بود)",
+        "pos": "interj."
       },
       {
         "word": "my class",
         "ipa": "/maɪ klæs/",
-        "meaning": "کلاس من"
+        "meaning": "کلاس من",
+        "pos": "n."
       },
       {
         "word": "name",
         "ipa": "/neɪm/",
-        "meaning": "نام"
+        "meaning": "نام",
+        "pos": "n."
       },
       {
         "word": "new",
         "ipa": "/nuː/",
-        "meaning": "جدید"
+        "meaning": "جدید",
+        "pos": "adj."
       },
       {
         "word": "not",
         "ipa": "/nɑːt/",
-        "meaning": "نه"
+        "meaning": "نه",
+        "pos": "adv."
       },
       {
         "word": "objective",
         "ipa": "/əbˈdʒektɪv/",
-        "meaning": "هدف اصلی"
+        "meaning": "هدف اصلی",
+        "pos": "adj."
       },
       {
         "word": "objectives",
         "ipa": "/əbˈdʒektɪvz/",
-        "meaning": "اهداف"
+        "meaning": "اهداف",
+        "pos": "n."
       },
       {
         "word": "observe",
         "ipa": "/əbˈzɜːrv/",
-        "meaning": "مشاهده کردن"
+        "meaning": "مشاهده کردن",
+        "pos": "v."
       },
       {
         "word": "observes",
         "ipa": "/əbˈzɜːrvz/",
-        "meaning": "مشاهده می‌کند"
+        "meaning": "مشاهده می‌کند",
+        "pos": "n."
       },
       {
         "word": "old",
         "ipa": "/oʊld/",
-        "meaning": "قدیمی / پیر"
+        "meaning": "قدیمی / پیر",
+        "pos": "adj."
       },
       {
         "word": "open",
         "ipa": "/ˈoʊpən/",
-        "meaning": "باز کردن"
+        "meaning": "باز کردن",
+        "pos": "adj."
       },
       {
         "word": "opens",
         "ipa": "/ˈoʊpənz/",
-        "meaning": "باز می‌کند"
+        "meaning": "باز می‌کند",
+        "pos": "n."
       },
       {
         "word": "opposite",
         "ipa": "/ˈɑːpəzɪt/",
-        "meaning": "متضاد"
+        "meaning": "متضاد",
+        "pos": "n."
       },
       {
         "word": "out",
         "ipa": "/aʊt/",
-        "meaning": "بیرون"
+        "meaning": "بیرون",
+        "pos": "adv."
       },
       {
         "word": "outside",
         "ipa": "/ˌaʊtˈsaɪd/",
-        "meaning": "بیرون"
+        "meaning": "بیرون",
+        "pos": "n."
       },
       {
         "word": "page",
         "ipa": "/peɪdʒ/",
-        "meaning": "صفحه"
+        "meaning": "صفحه",
+        "pos": "n."
       },
       {
         "word": "pages",
         "ipa": "/ˈpeɪdʒɪz/",
-        "meaning": "صفحه‌ها"
+        "meaning": "صفحه‌ها",
+        "pos": "n."
       },
       {
         "word": "pair",
         "ipa": "/per/",
-        "meaning": "جفت"
+        "meaning": "جفت",
+        "pos": "n."
       },
       {
         "word": "partner",
         "ipa": "/ˈpɑːrtnər/",
-        "meaning": "شریک"
+        "meaning": "شریک",
+        "pos": "n."
       },
       {
         "word": "people",
         "ipa": "/ˈpiːpəl/",
-        "meaning": "مردم"
+        "meaning": "مردم",
+        "pos": "n."
       },
       {
         "word": "person",
         "ipa": "/ˈpɜːrsn/",
-        "meaning": "شخص / فرد"
+        "meaning": "شخص / فرد",
+        "pos": "n."
       },
       {
         "word": "personal",
         "ipa": "/ˈpɜːrsənəl/",
-        "meaning": "شخصی"
+        "meaning": "شخصی",
+        "pos": "adj."
       },
       {
         "word": "please",
         "ipa": "/pliːz/",
-        "meaning": "لطفاً"
+        "meaning": "لطفاً",
+        "pos": "interj."
       },
       {
         "word": "private",
         "ipa": "/ˈpraɪvət/",
-        "meaning": "خصوصی"
+        "meaning": "خصوصی",
+        "pos": "n."
       },
       {
         "word": "profile",
         "ipa": "/ˈproʊfaɪl/",
-        "meaning": "پروفایل / نمایه"
+        "meaning": "پروفایل / نمایه",
+        "pos": "n."
       },
       {
         "word": "public",
         "ipa": "/ˈpʌblɪk/",
-        "meaning": "عمومی"
+        "meaning": "عمومی",
+        "pos": "adj."
       },
       {
         "word": "purpose",
         "ipa": "/ˈpɜːrpəs/",
-        "meaning": "منظور / هدف"
+        "meaning": "منظور / هدف",
+        "pos": "n."
       },
       {
         "word": "question",
         "ipa": "/ˈkwestʃən/",
-        "meaning": "سؤال"
+        "meaning": "سؤال",
+        "pos": "n."
       },
       {
         "word": "questions",
         "ipa": "/ˈkwestʃənz/",
-        "meaning": "سؤال‌ها"
+        "meaning": "سؤال‌ها",
+        "pos": "n."
       },
       {
         "word": "read",
         "ipa": "/riːd/",
-        "meaning": "خواندن"
+        "meaning": "خواندن",
+        "pos": "v."
       },
       {
         "word": "reads",
         "ipa": "/riːdz/",
-        "meaning": "می‌خواند"
+        "meaning": "می‌خواند",
+        "pos": "n."
       },
       {
         "word": "rebuild",
         "ipa": "/riːˈbɪld/",
-        "meaning": "دوباره ساختن"
+        "meaning": "دوباره ساختن",
+        "pos": "n."
       },
       {
         "word": "rebuilds",
         "ipa": "/riːˈbɪldz/",
-        "meaning": "دوباره می‌سازد"
+        "meaning": "دوباره می‌سازد",
+        "pos": "n."
       },
       {
         "word": "recall",
         "ipa": "/rɪˈkɔːl/",
-        "meaning": "به یاد آوردن"
+        "meaning": "به یاد آوردن",
+        "pos": "n."
       },
       {
         "word": "recalls",
         "ipa": "/rɪˈkɔːlz/",
-        "meaning": "به یاد می‌آورد"
+        "meaning": "به یاد می‌آورد",
+        "pos": "n."
       },
       {
         "word": "regain",
         "ipa": "/rɪˈɡeɪn/",
-        "meaning": "دوباره به دست آوردن"
+        "meaning": "دوباره به دست آوردن",
+        "pos": "n."
       },
       {
         "word": "regains",
         "ipa": "/rɪˈɡeɪnz/",
-        "meaning": "دوباره به دست می‌آورد"
+        "meaning": "دوباره به دست می‌آورد",
+        "pos": "n."
       },
       {
         "word": "repeat",
         "ipa": "/rɪˈpiːt/",
-        "meaning": "تکرار کردن"
+        "meaning": "تکرار کردن",
+        "pos": "v."
       },
       {
         "word": "repeating",
         "ipa": "/rɪˈpiːtɪŋ/",
-        "meaning": "تکرار کردن (در حال)"
+        "meaning": "تکرار کردن (در حال)",
+        "pos": "v."
       },
       {
         "word": "repeats",
         "ipa": "/rɪˈpiːts/",
-        "meaning": "تکرار می‌کند"
+        "meaning": "تکرار می‌کند",
+        "pos": "n."
       },
       {
         "word": "request",
         "ipa": "/rɪˈkwest/",
-        "meaning": "درخواست کردن"
+        "meaning": "درخواست کردن",
+        "pos": "v."
       },
       {
         "word": "requests",
         "ipa": "/rɪˈkwests/",
-        "meaning": "درخواست می‌کند"
+        "meaning": "درخواست می‌کند",
+        "pos": "n."
       },
       {
         "word": "retell",
         "ipa": "/riːˈtel/",
-        "meaning": "بازگو کردن"
+        "meaning": "بازگو کردن",
+        "pos": "v."
       },
       {
         "word": "retells",
         "ipa": "/riːˈtelz/",
-        "meaning": "بازگو می‌کند"
+        "meaning": "بازگو می‌کند",
+        "pos": "n."
       },
       {
         "word": "rewrite",
         "ipa": "/riːˈraɪt/",
-        "meaning": "بازنویسی کردن"
+        "meaning": "بازنویسی کردن",
+        "pos": "v."
       },
       {
         "word": "rewrites",
         "ipa": "/riːˈraɪts/",
-        "meaning": "بازنویسی می‌کند"
+        "meaning": "بازنویسی می‌کند",
+        "pos": "n."
       },
       {
         "word": "road",
         "ipa": "/roʊd/",
-        "meaning": "جاده"
+        "meaning": "جاده",
+        "pos": "n."
       },
       {
         "word": "say",
         "ipa": "/seɪ/",
-        "meaning": "گفتن"
+        "meaning": "گفتن",
+        "pos": "v."
       },
       {
         "word": "says",
         "ipa": "/sez/",
-        "meaning": "می‌گوید"
+        "meaning": "می‌گوید",
+        "pos": "n."
       },
       {
         "word": "see",
         "ipa": "/siː/",
-        "meaning": "دیدن"
+        "meaning": "دیدن",
+        "pos": "v."
       },
       {
         "word": "sees",
         "ipa": "/siːz/",
-        "meaning": "می‌بیند"
+        "meaning": "می‌بیند",
+        "pos": "n."
       },
       {
         "word": "she",
         "ipa": "/ʃiː/",
-        "meaning": "او (زن)"
+        "meaning": "او (زن)",
+        "pos": "pron."
       },
       {
         "word": "shut",
         "ipa": "/ʃʌt/",
-        "meaning": "بستن (در و پنجره)"
+        "meaning": "بستن (در و پنجره)",
+        "pos": "n."
       },
       {
         "word": "shuts",
         "ipa": "/ʃʌts/",
-        "meaning": "می‌بندد"
+        "meaning": "می‌بندد",
+        "pos": "n."
       },
       {
         "word": "sorry",
         "ipa": "/ˈsɑːri/",
-        "meaning": "متأسف / ببخشید"
+        "meaning": "متأسف / ببخشید",
+        "pos": "n."
       },
       {
         "word": "speaking",
         "ipa": "/ˈspiːkɪŋ/",
-        "meaning": "صحبت کردن"
+        "meaning": "صحبت کردن",
+        "pos": "v."
       },
       {
         "word": "spell",
         "ipa": "/spel/",
-        "meaning": "هجی کردن"
+        "meaning": "هجی کردن",
+        "pos": "v."
       },
       {
         "word": "spouse",
         "ipa": "/spaʊs/",
-        "meaning": "همسر"
+        "meaning": "همسر",
+        "pos": "n."
       },
       {
         "word": "start",
         "ipa": "/stɑːrt/",
-        "meaning": "شروع کردن"
+        "meaning": "شروع کردن",
+        "pos": "v."
       },
       {
         "word": "starts",
         "ipa": "/stɑːrts/",
-        "meaning": "شروع می‌کند"
+        "meaning": "شروع می‌کند",
+        "pos": "n."
       },
       {
         "word": "street",
         "ipa": "/striːt/",
-        "meaning": "خیابان"
+        "meaning": "خیابان",
+        "pos": "n."
       },
       {
         "word": "studies",
         "ipa": "/ˈstʌdiz/",
-        "meaning": "درس می‌خواند"
+        "meaning": "درس می‌خواند",
+        "pos": "n."
       },
       {
         "word": "study",
         "ipa": "/ˈstʌdi/",
-        "meaning": "درس خواندن"
+        "meaning": "درس خواندن",
+        "pos": "v."
       },
       {
         "word": "subject",
         "ipa": "/ˈsʌbdʒɪkt/",
-        "meaning": "فاعل (در جمله)"
+        "meaning": "فاعل (در جمله)",
+        "pos": "n."
       },
       {
         "word": "synonym",
         "ipa": "/ˈsɪnənɪm/",
-        "meaning": "مترادف"
+        "meaning": "مترادف",
+        "pos": "n."
       },
       {
         "word": "talking",
         "ipa": "/ˈtɔːkɪŋ/",
-        "meaning": "حرف زدن"
+        "meaning": "حرف زدن",
+        "pos": "n."
       },
       {
         "word": "target",
         "ipa": "/ˈtɑːrɡɪt/",
-        "meaning": "هدف نهایی / نشانه"
+        "meaning": "هدف نهایی / نشانه",
+        "pos": "n."
       },
       {
         "word": "teacher",
         "ipa": "/ˈtiːtʃər/",
-        "meaning": "معلم"
+        "meaning": "معلم",
+        "pos": "n."
       },
       {
         "word": "team",
         "ipa": "/tiːm/",
-        "meaning": "تیم"
+        "meaning": "تیم",
+        "pos": "n."
       },
       {
         "word": "tell",
         "ipa": "/tel/",
-        "meaning": "گفتن (به کسی)"
+        "meaning": "گفتن (به کسی)",
+        "pos": "v."
       },
       {
         "word": "that",
         "ipa": "/ðæt/",
-        "meaning": "آن"
+        "meaning": "آن",
+        "pos": "det."
       },
       {
         "word": "the",
         "ipa": "/ðə/",
-        "meaning": "حرف تعریف معین"
+        "meaning": "حرف تعریف معین",
+        "pos": "det."
       },
       {
         "word": "they",
         "ipa": "/ðeɪ/",
-        "meaning": "آن‌ها"
+        "meaning": "آن‌ها",
+        "pos": "pron."
       },
       {
         "word": "this",
         "ipa": "/ðɪs/",
-        "meaning": "این"
+        "meaning": "این",
+        "pos": "det."
       },
       {
         "word": "to",
         "ipa": "/tuː/",
-        "meaning": "به / برای"
+        "meaning": "به / برای",
+        "pos": "prep."
       },
       {
         "word": "tutor",
         "ipa": "/ˈtuːtər/",
-        "meaning": "مدرس خصوصی"
+        "meaning": "مدرس خصوصی",
+        "pos": "n."
       },
       {
         "word": "understand",
         "ipa": "/ˌʌndərˈstænd/",
-        "meaning": "فهمیدن"
+        "meaning": "فهمیدن",
+        "pos": "n."
       },
       {
         "word": "understands",
         "ipa": "/ˌʌndərˈstændz/",
-        "meaning": "می‌فهمد"
+        "meaning": "می‌فهمد",
+        "pos": "n."
       },
       {
         "word": "unit objectives",
         "ipa": "/ˈjuːnɪt əbˈdʒektɪvz/",
-        "meaning": "اهداف واحد"
+        "meaning": "اهداف واحد",
+        "pos": "phr."
       },
       {
         "word": "verb",
         "ipa": "/vɜːrb/",
-        "meaning": "فعل"
+        "meaning": "فعل",
+        "pos": "n."
       },
       {
         "word": "visit",
         "ipa": "/ˈvɪzɪt/",
-        "meaning": "دیدن کردن / سر زدن"
+        "meaning": "دیدن کردن / سر زدن",
+        "pos": "v."
       },
       {
         "word": "visits",
         "ipa": "/ˈvɪzɪts/",
-        "meaning": "سر می‌زند"
+        "meaning": "سر می‌زند",
+        "pos": "n."
       },
       {
         "word": "walk",
         "ipa": "/wɔːk/",
-        "meaning": "راه رفتن"
+        "meaning": "راه رفتن",
+        "pos": "v."
       },
       {
         "word": "walks",
         "ipa": "/wɔːks/",
-        "meaning": "راه می‌رود"
+        "meaning": "راه می‌رود",
+        "pos": "n."
       },
       {
         "word": "watch",
         "ipa": "/wɑːtʃ/",
-        "meaning": "تماشا کردن"
+        "meaning": "تماشا کردن",
+        "pos": "v."
       },
       {
         "word": "watches",
         "ipa": "/ˈwɑːtʃɪz/",
-        "meaning": "تماشا می‌کند"
+        "meaning": "تماشا می‌کند",
+        "pos": "n."
       },
       {
         "word": "we",
         "ipa": "/wiː/",
-        "meaning": "ما"
+        "meaning": "ما",
+        "pos": "pron."
       },
       {
         "word": "what",
         "ipa": "/wʌt/",
-        "meaning": "چه / چی"
+        "meaning": "چه / چی",
+        "pos": "pron."
       },
       {
         "word": "where",
         "ipa": "/wer/",
-        "meaning": "کجا"
+        "meaning": "کجا",
+        "pos": "adv."
       },
       {
         "word": "wife",
         "ipa": "/waɪf/",
-        "meaning": "زن (همسر)"
+        "meaning": "زن (همسر)",
+        "pos": "n."
       },
       {
         "word": "word",
         "ipa": "/wɜːrd/",
-        "meaning": "کلمه"
+        "meaning": "کلمه",
+        "pos": "n."
       },
       {
         "word": "work",
         "ipa": "/wɜːrk/",
-        "meaning": "کار کردن / کار"
+        "meaning": "کار کردن / کار",
+        "pos": "v."
       },
       {
         "word": "write",
         "ipa": "/raɪt/",
-        "meaning": "نوشتن"
+        "meaning": "نوشتن",
+        "pos": "v."
       },
       {
         "word": "writes",
         "ipa": "/raɪts/",
-        "meaning": "می‌نویسد"
+        "meaning": "می‌نویسد",
+        "pos": "n."
       },
       {
         "word": "you",
         "ipa": "/juː/",
-        "meaning": "تو / شما"
+        "meaning": "تو / شما",
+        "pos": "pron."
       },
       {
         "word": "young",
         "ipa": "/jʌŋ/",
-        "meaning": "جوان"
+        "meaning": "جوان",
+        "pos": "adj."
       },
       {
         "word": "your",
         "ipa": "/jʊr/",
-        "meaning": "تو (مال تو)"
+        "meaning": "تو (مال تو)",
+        "pos": "det."
       },
       {
         "word": "reply",
         "ipa": "/rɪˈplaɪ/",
-        "meaning": "پاسخ دادن"
+        "meaning": "پاسخ دادن",
+        "pos": "v."
       },
       {
         "word": "enemy",
         "ipa": "/ˈenəmi/",
-        "meaning": "دشمن"
+        "meaning": "دشمن",
+        "pos": "n."
       },
       {
         "word": "come",
         "ipa": "/kʌm/",
-        "meaning": "آمدن"
+        "meaning": "آمدن",
+        "pos": "v."
       },
       {
         "word": "mom",
         "ipa": "/mɑːm/",
-        "meaning": "مامان"
+        "meaning": "مامان",
+        "pos": "n."
       },
       {
         "word": "job",
         "ipa": "/dʒɑːb/",
-        "meaning": "شغل"
+        "meaning": "شغل",
+        "pos": "n."
       }
     ],
     "sentences": [

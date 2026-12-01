@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { flattenLesson } from '../js/bank/content.js';
 import { lessonWords, lessonSentences, lessonMaterial, buildWordStudyIndex, orderWords, wordRows } from '../js/bank/lesson-vocabulary.js';
+import { POS_CODES, normalizePos } from '../js/bank/parts-of-speech.js';
 
 // Names of people in the lesson's sentences and stories. They are not vocabulary words, so they are not listed in it.
 const PERSON_NAMES = ['ali', 'habibi', 'bahar'];
@@ -84,6 +85,30 @@ test('every vocabulary entry has an English word, a pronunciation and a Persian 
     assert.ok(entry.word, 'word is empty');
     assert.match(entry.ipa, /^\/.+\/$/, `pronunciation of ${entry.word}`);
     assert.ok(entry.meaning, `meaning of ${entry.word}`);
+  }
+});
+
+test('every vocabulary entry has a dictionary-style part-of-speech label', () => {
+  const allowed = new Set(POS_CODES);
+  const files = [
+    'lesson-01.json',
+    'lesson-01-01.json',
+    'lesson-01-02.json',
+    'lesson-01-03.json',
+    'lesson-01-04.json',
+    'lesson-01-05.json',
+    'lesson-02-01.json',
+    'lesson-02-02.json',
+    'lesson-02-03.json',
+    'lesson-02-04.json',
+    'lesson-02-05.json',
+  ];
+  for (const file of files) {
+    const lesson = JSON.parse(readFileSync(new URL(`../content/evolve-1/${file}`, import.meta.url), 'utf8'));
+    for (const entry of lesson.lesson_content.vocabulary) {
+      const pos = normalizePos(entry.pos);
+      assert.ok(allowed.has(pos), `${file}: ${entry.word} has invalid pos ${JSON.stringify(entry.pos)}`);
+    }
   }
 });
 
@@ -180,14 +205,18 @@ test('buildWordStudyIndex gives each synonym and antonym its pronunciation and m
     [],
     {
       vocabulary: [
-        { word: 'assist', ipa: '/əˈsɪst/', meaning: 'کمک کردن' },
-        { word: 'Close', ipa: '/kloʊz/', meaning: 'بستن' },
-        { word: 'assist', ipa: '/other/', meaning: 'ignored, the first entry wins' },
+        { word: 'assist', ipa: '/əˈsɪst/', meaning: 'کمک کردن', pos: 'v.' },
+        { word: 'Close', ipa: '/kloʊz/', meaning: 'بستن', pos: 'v.' },
+        { word: 'assist', ipa: '/other/', meaning: 'ignored, the first entry wins', pos: 'n.' },
       ],
     },
   );
-  assert.deepEqual(study('help').synonyms, [{ word: 'assist', ipa: '/əˈsɪst/', meaning: 'کمک کردن' }]);
-  assert.deepEqual(study('open').antonyms, [{ word: 'close', ipa: '/kloʊz/', meaning: 'بستن' }]);
+  assert.deepEqual(study('help').synonyms, [
+    { word: 'assist', ipa: '/əˈsɪst/', meaning: 'کمک کردن', pos: 'v.' },
+  ]);
+  assert.deepEqual(study('open').antonyms, [
+    { word: 'close', ipa: '/kloʊz/', meaning: 'بستن', pos: 'v.' },
+  ]);
 });
 
 test('buildWordStudyIndex leaves ipa and meaning empty for a relation word with no entry', () => {
@@ -195,7 +224,7 @@ test('buildWordStudyIndex leaves ipa and meaning empty for a relation word with 
     [{ category: 'vocabulary', question: 'Synonym: big', expected_answer: 'large' }],
     [],
   );
-  assert.deepEqual(study('big').synonyms, [{ word: 'large', ipa: '', meaning: '' }]);
+  assert.deepEqual(study('big').synonyms, [{ word: 'large', ipa: '', meaning: '', pos: '' }]);
 });
 
 test('lessonMaterial falls back to the questions when a lesson has no content', () => {

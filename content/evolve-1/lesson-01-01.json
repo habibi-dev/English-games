@@ -3305,914 +3305,1083 @@
       {
         "word": "point",
         "ipa": "/pɔɪnt/",
-        "meaning": "نکته / نقطه"
+        "meaning": "نکته / نقطه",
+        "pos": "n."
       },
       {
         "word": "city",
         "ipa": "/ˈsɪti/",
-        "meaning": "شهر"
+        "meaning": "شهر",
+        "pos": "n."
       },
       {
         "word": "town",
         "ipa": "/taʊn/",
-        "meaning": "شهر کوچک"
+        "meaning": "شهر کوچک",
+        "pos": "n."
       },
       {
         "word": "complete",
         "ipa": "/kəmˈpliːt/",
-        "meaning": "کامل کردن"
+        "meaning": "کامل کردن",
+        "pos": "v."
       },
       {
         "word": "fill in",
         "ipa": "/fɪl ɪn/",
-        "meaning": "جای خالی را پر کردن"
+        "meaning": "جای خالی را پر کردن",
+        "pos": "v."
       },
       {
         "word": "examine",
         "ipa": "/ɪɡˈzæmɪn/",
-        "meaning": "بررسی کردن"
+        "meaning": "بررسی کردن",
+        "pos": "v."
       },
       {
         "word": "chart",
         "ipa": "/tʃɑːrt/",
-        "meaning": "جدول / نمودار"
+        "meaning": "جدول / نمودار",
+        "pos": "n."
       },
       {
         "word": "graph",
         "ipa": "/ɡræf/",
-        "meaning": "نمودار"
+        "meaning": "نمودار",
+        "pos": "n."
       },
       {
         "word": "table",
         "ipa": "/ˈteɪbəl/",
-        "meaning": "جدول"
+        "meaning": "جدول",
+        "pos": "adj."
       },
       {
         "word": "then",
         "ipa": "/ðen/",
-        "meaning": "سپس"
+        "meaning": "سپس",
+        "pos": "adv."
       },
       {
         "word": "after",
         "ipa": "/ˈæftər/",
-        "meaning": "بعد از / سپس"
+        "meaning": "بعد از / سپس",
+        "pos": "prep."
       },
       {
         "word": "now",
         "ipa": "/naʊ/",
-        "meaning": "اکنون"
+        "meaning": "اکنون",
+        "pos": "adv."
       },
       {
         "word": "later",
         "ipa": "/ˈleɪtər/",
-        "meaning": "بعداً"
+        "meaning": "بعداً",
+        "pos": "adv."
       },
       {
         "word": "context",
         "ipa": "/ˈkɑːntekst/",
-        "meaning": "زمینه / بافت"
+        "meaning": "زمینه / بافت",
+        "pos": "n."
       },
       {
         "word": "text",
         "ipa": "/tekst/",
-        "meaning": "متن"
+        "meaning": "متن",
+        "pos": "n."
       },
       {
         "word": "situation",
         "ipa": "/ˌsɪtʃuˈeɪʃn/",
-        "meaning": "موقعیت / شرایط"
+        "meaning": "موقعیت / شرایط",
+        "pos": "n."
       },
       {
         "word": "student",
         "ipa": "/ˈstuːdnt/",
-        "meaning": "دانش‌آموز / دانشجو"
+        "meaning": "دانش‌آموز / دانشجو",
+        "pos": "n."
       },
       {
         "word": "pupil",
         "ipa": "/ˈpjuːpəl/",
-        "meaning": "دانش‌آموز"
+        "meaning": "دانش‌آموز",
+        "pos": "n."
       },
       {
         "word": "learner",
         "ipa": "/ˈlɜːrnər/",
-        "meaning": "یادگیرنده"
+        "meaning": "یادگیرنده",
+        "pos": "n."
       },
       {
         "word": "universal",
         "ipa": "/ˌjuːnɪˈvɜːrsl/",
-        "meaning": "جهانی / همگانی"
+        "meaning": "جهانی / همگانی",
+        "pos": "adj."
       },
       {
         "word": "language",
         "ipa": "/ˈlæŋɡwɪdʒ/",
-        "meaning": "زبان"
+        "meaning": "زبان",
+        "pos": "n."
       },
       {
         "word": "vocabulary",
         "ipa": "/vəˈkæbjəleri/",
-        "meaning": "واژگان"
+        "meaning": "واژگان",
+        "pos": "n."
       },
       {
         "word": "who",
         "ipa": "/huː/",
-        "meaning": "چه کسی"
+        "meaning": "چه کسی",
+        "pos": "pron."
       },
       {
         "word": "grammar",
         "ipa": "/ˈɡræmər/",
-        "meaning": "دستور زبان"
+        "meaning": "دستور زبان",
+        "pos": "n."
       },
       {
         "word": "circle",
         "ipa": "/ˈsɜːrkl/",
-        "meaning": "دایره کشیدن"
+        "meaning": "دایره کشیدن",
+        "pos": "v."
       },
       {
         "word": "correct",
         "ipa": "/kəˈrekt/",
-        "meaning": "درست / اصلاح کردن"
+        "meaning": "درست / اصلاح کردن",
+        "pos": "adj."
       },
       {
         "word": "sentence",
         "ipa": "/ˈsentəns/",
-        "meaning": "جمله"
+        "meaning": "جمله",
+        "pos": "n."
       },
       {
         "word": "sentences",
         "ipa": "/ˈsentənsɪz/",
-        "meaning": "جملات"
+        "meaning": "جملات",
+        "pos": "n."
       },
       {
         "word": "affirmative",
         "ipa": "/əˈfɜːrmətɪv/",
-        "meaning": "مثبت"
+        "meaning": "مثبت",
+        "pos": "adj."
       },
       {
         "word": "negative",
         "ipa": "/ˈneɡətɪv/",
-        "meaning": "منفی"
+        "meaning": "منفی",
+        "pos": "adj."
       },
       {
         "word": "room",
         "ipa": "/ruːm/",
-        "meaning": "اتاق"
+        "meaning": "اتاق",
+        "pos": "n."
       },
       {
         "word": "four",
         "ipa": "/fɔːr/",
-        "meaning": "چهار"
+        "meaning": "چهار",
+        "pos": "n."
       },
       {
         "word": "use",
         "ipa": "/juːz/",
-        "meaning": "استفاده کردن"
+        "meaning": "استفاده کردن",
+        "pos": "v."
       },
       {
         "word": "find",
         "ipa": "/faɪnd/",
-        "meaning": "پیدا کردن"
+        "meaning": "پیدا کردن",
+        "pos": "v."
       },
       {
         "word": "ideas",
         "ipa": "/aɪˈdɪəz/",
-        "meaning": "ایده‌ها"
+        "meaning": "ایده‌ها",
+        "pos": "n."
       },
       {
         "word": "other",
         "ipa": "/ˈʌðər/",
-        "meaning": "دیگر"
+        "meaning": "دیگر",
+        "pos": "n."
       },
       {
         "word": "choose",
         "ipa": "/tʃuːz/",
-        "meaning": "انتخاب کردن"
+        "meaning": "انتخاب کردن",
+        "pos": "v."
       },
       {
         "word": "real",
         "ipa": "/ˈriːəl/",
-        "meaning": "واقعی"
+        "meaning": "واقعی",
+        "pos": "adj."
       },
       {
         "word": "pair work",
         "ipa": "/per wɜːrk/",
-        "meaning": "کار دونفره"
+        "meaning": "کار دونفره",
+        "pos": "n."
       },
       {
         "word": "group work",
         "ipa": "/ɡruːp wɜːrk/",
-        "meaning": "کار گروهی"
+        "meaning": "کار گروهی",
+        "pos": "n."
       },
       {
         "word": "message",
         "ipa": "/ˈmesɪdʒ/",
-        "meaning": "پیام"
+        "meaning": "پیام",
+        "pos": "n."
       },
       {
         "word": "project",
         "ipa": "/ˈprɑːdʒekt/",
-        "meaning": "پروژه"
+        "meaning": "پروژه",
+        "pos": "n."
       },
       {
         "word": "international",
         "ipa": "/ˌɪntərˈnæʃnəl/",
-        "meaning": "بین‌المللی"
+        "meaning": "بین‌المللی",
+        "pos": "adj."
       },
       {
         "word": "school",
         "ipa": "/skuːl/",
-        "meaning": "مدرسه"
+        "meaning": "مدرسه",
+        "pos": "n."
       },
       {
         "word": "different",
         "ipa": "/ˈdɪfrənt/",
-        "meaning": "متفاوت"
+        "meaning": "متفاوت",
+        "pos": "adj."
       },
       {
         "word": "talk",
         "ipa": "/tɔːk/",
-        "meaning": "صحبت کردن"
+        "meaning": "صحبت کردن",
+        "pos": "v."
       },
       {
         "word": "card",
         "ipa": "/kɑːrd/",
-        "meaning": "کارت"
+        "meaning": "کارت",
+        "pos": "n."
       },
       {
         "word": "imagine",
         "ipa": "/ɪˈmædʒɪn/",
-        "meaning": "تصور کردن"
+        "meaning": "تصور کردن",
+        "pos": "v."
       },
       {
         "word": "accuracy",
         "ipa": "/ˈækjərəsi/",
-        "meaning": "دقت"
+        "meaning": "دقت",
+        "pos": "n."
       },
       {
         "word": "accuracy check",
         "ipa": "/ˈækjərəsi tʃek/",
-        "meaning": "بررسی درستی پاسخ"
+        "meaning": "بررسی درستی پاسخ",
+        "pos": "phr."
       },
       {
         "word": "answers",
         "ipa": "/ˈænsərz/",
-        "meaning": "پاسخ‌ها"
+        "meaning": "پاسخ‌ها",
+        "pos": "n."
       },
       {
         "word": "one",
         "ipa": "/wʌn/",
-        "meaning": "یک"
+        "meaning": "یک",
+        "pos": "n."
       },
       {
         "word": "international school project",
         "ipa": "/ˌɪntərˈnæʃnəl skuːl ˈprɑːdʒekt/",
-        "meaning": "پروژه مدرسه بین‌المللی"
+        "meaning": "پروژه مدرسه بین‌المللی",
+        "pos": "n."
       },
       {
         "word": "speak",
         "ipa": "/spiːk/",
-        "meaning": "صحبت کردن"
+        "meaning": "صحبت کردن",
+        "pos": "v."
       },
       {
         "word": "capital city",
         "ipa": "/ˈkæpɪtl ˈsɪti/",
         "meaning": "شهر پایتخت",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "country",
         "ipa": "/ˈkʌntri/",
         "meaning": "کشور",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "nationality",
         "ipa": "/ˌnæʃəˈnæləti/",
         "meaning": "ملیت",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "nationalities",
         "ipa": "/ˌnæʃəˈnælətiz/",
         "meaning": "ملیت‌ها",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Brasilia",
         "ipa": "/brəˈzɪliə/",
         "meaning": "پایتخت برزیل",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Brazil",
         "ipa": "/brəˈzɪl/",
         "meaning": "برزیل",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Brazilian",
         "ipa": "/brəˈzɪliən/",
         "meaning": "برزیلی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Santiago",
         "ipa": "/ˌsɑːnti ˈɑːɡoʊ/",
         "meaning": "پایتخت شیلی",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Chile",
         "ipa": "/ˈtʃɪli/",
         "meaning": "شیلی",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Chilean",
         "ipa": "/ˈtʃɪliən/",
         "meaning": "شیلیایی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Beijing",
         "ipa": "/ˌbeɪˈdʒɪŋ/",
         "meaning": "پایتخت چین",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "China",
         "ipa": "/ˈtʃaɪnə/",
         "meaning": "چین",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Chinese",
         "ipa": "/ˌtʃaɪˈniːz/",
         "meaning": "چینی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Bogotá",
         "ipa": "/ˌboʊɡəˈtɑː/",
         "meaning": "پایتخت کلمبیا",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Colombia",
         "ipa": "/kəˈlʌmbiə/",
         "meaning": "کلمبیا",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Colombian",
         "ipa": "/kəˈlʌmbiən/",
         "meaning": "کلمبیایی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Quito",
         "ipa": "/ˈkiːtoʊ/",
         "meaning": "پایتخت اکوادور",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Ecuador",
         "ipa": "/ˈekwədɔːr/",
         "meaning": "اکوادور",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Ecuadorian",
         "ipa": "/ˌekwəˈdɔːriən/",
         "meaning": "اکوادوری",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Paris",
         "ipa": "/ˈpærɪs/",
         "meaning": "پایتخت فرانسه",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "France",
         "ipa": "/fræns/",
         "meaning": "فرانسه",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "French",
         "ipa": "/frentʃ/",
         "meaning": "فرانسوی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Tegucigalpa",
         "ipa": "/təˌɡuːsɪˈɡælpə/",
         "meaning": "پایتخت هندوراس",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Honduras",
         "ipa": "/hɑːnˈdʊrəs/",
         "meaning": "هندوراس",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Honduran",
         "ipa": "/hɑːnˈdʊrən/",
         "meaning": "هندوراسی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Tokyo",
         "ipa": "/ˈtoʊkioʊ/",
         "meaning": "پایتخت ژاپن",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Japan",
         "ipa": "/dʒəˈpæn/",
         "meaning": "ژاپن",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Japanese",
         "ipa": "/ˌdʒæpəˈniːz/",
         "meaning": "ژاپنی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Mexico City",
         "ipa": "/ˈmeksɪkoʊ ˈsɪti/",
         "meaning": "پایتخت مکزیک",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Mexico",
         "ipa": "/ˈmeksɪkoʊ/",
         "meaning": "مکزیک",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Mexican",
         "ipa": "/ˈmeksɪkən/",
         "meaning": "مکزیکی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Lima",
         "ipa": "/ˈliːmə/",
         "meaning": "پایتخت پرو",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Peru",
         "ipa": "/pəˈruː/",
         "meaning": "پرو",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Peruvian",
         "ipa": "/pəˈruːviən/",
         "meaning": "پرویی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Moscow",
         "ipa": "/ˈmɑːskaʊ/",
         "meaning": "پایتخت روسیه",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Russia",
         "ipa": "/ˈrʌʃə/",
         "meaning": "روسیه",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Russian",
         "ipa": "/ˈrʌʃn/",
         "meaning": "روسی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Seoul",
         "ipa": "/soʊl/",
         "meaning": "پایتخت کره جنوبی",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "South Korea",
         "ipa": "/saʊθ kəˈriːə/",
         "meaning": "کره جنوبی",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "South Korean",
         "ipa": "/saʊθ kəˈriːən/",
         "meaning": "اهل کره جنوبی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Madrid",
         "ipa": "/məˈdrɪd/",
         "meaning": "پایتخت اسپانیا",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Spain",
         "ipa": "/speɪn/",
         "meaning": "اسپانیا",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Spanish",
         "ipa": "/ˈspænɪʃ/",
         "meaning": "اسپانیایی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Washington, D.C.",
         "ipa": "/ˈwɑːʃɪŋtən ˌdiː ˈsiː/",
         "meaning": "پایتخت ایالات متحده",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "the United States",
         "ipa": "/ðə juˌnaɪtɪd ˈsteɪts/",
         "meaning": "ایالات متحده",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "American",
         "ipa": "/əˈmerɪkən/",
         "meaning": "آمریکایی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Cairo",
         "ipa": "/ˈkaɪroʊ/",
         "meaning": "پایتخت مصر",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Egypt",
         "ipa": "/ˈiːdʒɪpt/",
         "meaning": "مصر",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Egyptian",
         "ipa": "/ɪˈdʒɪpʃn/",
         "meaning": "مصری",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Buenos Aires",
         "ipa": "/ˌbweɪnəs ˈaɪrɪz/",
         "meaning": "پایتخت آرژانتین",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Argentina",
         "ipa": "/ˌɑːrdʒənˈtiːnə/",
         "meaning": "آرژانتین",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Argentinian",
         "ipa": "/ˌɑːrdʒənˈtɪniən/",
         "meaning": "آرژانتینی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Rabat",
         "ipa": "/rəˈbɑːt/",
         "meaning": "پایتخت مراکش",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Morocco",
         "ipa": "/məˈrɑːkoʊ/",
         "meaning": "مراکش",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Moroccan",
         "ipa": "/məˈrɑːkən/",
         "meaning": "مراکشی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Berlin",
         "ipa": "/bɜːrˈlɪn/",
         "meaning": "پایتخت آلمان",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Germany",
         "ipa": "/ˈdʒɜːrməni/",
         "meaning": "آلمان",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "German",
         "ipa": "/ˈdʒɜːrmən/",
         "meaning": "آلمانی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Lisbon",
         "ipa": "/ˈlɪzbən/",
         "meaning": "پایتخت پرتغال",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Portugal",
         "ipa": "/ˈpɔːrtʃəɡl/",
         "meaning": "پرتغال",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Portuguese",
         "ipa": "/ˌpɔːrtʃuˈɡiːz/",
         "meaning": "پرتغالی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Ottawa",
         "ipa": "/ˈɑːtəwə/",
         "meaning": "پایتخت کانادا",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Canada",
         "ipa": "/ˈkænədə/",
         "meaning": "کانادا",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Canadian",
         "ipa": "/kəˈneɪdiən/",
         "meaning": "کانادایی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "Nairobi",
         "ipa": "/naɪˈroʊbi/",
         "meaning": "پایتخت کنیا",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Kenya",
         "ipa": "/ˈkenjə/",
         "meaning": "کنیا",
+        "pos": "n.",
         "category": "Countries"
       },
       {
         "word": "Kenyan",
         "ipa": "/ˈkenjən/",
         "meaning": "کنیایی",
+        "pos": "adj.",
         "category": "Countries"
       },
       {
         "word": "São Paulo",
         "ipa": "/ˌsaʊ ˈpaʊloʊ/",
-        "meaning": "سائوپائولو"
+        "meaning": "سائوپائولو",
+        "pos": "phr."
       },
       {
         "word": "Medellín",
         "ipa": "/ˌmedəˈjiːn/",
-        "meaning": "مدلین"
+        "meaning": "مدلین",
+        "pos": "n."
       },
       {
         "word": "Callao",
         "ipa": "/kəˈjaʊ/",
-        "meaning": "کالائو"
+        "meaning": "کالائو",
+        "pos": "n."
       },
       {
         "word": "Rio",
         "ipa": "/ˈriːoʊ/",
-        "meaning": "ریو"
+        "meaning": "ریو",
+        "pos": "n."
       },
       {
         "word": "Orlando",
         "ipa": "/ɔːrˈlændoʊ/",
-        "meaning": "اورلاندو"
+        "meaning": "اورلاندو",
+        "pos": "n."
       },
       {
         "word": "New York",
         "ipa": "/nuː ˈjɔːrk/",
-        "meaning": "نیویورک"
+        "meaning": "نیویورک",
+        "pos": "phr."
       },
       {
         "word": "Chicago",
         "ipa": "/ʃɪˈkɑːɡoʊ/",
-        "meaning": "شیکاگو"
+        "meaning": "شیکاگو",
+        "pos": "n."
       },
       {
         "word": "yes",
         "ipa": "/jes/",
-        "meaning": "بله"
+        "meaning": "بله",
+        "pos": "interj."
       },
       {
         "word": "no",
         "ipa": "/noʊ/",
-        "meaning": "نه"
+        "meaning": "نه",
+        "pos": "interj."
       },
       {
         "word": "wow",
         "ipa": "/waʊ/",
-        "meaning": "وای"
+        "meaning": "وای",
+        "pos": "n."
       },
       {
         "word": "winter",
         "ipa": "/ˈwɪntər/",
-        "meaning": "زمستان"
+        "meaning": "زمستان",
+        "pos": "n."
       },
       {
         "word": "spring",
         "ipa": "/sprɪŋ/",
-        "meaning": "بهار"
+        "meaning": "بهار",
+        "pos": "n."
       },
       {
         "word": "fall",
         "ipa": "/fɔːl/",
-        "meaning": "پاییز"
+        "meaning": "پاییز",
+        "pos": "n."
       },
       {
         "word": "autumn",
         "ipa": "/ˈɔːtəm/",
-        "meaning": "پاییز"
+        "meaning": "پاییز",
+        "pos": "n."
       },
       {
         "word": "summer",
         "ipa": "/ˈsʌmər/",
-        "meaning": "تابستان"
+        "meaning": "تابستان",
+        "pos": "n."
       },
       {
         "word": "usually",
         "ipa": "/ˈjuːʒuəli/",
-        "meaning": "معمولاً"
+        "meaning": "معمولاً",
+        "pos": "adv."
       },
       {
         "word": "generally",
         "ipa": "/ˈdʒenrəli/",
-        "meaning": "به‌طور کلی / معمولاً"
+        "meaning": "به‌طور کلی / معمولاً",
+        "pos": "adv."
       },
       {
         "word": "wear",
         "ipa": "/wer/",
-        "meaning": "پوشیدن (لباس)"
+        "meaning": "پوشیدن (لباس)",
+        "pos": "v."
       },
       {
         "word": "put on",
         "ipa": "/pʊt ɑːn/",
-        "meaning": "پوشیدن (لباس)"
+        "meaning": "پوشیدن (لباس)",
+        "pos": "v."
       },
       {
         "word": "coat",
         "ipa": "/koʊt/",
-        "meaning": "کت / پالتو"
+        "meaning": "کت / پالتو",
+        "pos": "n."
       },
       {
         "word": "always",
         "ipa": "/ˈɔːlweɪz/",
-        "meaning": "همیشه"
+        "meaning": "همیشه",
+        "pos": "adv."
       },
       {
         "word": "never",
         "ipa": "/ˈnevər/",
-        "meaning": "هرگز"
+        "meaning": "هرگز",
+        "pos": "adv."
       },
       {
         "word": "match",
         "ipa": "/mætʃ/",
-        "meaning": "وصل کردن / جور کردن"
+        "meaning": "وصل کردن / جور کردن",
+        "pos": "v."
       },
       {
         "word": "connect",
         "ipa": "/kəˈnekt/",
-        "meaning": "وصل کردن"
+        "meaning": "وصل کردن",
+        "pos": "v."
       },
       {
         "word": "join",
         "ipa": "/dʒɔɪn/",
-        "meaning": "پیوستن / وصل کردن"
+        "meaning": "پیوستن / وصل کردن",
+        "pos": "v."
       },
       {
         "word": "link",
         "ipa": "/lɪŋk/",
-        "meaning": "پیوند دادن / وصل کردن"
+        "meaning": "پیوند دادن / وصل کردن",
+        "pos": "v."
       },
       {
         "word": "make",
         "ipa": "/meɪk/",
-        "meaning": "ساختن"
+        "meaning": "ساختن",
+        "pos": "n."
       },
       {
         "word": "create",
         "ipa": "/kriˈeɪt/",
-        "meaning": "ایجاد کردن"
+        "meaning": "ایجاد کردن",
+        "pos": "v."
       },
       {
         "word": "generate",
         "ipa": "/ˈdʒenəreɪt/",
-        "meaning": "تولید کردن"
+        "meaning": "تولید کردن",
+        "pos": "v."
       },
       {
         "word": "true",
         "ipa": "/truː/",
-        "meaning": "درست / راست"
+        "meaning": "درست / راست",
+        "pos": "adj."
       },
       {
         "word": "utilize",
         "ipa": "/ˈjuːtəlaɪz/",
-        "meaning": "استفاده کردن (رسمی)"
+        "meaning": "استفاده کردن (رسمی)",
+        "pos": "v."
       },
       {
         "word": "nonuse",
         "ipa": "/ˌnɑːnˈjuːs/",
-        "meaning": "عدم استفاده"
+        "meaning": "عدم استفاده",
+        "pos": "n."
       },
       {
         "word": "statements",
         "ipa": "/ˈsteɪtmənts/",
-        "meaning": "جمله‌های خبری / گزاره‌ها"
+        "meaning": "جمله‌های خبری / گزاره‌ها",
+        "pos": "n."
       },
       {
         "word": "phrase",
         "ipa": "/freɪz/",
-        "meaning": "عبارت"
+        "meaning": "عبارت",
+        "pos": "n."
       },
       {
         "word": "correctness",
         "ipa": "/kəˈrektnəs/",
-        "meaning": "درستی"
+        "meaning": "درستی",
+        "pos": "n."
       },
       {
         "word": "discover",
         "ipa": "/dɪˈskʌvər/",
-        "meaning": "کشف کردن / پیدا کردن"
+        "meaning": "کشف کردن / پیدا کردن",
+        "pos": "v."
       },
       {
         "word": "lost",
         "ipa": "/lɔːst/",
-        "meaning": "گم‌شده"
+        "meaning": "گم‌شده",
+        "pos": "n."
       },
       {
         "word": "picture",
         "ipa": "/ˈpɪktʃər/",
-        "meaning": "تصویر"
+        "meaning": "تصویر",
+        "pos": "n."
       },
       {
         "word": "photo",
         "ipa": "/ˈfoʊtoʊ/",
-        "meaning": "عکس"
+        "meaning": "عکس",
+        "pos": "n."
       },
       {
         "word": "the same",
         "ipa": "/ðə seɪm/",
-        "meaning": "یکسان / همان"
+        "meaning": "یکسان / همان",
+        "pos": "phr."
       },
       {
         "word": "else",
         "ipa": "/els/",
-        "meaning": "دیگر (غیر از آن)"
+        "meaning": "دیگر (غیر از آن)",
+        "pos": "n."
       },
       {
         "word": "Miami",
         "ipa": "/maɪˈæmi/",
-        "meaning": "میامی"
+        "meaning": "میامی",
+        "pos": "n."
       },
       {
         "word": "Rio de Janeiro",
         "ipa": "/ˌriːoʊ deɪ ʒəˈner.oʊ/",
-        "meaning": "ریو دو ژانیرو"
+        "meaning": "ریو دو ژانیرو",
+        "pos": "phr."
       },
       {
         "word": "or",
         "ipa": "/ɔːr/",
-        "meaning": "یا"
+        "meaning": "یا",
+        "pos": "conj."
       },
       {
         "word": "pick",
         "ipa": "/pɪk/",
-        "meaning": "انتخاب کردن"
+        "meaning": "انتخاب کردن",
+        "pos": "v."
       },
       {
         "word": "fake",
         "ipa": "/feɪk/",
-        "meaning": "جعلی / ساختگی"
+        "meaning": "جعلی / ساختگی",
+        "pos": "n."
       },
       {
         "word": "jacket",
         "ipa": "/ˈdʒækɪt/",
-        "meaning": "ژاکت"
+        "meaning": "ژاکت",
+        "pos": "n."
       },
       {
         "word": "wrong",
         "ipa": "/rɔːŋ/",
-        "meaning": "اشتباه / غلط"
+        "meaning": "اشتباه / غلط",
+        "pos": "adj."
       }
     ],
     "sentences": [

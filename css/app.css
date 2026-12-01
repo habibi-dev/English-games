@@ -6116,6 +6116,98 @@ img {
   white-space: nowrap;
 }
 
+/* Part-of-speech filter chips under the category row (words page). */
+.lc-pos-filters {
+  margin: 2px 0 4px;
+}
+
+.lc-pos-filters .chip-toggle {
+  min-height: 30px;
+  padding: 2px 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  font-family: ui-monospace, 'Cascadia Code', 'Segoe UI Mono', Consolas, monospace;
+}
+
+.lc-pos-btn-n.active,
+.lc-pos-btn-n[aria-pressed='true'] {
+  background: #dbeafe;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+}
+
+.lc-pos-btn-v.active,
+.lc-pos-btn-v[aria-pressed='true'] {
+  background: #dcfce7;
+  border-color: #86efac;
+  color: #15803d;
+}
+
+.lc-pos-btn-adj.active,
+.lc-pos-btn-adj[aria-pressed='true'] {
+  background: #ffedd5;
+  border-color: #fdba74;
+  color: #c2410c;
+}
+
+.lc-pos-btn-adv.active,
+.lc-pos-btn-adv[aria-pressed='true'] {
+  background: #f3e8ff;
+  border-color: #d8b4fe;
+  color: #7e22ce;
+}
+
+.lc-pos-btn-prep.active,
+.lc-pos-btn-prep[aria-pressed='true'] {
+  background: #e0e7ff;
+  border-color: #a5b4fc;
+  color: #4338ca;
+}
+
+.lc-pos-btn-conj.active,
+.lc-pos-btn-conj[aria-pressed='true'] {
+  background: #fce7f3;
+  border-color: #f9a8d4;
+  color: #be185d;
+}
+
+.lc-pos-btn-pron.active,
+.lc-pos-btn-pron[aria-pressed='true'] {
+  background: #ccfbf1;
+  border-color: #5eead4;
+  color: #0f766e;
+}
+
+.lc-pos-btn-det.active,
+.lc-pos-btn-det[aria-pressed='true'] {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #475569;
+}
+
+.lc-pos-btn-interj.active,
+.lc-pos-btn-interj[aria-pressed='true'] {
+  background: #fef3c7;
+  border-color: #fcd34d;
+  color: #b45309;
+}
+
+.lc-pos-btn-num.active,
+.lc-pos-btn-num[aria-pressed='true'] {
+  background: #ecfeff;
+  border-color: #67e8f9;
+  color: #0e7490;
+}
+
+.lc-pos-btn-phr.active,
+.lc-pos-btn-phr[aria-pressed='true'] {
+  background: #efeae6;
+  border-color: #d6c7b8;
+  color: #78716c;
+}
+
 /* The play bar and the search, stuck under the header while the list scrolls. Compact, with the least space. */
 .lc-sticky-bar {
   position: sticky;
@@ -6956,6 +7048,10 @@ body.lc-deck-session-active .lc-playbar.lc-playbar-docked {
 }
 
 .lc-deck-example-en {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
   margin: 0;
   padding-inline-end: 108px;
   font-size: 1.1rem;
@@ -6963,6 +7059,11 @@ body.lc-deck-session-active .lc-playbar.lc-playbar-docked {
   line-height: 1.5;
   color: #0f172a;
   overflow-wrap: anywhere;
+}
+
+.lc-deck-example-en .lc-pos {
+  font-size: 0.68rem;
+  padding: 1px 6px;
 }
 
 .lc-deck-example-fa {
@@ -7083,6 +7184,10 @@ body.lc-deck-session-active .lc-playbar.lc-playbar-docked {
 }
 
 .lc-deck-en {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
   margin: 0;
   font-size: clamp(1.35rem, 4.8vw, 1.75rem);
   font-weight: 700;
@@ -7090,6 +7195,13 @@ body.lc-deck-session-active .lc-playbar.lc-playbar-docked {
   letter-spacing: -0.02em;
   color: #0f172a;
   overflow-wrap: anywhere;
+}
+
+.lc-deck-en .lc-pos {
+  font-size: 0.78rem;
+  min-height: 1.45em;
+  padding: 2px 9px;
+  transform: translateY(-2px);
 }
 
 .lc-deck-card-inner:not(:has(.lc-deck-fa-block)) .lc-deck-en-block {
@@ -7241,6 +7353,99 @@ body.lc-deck-session-active .lc-playbar.lc-playbar-docked {
 .lc-word {
   font-size: 1.05rem;
   overflow-wrap: anywhere;
+}
+
+/* Dictionary-style headword + part-of-speech badge (n., v., adj., …). */
+.lc-head {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  max-width: 100%;
+}
+
+.lc-pos {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  min-height: 1.35em;
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-family: ui-monospace, 'Cascadia Code', 'Segoe UI Mono', Consolas, monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  vertical-align: middle;
+  user-select: none;
+}
+
+.lc-pos-n {
+  background: #dbeafe;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+}
+
+.lc-pos-v {
+  background: #dcfce7;
+  border-color: #86efac;
+  color: #15803d;
+}
+
+.lc-pos-adj {
+  background: #ffedd5;
+  border-color: #fdba74;
+  color: #c2410c;
+}
+
+.lc-pos-adv {
+  background: #f3e8ff;
+  border-color: #d8b4fe;
+  color: #7e22ce;
+}
+
+.lc-pos-prep {
+  background: #e0e7ff;
+  border-color: #a5b4fc;
+  color: #4338ca;
+}
+
+.lc-pos-conj {
+  background: #fce7f3;
+  border-color: #f9a8d4;
+  color: #be185d;
+}
+
+.lc-pos-pron {
+  background: #ccfbf1;
+  border-color: #5eead4;
+  color: #0f766e;
+}
+
+.lc-pos-det {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #475569;
+}
+
+.lc-pos-interj {
+  background: #fef3c7;
+  border-color: #fcd34d;
+  color: #b45309;
+}
+
+.lc-pos-num {
+  background: #ecfeff;
+  border-color: #67e8f9;
+  color: #0e7490;
+}
+
+.lc-pos-phr {
+  background: #efeae6;
+  border-color: #d6c7b8;
+  color: #78716c;
 }
 
 /* Word rows with synonyms / opposites: a bigger headword and room for the relation chips. */
@@ -7449,6 +7654,12 @@ body.lc-deck-session-active .lc-playbar.lc-playbar-docked {
   font-size: 0.92rem;
   font-weight: 600;
   line-height: 1.3;
+}
+
+.lc-rel-chip .lc-pos {
+  font-size: 0.65rem;
+  min-height: 1.25em;
+  padding: 0 5px;
 }
 
 /* The word, its pronunciation and its Persian meaning, then the small speaker. */
