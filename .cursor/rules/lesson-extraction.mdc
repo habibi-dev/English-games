@@ -1,0 +1,37 @@
+---
+description: Checklist when extracting Evolve lesson text from the book/notebook into lesson JSON — follow before and during extraction so insert does not need clarity fixes
+alwaysApply: true
+---
+
+# Lesson extraction (book → JSON)
+
+When extracting or drafting a lesson from notebook/book text, follow `.cursor/rules/new-lesson-content.mdc` in full.
+Also apply this short gate so the insert step does not have to repair broken prompts.
+
+## Before you write JSON
+
+1. Read every earlier lesson of the same book (`content/index.json` order). Collect known words, sentences, and structures.
+2. Extract **only book sentences** for practice answers and `lesson_content.sentences`. Do not invent or lightly rewrite a book line.
+3. New vocabulary = planned lesson words only (plus allowed synonym/opposite extras from the content rules). No person names in word lists or word exercises.
+
+## Practice items — must be exam-ready
+
+Every exercise item must pass `flattenLesson` / `validateQuestion` (invalid count `0`).
+
+| Type | Required |
+|------|----------|
+| All types | Non-empty `question`. Never rely on `translation` alone. |
+| `sentence_builder` | `question`: `کلمات را مرتب کن و جمله بساز.` (or `کلمات را مرتب کن.`); tiles in `word_bank`; meaning in `translation`. |
+| `grammar_correction` | `question`: `جملهٔ اشتباه را اصلاح کن.`; wrong English in `incorrect_sentence`. |
+| `voice_translation` | `presentation: "text"` only — never `"audio"`. Persian in `question`; learner speaks English. |
+| `dictation` | `presentation: "audio"` is correct here. |
+| Persian «او» | If English answer is `he`/`she` (or contracted), write `او (مرد)` / `او (زن)` in `question` / `translation` / bare «او» in `word_bank`, unless a family word already makes gender clear. |
+| Short forms | List every allowed contraction in `accepted_answers` (see content rules). Sentence builder and multiple choice keep one form only. |
+| Hints | Persian clue only; never spell or rebuild the English answer. |
+
+## Finish gate
+
+- Register/bump the lesson in `content/index.json`.
+- Confirm vocabulary entries have `word`, `ipa`, `meaning`, `pos`.
+- Confirm `flattenLesson` invalid = `0`.
+- Run `npm test`.

@@ -1,0 +1,663 @@
+{
+  "schema_version": "2.0",
+  "book": "evolve-1",
+  "lesson": "lesson-03-05",
+  "title": "Lesson 3.5 – A New Home",
+  "exercises": [
+    {
+      "id": "evolve-1-l03-05-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-05-tr-01",
+          "time_limit": 60,
+          "expected_answer": "I'm single, and I'm a student.",
+          "accepted_answers": [
+            "I am single, and I am a student.",
+            "I am single, and I'm a student.",
+            "I'm single, and I am a student."
+          ],
+          "translation": "من مجردم و دانشجو هستم.",
+          "question": "من مجردم و دانشجو هستم.",
+          "explanation": "I am می‌تواند I'm شود.",
+          "hint": "single = مجرد"
+        },
+        {
+          "id": "evolve-1-l03-05-tr-02",
+          "time_limit": 60,
+          "expected_answer": "I love soccer and parties.",
+          "translation": "من عاشق فوتبال و مهمانی‌ها هستم.",
+          "question": "من عاشق فوتبال و مهمانی‌ها هستم.",
+          "explanation": "علاقه را با I love بگو.",
+          "hint": "soccer = فوتبال"
+        },
+        {
+          "id": "evolve-1-l03-05-tr-03",
+          "time_limit": 60,
+          "expected_answer": "This is my new apartment!",
+          "translation": "این آپارتمان جدید من است!",
+          "question": "این آپارتمان جدید من است!",
+          "explanation": "با This is شروع کن.",
+          "hint": "معرفی مکان"
+        },
+        {
+          "id": "evolve-1-l03-05-tr-04",
+          "time_limit": 60,
+          "expected_answer": "It's expensive.",
+          "accepted_answers": [
+            "It is expensive."
+          ],
+          "translation": "این گران است.",
+          "question": "این گران است.",
+          "explanation": "It is می‌تواند It's شود.",
+          "hint": "expensive = گران"
+        },
+        {
+          "id": "evolve-1-l03-05-tr-05",
+          "time_limit": 60,
+          "expected_answer": "Where's a good place for a couch?",
+          "accepted_answers": [
+            "Where is a good place for a couch?"
+          ],
+          "translation": "جای مناسب برای یک کاناپه کجاست؟",
+          "question": "جای مناسب برای یک کاناپه کجاست؟",
+          "explanation": "Where is می‌تواند Where's شود.",
+          "hint": "پرسیدن مکان مناسب"
+        },
+        {
+          "id": "evolve-1-l03-05-tr-06",
+          "time_limit": 60,
+          "expected_answer": "What about this TV?",
+          "translation": "نظرت دربارهٔ این تلویزیون چیست؟",
+          "question": "نظرت دربارهٔ این تلویزیون چیست؟",
+          "explanation": "What about را برای «نظرت چیست» به کار ببر.",
+          "hint": "پرسیدن نظر"
+        },
+        {
+          "id": "evolve-1-l03-05-tr-07",
+          "time_limit": 60,
+          "expected_answer": "I agree.",
+          "translation": "موافقم.",
+          "question": "موافقم.",
+          "explanation": "جملهٔ کوتاه موافقت.",
+          "hint": "موافقت"
+        },
+        {
+          "id": "evolve-1-l03-05-tr-08",
+          "time_limit": 60,
+          "expected_answer": "I don't agree.",
+          "accepted_answers": [
+            "I do not agree."
+          ],
+          "translation": "موافق نیستم.",
+          "question": "موافق نیستم.",
+          "explanation": "do not می‌تواند don't شود.",
+          "hint": "مخالفت"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-05-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-05-vt-01",
+          "time_limit": 60,
+          "expected_answer": "It's cheap.",
+          "accepted_answers": [
+            "It is cheap."
+          ],
+          "translation": "این ارزان است.",
+          "question": "این ارزان است.",
+          "explanation": "It is می‌تواند It's شود.",
+          "hint": "cheap = ارزان"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-05-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-05-sb-01",
+          "time_limit": 60,
+          "expected_answer": "It's good for him.",
+          "translation": "این برای او (مرد) مناسب است.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "It is در این جمله کوتاه شده است.",
+          "hint": "برای مرد از him استفاده کن",
+          "word_bank": [
+            "It's",
+            "good",
+            "for",
+            "him."
+          ]
+        },
+        {
+          "id": "evolve-1-l03-05-sb-02",
+          "time_limit": 60,
+          "expected_answer": "Good idea!",
+          "translation": "فکر خوبی است!",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "این عبارت کوتاه کتاب است.",
+          "hint": "واکنش مثبت",
+          "word_bank": [
+            "Good",
+            "idea!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-05-word_translation",
+      "type": "word_translation",
+      "title": "ترجمه با کلمات فارسی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-05-wt-01",
+          "time_limit": 60,
+          "expected_answer": "In the living room.",
+          "translation": "در اتاق نشیمن.",
+          "question": "در اتاق نشیمن.",
+          "explanation": "حرف اضافه را اول بیاور.",
+          "hint": "جواب مکان",
+          "word_bank": [
+            "در",
+            "اتاق نشیمن"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-05-grammar_correction",
+      "type": "grammar_correction",
+      "title": "اصلاح جمله",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-05-gc-01",
+          "time_limit": 60,
+          "expected_answer": "I don't agree.",
+          "accepted_answers": [
+            "I do not agree."
+          ],
+          "translation": "موافق نیستم.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "با I فعل کمکی do می‌آید.",
+          "hint": "با I شکل منفی فعل کمکی می‌آید",
+          "incorrect_sentence": "I doesn't agree."
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-05-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-05-mc-01",
+          "time_limit": 60,
+          "expected_answer": "agree",
+          "question": "جای خالی را کامل کن: I don't ___.",
+          "translation": "موافق نیستم.",
+          "explanation": "فعل مخالفت را بگذار.",
+          "hint": "مخالفت",
+          "options": [
+            "agree",
+            "buy",
+            "decide",
+            "sell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-05-vocabulary",
+      "type": "vocabulary",
+      "title": "مترادف و متضاد",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-05-voc-01",
+          "time_limit": 60,
+          "question": "Opposite: single",
+          "expected_answer": "married",
+          "translation": "مجرد",
+          "explanation": "متضاد را بنویس.",
+          "hint": "single = مجرد"
+        },
+        {
+          "id": "evolve-1-l03-05-voc-02",
+          "time_limit": 60,
+          "question": "Opposite: married",
+          "expected_answer": "single",
+          "translation": "متأهل",
+          "explanation": "متضاد را بنویس.",
+          "hint": "married = متأهل"
+        },
+        {
+          "id": "evolve-1-l03-05-voc-03",
+          "time_limit": 60,
+          "question": "Opposite: expensive",
+          "expected_answer": "cheap",
+          "translation": "گران",
+          "explanation": "متضاد را بنویس.",
+          "hint": "expensive = گران"
+        },
+        {
+          "id": "evolve-1-l03-05-voc-04",
+          "time_limit": 60,
+          "question": "Opposite: cheap",
+          "expected_answer": "expensive",
+          "translation": "ارزان",
+          "explanation": "متضاد را بنویس.",
+          "hint": "cheap = ارزان"
+        },
+        {
+          "id": "evolve-1-l03-05-voc-05",
+          "time_limit": 60,
+          "question": "Opposite: important",
+          "expected_answer": "unimportant",
+          "translation": "مهم",
+          "explanation": "متضاد را بنویس.",
+          "hint": "important = مهم"
+        },
+        {
+          "id": "evolve-1-l03-05-voc-06",
+          "time_limit": 60,
+          "question": "Opposite: unimportant",
+          "expected_answer": "important",
+          "translation": "بی‌اهمیت",
+          "explanation": "متضاد را بنویس.",
+          "hint": "unimportant = بی‌اهمیت"
+        },
+        {
+          "id": "evolve-1-l03-05-voc-07",
+          "time_limit": 60,
+          "question": "Opposite: buy",
+          "expected_answer": "sell",
+          "translation": "خریدن",
+          "explanation": "متضاد را بنویس.",
+          "hint": "buy = خریدن"
+        },
+        {
+          "id": "evolve-1-l03-05-voc-08",
+          "time_limit": 60,
+          "question": "Opposite: sell",
+          "expected_answer": "buy",
+          "translation": "فروختن",
+          "explanation": "متضاد را بنویس.",
+          "hint": "sell = فروختن"
+        },
+        {
+          "id": "evolve-1-l03-05-voc-09",
+          "time_limit": 60,
+          "question": "Synonym: decide",
+          "expected_answer": "choose",
+          "translation": "تصمیم گرفتن",
+          "explanation": "مترادف را بنویس.",
+          "hint": "decide = تصمیم گرفتن"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-05-dictation",
+      "type": "dictation",
+      "title": "دیکته",
+      "presentation": "audio",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-05-dic-01",
+          "time_limit": 60,
+          "expected_answer": "buy",
+          "translation": "خریدن",
+          "question": "buy",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "خریدن",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-05-dic-02",
+          "time_limit": 60,
+          "expected_answer": "cheap",
+          "translation": "ارزان",
+          "question": "cheap",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ارزان",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-05-dic-03",
+          "time_limit": 60,
+          "expected_answer": "decide",
+          "translation": "تصمیم گرفتن",
+          "question": "decide",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "تصمیم گرفتن",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-05-dic-04",
+          "time_limit": 60,
+          "expected_answer": "dollar",
+          "translation": "دلار",
+          "question": "dollar",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دلار",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-05-dic-05",
+          "time_limit": 60,
+          "expected_answer": "expensive",
+          "translation": "گران",
+          "question": "expensive",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "گران",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-05-dic-06",
+          "time_limit": 60,
+          "expected_answer": "important",
+          "translation": "مهم",
+          "question": "important",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مهم",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-05-dic-07",
+          "time_limit": 60,
+          "expected_answer": "married",
+          "translation": "متأهل",
+          "question": "married",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "متأهل",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-05-dic-08",
+          "time_limit": 60,
+          "expected_answer": "sell",
+          "translation": "فروختن",
+          "question": "sell",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "فروختن",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-05-dic-09",
+          "time_limit": 60,
+          "expected_answer": "single",
+          "translation": "مجرد",
+          "question": "single",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مجرد",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-05-dic-10",
+          "time_limit": 60,
+          "expected_answer": "soccer",
+          "translation": "فوتبال",
+          "question": "soccer",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "فوتبال",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-05-dic-11",
+          "time_limit": 60,
+          "expected_answer": "unimportant",
+          "translation": "بی‌اهمیت",
+          "question": "unimportant",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بی‌اهمیت",
+          "presentation": "audio"
+        }
+      ]
+    }
+  ],
+  "lesson_content": {
+    "vocabulary": [
+      {
+        "word": "buy",
+        "ipa": "/baɪ/",
+        "meaning": "خریدن",
+        "pos": "v."
+      },
+      {
+        "word": "cheap",
+        "ipa": "/tʃiːp/",
+        "meaning": "ارزان",
+        "pos": "adj."
+      },
+      {
+        "word": "decide",
+        "ipa": "/dɪˈsaɪd/",
+        "meaning": "تصمیم گرفتن",
+        "pos": "v."
+      },
+      {
+        "word": "dollar",
+        "ipa": "/ˈdɑːlər/",
+        "meaning": "دلار",
+        "pos": "n."
+      },
+      {
+        "word": "expensive",
+        "ipa": "/ɪkˈspɛnsɪv/",
+        "meaning": "گران",
+        "pos": "adj."
+      },
+      {
+        "word": "important",
+        "ipa": "/ɪmˈpɔːrtənt/",
+        "meaning": "مهم",
+        "pos": "adj."
+      },
+      {
+        "word": "married",
+        "ipa": "/ˈmærid/",
+        "meaning": "متأهل",
+        "pos": "adj."
+      },
+      {
+        "word": "sell",
+        "ipa": "/sɛl/",
+        "meaning": "فروختن",
+        "pos": "v."
+      },
+      {
+        "word": "single",
+        "ipa": "/ˈsɪŋɡəl/",
+        "meaning": "مجرد",
+        "pos": "adj."
+      },
+      {
+        "word": "soccer",
+        "ipa": "/ˈsɑːkər/",
+        "meaning": "فوتبال",
+        "pos": "n."
+      },
+      {
+        "word": "unimportant",
+        "ipa": "/ˌʌnɪmˈpɔːrtənt/",
+        "meaning": "بی‌اهمیت",
+        "pos": "adj."
+      }
+    ],
+    "sentences": [
+      {
+        "en": "I'm single, and I'm a student.",
+        "fa": "من مجردم و دانشجو هستم."
+      },
+      {
+        "en": "I love soccer and parties.",
+        "fa": "من عاشق فوتبال و مهمانی‌ها هستم."
+      },
+      {
+        "en": "This is my new apartment!",
+        "fa": "این آپارتمان جدید من است!"
+      },
+      {
+        "en": "It's good for him.",
+        "fa": "این برای او (مرد) مناسب است."
+      },
+      {
+        "en": "It's expensive.",
+        "fa": "این گران است."
+      },
+      {
+        "en": "It's cheap.",
+        "fa": "این ارزان است."
+      },
+      {
+        "en": "Where's a good place for a couch?",
+        "fa": "جای مناسب برای یک کاناپه کجاست؟"
+      },
+      {
+        "en": "In the living room.",
+        "fa": "در اتاق نشیمن."
+      },
+      {
+        "en": "What about this TV?",
+        "fa": "نظرت دربارهٔ این تلویزیون چیست؟"
+      },
+      {
+        "en": "I agree.",
+        "fa": "موافقم."
+      },
+      {
+        "en": "I don't agree.",
+        "fa": "موافق نیستم."
+      },
+      {
+        "en": "Good idea!",
+        "fa": "فکر خوبی است!"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "موافقت و مخالفت",
+        "explanation": "برای گفتن «موافقم» بگو I agree. برای مخالفت بگو I don't agree. شکل don't کوتاه‌شدهٔ do not است.",
+        "examples": [
+          {
+            "en": "I agree.",
+            "fa": "موافقم."
+          },
+          {
+            "en": "I don't agree.",
+            "fa": "موافق نیستم."
+          }
+        ]
+      },
+      {
+        "title": "پرسیدن جای مناسب",
+        "explanation": "برای پرسیدن جای مناسب یک وسیله، از Where's a good place for ...? استفاده کن. هدف این است که بپرسی آن وسیله کجا خوب است.",
+        "examples": [
+          {
+            "en": "Where's a good place for a couch?",
+            "fa": "جای مناسب برای یک کاناپه کجاست؟"
+          }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "title": "یک خانهٔ جدید",
+        "lines": [
+          {
+            "en": "Hi, I'm Jason.",
+            "fa": "سلام، من Jason هستم."
+          },
+          {
+            "en": "I'm 25 years old.",
+            "fa": "من ۲۵ سال دارم."
+          },
+          {
+            "en": "I'm single, and I'm a student.",
+            "fa": "من مجردم و دانشجو هستم."
+          },
+          {
+            "en": "I love soccer and parties.",
+            "fa": "من عاشق فوتبال و مهمانی‌ها هستم."
+          },
+          {
+            "en": "This is my new apartment!",
+            "fa": "این آپارتمان جدید من است!"
+          },
+          {
+            "en": "It's good for him.",
+            "fa": "این برای او (مرد) مناسب است."
+          },
+          {
+            "en": "It's not good for him.",
+            "fa": "این برای او (مرد) مناسب نیست."
+          },
+          {
+            "en": "Where's a good place for a couch?",
+            "fa": "جای مناسب برای یک کاناپه کجاست؟"
+          },
+          {
+            "en": "In the living room.",
+            "fa": "در اتاق نشیمن."
+          },
+          {
+            "en": "What's important for Jason?",
+            "fa": "چه چیزی برای Jason مهم است؟"
+          },
+          {
+            "en": "It's $180 ($ = dollars).",
+            "fa": "قیمتش ۱۸۰ دلار است."
+          },
+          {
+            "en": "It's expensive.",
+            "fa": "این گران است."
+          },
+          {
+            "en": "It's cheap.",
+            "fa": "این ارزان است."
+          },
+          {
+            "en": "What about this TV?",
+            "fa": "نظرت دربارهٔ این تلویزیون چیست؟"
+          },
+          {
+            "en": "This TV is good for Jason.",
+            "fa": "این تلویزیون برای Jason مناسب است."
+          },
+          {
+            "en": "I agree.",
+            "fa": "موافقم."
+          },
+          {
+            "en": "I don't agree.",
+            "fa": "موافق نیستم."
+          },
+          {
+            "en": "Good idea!",
+            "fa": "فکر خوبی است!"
+          }
+        ]
+      }
+    ]
+  }
+}

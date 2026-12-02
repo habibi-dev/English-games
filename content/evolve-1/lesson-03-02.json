@@ -1,0 +1,1112 @@
+{
+  "schema_version": "2.0",
+  "book": "evolve-1",
+  "lesson": "lesson-03-02",
+  "title": "Lesson 3.2 – Is It Really a Chair?",
+  "exercises": [
+    {
+      "id": "evolve-1-l03-02-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-02-tr-01",
+          "time_limit": 60,
+          "expected_answer": "Is your house or apartment small?",
+          "translation": "آیا خانه یا آپارتمان شما کوچک است؟",
+          "question": "آیا خانه یا آپارتمان شما کوچک است؟",
+          "explanation": "سؤال را با Is your شروع کن.",
+          "hint": "سؤال بله/خیر"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-02",
+          "time_limit": 60,
+          "expected_answer": "Is your living room small?",
+          "translation": "آیا اتاق نشیمن شما کوچک است؟",
+          "question": "آیا اتاق نشیمن شما کوچک است؟",
+          "explanation": "سؤال را با Is your شروع کن.",
+          "hint": "سؤال بله/خیر"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-03",
+          "time_limit": 60,
+          "expected_answer": "Is it really small?",
+          "translation": "آیا واقعاً کوچک است؟",
+          "question": "آیا واقعاً کوچک است؟",
+          "explanation": "برای سؤال دربارهٔ یک چیز، is قبل از it می‌آید.",
+          "hint": "سؤال با it"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-04",
+          "time_limit": 60,
+          "expected_answer": "No space for big furniture?",
+          "translation": "برای اثاثیهٔ بزرگ جا ندارید؟",
+          "question": "برای اثاثیهٔ بزرگ جا ندارید؟",
+          "explanation": "این سؤال کوتاه کتاب است.",
+          "hint": "furniture = اثاثیه"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-05",
+          "time_limit": 60,
+          "expected_answer": "No dining area in your home?",
+          "translation": "در خانه‌تان فضای غذاخوری ندارید؟",
+          "question": "در خانه‌تان فضای غذاخوری ندارید؟",
+          "explanation": "جملهٔ منفیِ کوتاه کتاب است.",
+          "hint": "dining area از درس قبل"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-06",
+          "time_limit": 60,
+          "expected_answer": "No problem!",
+          "translation": "مشکلی نیست!",
+          "question": "مشکلی نیست!",
+          "explanation": "این پاسخ کوتاه کتاب است.",
+          "hint": "problem = مشکل"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-07",
+          "time_limit": 60,
+          "expected_answer": "This desk isn't just a desk.",
+          "accepted_answers": [
+            "This desk is not just a desk."
+          ],
+          "translation": "این میز فقط یک میز نیست.",
+          "question": "این میز فقط یک میز نیست.",
+          "explanation": "is not می‌تواند isn't شود.",
+          "hint": "منفی فعل be"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-08",
+          "time_limit": 60,
+          "expected_answer": "It's a desk and a bed.",
+          "accepted_answers": [
+            "It is a desk and a bed."
+          ],
+          "translation": "این هم میز تحریر است و هم تخت‌خواب.",
+          "question": "این هم میز تحریر است و هم تخت‌خواب.",
+          "explanation": "It is می‌تواند It's شود.",
+          "hint": "شکل کوتاه فعل be"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-09",
+          "time_limit": 60,
+          "expected_answer": "Then it's a couch!",
+          "accepted_answers": [
+            "Then it is a couch!"
+          ],
+          "translation": "بعد هم یک کاناپه است!",
+          "question": "بعد هم یک کاناپه است!",
+          "explanation": "It is می‌تواند It's شود.",
+          "hint": "couch = کاناپه"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-10",
+          "time_limit": 60,
+          "expected_answer": "Where's your desk? Is it in your living room?",
+          "accepted_answers": [
+            "Where is your desk? Is it in your living room?"
+          ],
+          "translation": "میز تحریرت کجاست؟ آیا در اتاق نشیمن توست؟",
+          "question": "میز تحریرت کجاست؟ آیا در اتاق نشیمن توست؟",
+          "explanation": "Where is می‌تواند Where's شود.",
+          "hint": "سؤال مکان، بعد سؤال بله/خیر"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-11",
+          "time_limit": 60,
+          "expected_answer": "No, it's in my bedroom.",
+          "accepted_answers": [
+            "No, it is in my bedroom."
+          ],
+          "translation": "نه، در اتاق‌خوابم است.",
+          "question": "نه، در اتاق‌خوابم است.",
+          "explanation": "It is می‌تواند It's شود.",
+          "hint": "شکل کوتاه فعل be"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-12",
+          "time_limit": 60,
+          "expected_answer": "Yes, it is.",
+          "translation": "بله، هست.",
+          "question": "بله، هست.",
+          "explanation": "در پاسخ کوتاه مثبت، it is را کوتاه نکن.",
+          "hint": "پاسخ کوتاه مثبت"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-13",
+          "time_limit": 60,
+          "expected_answer": "No, it isn't.",
+          "accepted_answers": [
+            "No, it is not.",
+            "No, it's not."
+          ],
+          "translation": "نه، نیست.",
+          "question": "نه، نیست.",
+          "explanation": "is not می‌تواند isn't شود.",
+          "hint": "پاسخ کوتاه منفی"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-02-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-02-vt-01",
+          "time_limit": 60,
+          "expected_answer": "It's great for college students.",
+          "accepted_answers": [
+            "It is great for college students."
+          ],
+          "translation": "برای دانشجویان کالج عالی است.",
+          "question": "برای دانشجویان کالج عالی است.",
+          "explanation": "It is می‌تواند It's شود.",
+          "hint": "شکل کوتاه فعل be"
+        },
+        {
+          "id": "evolve-1-l03-02-vt-02",
+          "time_limit": 60,
+          "expected_answer": "This couch and table are good for a small space.",
+          "translation": "این کاناپه و میز برای یک فضای کوچک مناسب‌اند.",
+          "question": "این کاناپه و میز برای یک فضای کوچک مناسب‌اند.",
+          "explanation": "جمله را کامل بگو.",
+          "hint": "couch = کاناپه؛ space = فضا"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-02-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-02-sb-01",
+          "time_limit": 60,
+          "expected_answer": "It's both!",
+          "translation": "هر دوی آن‌هاست!",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "It is در این جمله کوتاه شده است.",
+          "hint": "شکل کوتاه فعل be",
+          "word_bank": [
+            "It's",
+            "both!"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-02-sb-02",
+          "time_limit": 60,
+          "expected_answer": "Is it a big or small house?",
+          "translation": "آیا خانه‌ای بزرگ است یا کوچک؟",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "is را اول بگذار.",
+          "hint": "سؤال با it",
+          "word_bank": [
+            "Is",
+            "it",
+            "a",
+            "big",
+            "or",
+            "small",
+            "house?"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-02-sb-03",
+          "time_limit": 60,
+          "expected_answer": "First, it's a nice table for dinner.",
+          "translation": "اول، این یک میز مناسب برای شام است.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "جمله را با First شروع کن.",
+          "hint": "ترتیب زمان: اول",
+          "word_bank": [
+            "First,",
+            "it's",
+            "a",
+            "nice",
+            "table",
+            "for",
+            "dinner."
+          ]
+        },
+        {
+          "id": "evolve-1-l03-02-sb-04",
+          "time_limit": 60,
+          "expected_answer": "Is this one chair? Or two chairs?",
+          "translation": "آیا این یک صندلی است؟ یا دو صندلی؟",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "سؤال را با Is this شروع کن.",
+          "hint": "دو سؤال کوتاه",
+          "word_bank": [
+            "Is",
+            "this",
+            "one",
+            "chair?",
+            "Or",
+            "two",
+            "chairs?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-02-word_translation",
+      "type": "word_translation",
+      "title": "ترجمه با کلمات فارسی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-02-wt-01",
+          "time_limit": 60,
+          "expected_answer": "No problem!",
+          "translation": "مشکلی نیست!",
+          "question": "مشکلی نیست!",
+          "explanation": "این پاسخ کوتاه کتاب است.",
+          "hint": "problem = مشکل",
+          "word_bank": [
+            "مشکلی",
+            "نیست!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-02-grammar_correction",
+      "type": "grammar_correction",
+      "title": "اصلاح جمله",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-02-gc-01",
+          "time_limit": 60,
+          "expected_answer": "This desk isn't just a desk.",
+          "accepted_answers": [
+            "This desk is not just a desk."
+          ],
+          "translation": "این میز فقط یک میز نیست.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "برای یک میز از isn't استفاده کن.",
+          "hint": "بعد از this desk فعل مفرد است",
+          "incorrect_sentence": "This desk aren't just a desk."
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-02-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-02-mc-01",
+          "time_limit": 60,
+          "expected_answer": "Is",
+          "question": "جای خالی را کامل کن: ___ it really small?",
+          "translation": "آیا واقعاً کوچک است؟",
+          "explanation": "در سؤال، فعل be قبل از it می‌آید.",
+          "hint": "جمله سؤال بله/خیر است",
+          "options": [
+            "Is",
+            "It's",
+            "It",
+            "Are"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-02-mc-02",
+          "time_limit": 60,
+          "expected_answer": "furniture",
+          "question": "جای خالی را کامل کن: No space for big ___.",
+          "translation": "برای اثاثیهٔ بزرگ جا ندارید؟",
+          "explanation": "کلمهٔ کلیِ وسایل خانه را بگذار.",
+          "hint": "واژهٔ کلی برای وسایل خانه",
+          "options": [
+            "furniture",
+            "lamp",
+            "sink",
+            "rug"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-02-vocabulary",
+      "type": "vocabulary",
+      "title": "مترادف و متضاد",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-02-voc-01",
+          "time_limit": 60,
+          "question": "Synonym: bookcase",
+          "expected_answer": "bookshelf",
+          "translation": "قفسهٔ کتاب",
+          "explanation": "مترادف را بنویس.",
+          "hint": "bookcase = قفسهٔ کتاب"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-02",
+          "time_limit": 60,
+          "question": "Synonym: bookshelf",
+          "expected_answer": "bookcase",
+          "translation": "قفسهٔ کتاب",
+          "explanation": "مترادف را بنویس.",
+          "hint": "bookshelf = قفسهٔ کتاب"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-03",
+          "time_limit": 60,
+          "question": "Synonym: couch",
+          "expected_answer": "sofa",
+          "translation": "کاناپه، مبل راحتی",
+          "explanation": "مترادف را بنویس.",
+          "hint": "couch = کاناپه، مبل راحتی"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-04",
+          "time_limit": 60,
+          "question": "Synonym: sofa",
+          "expected_answer": "couch",
+          "translation": "مبل، کاناپه",
+          "explanation": "مترادف را بنویس.",
+          "hint": "sofa = مبل، کاناپه"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-05",
+          "time_limit": 60,
+          "question": "Synonym: refrigerator",
+          "expected_answer": "fridge",
+          "translation": "یخچال",
+          "explanation": "مترادف را بنویس.",
+          "hint": "refrigerator = یخچال"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-06",
+          "time_limit": 60,
+          "question": "Synonym: fridge",
+          "expected_answer": "refrigerator",
+          "translation": "یخچال",
+          "explanation": "مترادف را بنویس.",
+          "hint": "fridge = یخچال"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-07",
+          "time_limit": 60,
+          "question": "Synonym: television",
+          "expected_answer": "TV",
+          "translation": "تلویزیون",
+          "explanation": "مترادف را بنویس.",
+          "hint": "television = تلویزیون"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-08",
+          "time_limit": 60,
+          "question": "Synonym: TV",
+          "expected_answer": "television",
+          "translation": "تلویزیون",
+          "explanation": "مترادف را بنویس.",
+          "hint": "TV = تلویزیون"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-09",
+          "time_limit": 60,
+          "question": "Synonym: rug",
+          "expected_answer": "carpet",
+          "translation": "قالیچه، فرش کوچک",
+          "explanation": "مترادف را بنویس.",
+          "hint": "rug = قالیچه، فرش کوچک"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-10",
+          "time_limit": 60,
+          "question": "Synonym: carpet",
+          "expected_answer": "rug",
+          "translation": "فرش",
+          "explanation": "مترادف را بنویس.",
+          "hint": "carpet = فرش"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-11",
+          "time_limit": 60,
+          "question": "Synonym: lamp",
+          "expected_answer": "light",
+          "translation": "چراغ، آباژور",
+          "explanation": "مترادف را بنویس.",
+          "hint": "lamp = چراغ، آباژور"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-12",
+          "time_limit": 60,
+          "question": "Synonym: light",
+          "expected_answer": "lamp",
+          "translation": "چراغ، نور",
+          "explanation": "مترادف را بنویس.",
+          "hint": "light = چراغ، نور"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-13",
+          "time_limit": 60,
+          "question": "Synonym: just",
+          "expected_answer": "only",
+          "translation": "فقط، صرفاً",
+          "explanation": "مترادف را بنویس.",
+          "hint": "just = فقط، صرفاً"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-14",
+          "time_limit": 60,
+          "question": "Synonym: only",
+          "expected_answer": "just",
+          "translation": "فقط",
+          "explanation": "مترادف را بنویس.",
+          "hint": "only = فقط"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-15",
+          "time_limit": 60,
+          "question": "Synonym: problem",
+          "expected_answer": "trouble",
+          "translation": "مشکل",
+          "explanation": "مترادف را بنویس.",
+          "hint": "problem = مشکل"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-16",
+          "time_limit": 60,
+          "question": "Synonym: trouble",
+          "expected_answer": "problem",
+          "translation": "مشکل",
+          "explanation": "مترادف را بنویس.",
+          "hint": "trouble = مشکل"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-17",
+          "time_limit": 60,
+          "question": "Opposite: big",
+          "expected_answer": "small",
+          "translation": "بزرگ",
+          "explanation": "متضاد را بنویس.",
+          "hint": "big = بزرگ"
+        },
+        {
+          "id": "evolve-1-l03-02-voc-18",
+          "time_limit": 60,
+          "question": "Opposite: small",
+          "expected_answer": "big",
+          "translation": "کوچک",
+          "explanation": "متضاد را بنویس.",
+          "hint": "small = کوچک"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-02-dictation",
+      "type": "dictation",
+      "title": "دیکته",
+      "presentation": "audio",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-02-dic-01",
+          "time_limit": 60,
+          "expected_answer": "big",
+          "translation": "بزرگ",
+          "question": "big",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بزرگ",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-02",
+          "time_limit": 60,
+          "expected_answer": "bookcase",
+          "translation": "قفسهٔ کتاب",
+          "question": "bookcase",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "قفسهٔ کتاب",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-03",
+          "time_limit": 60,
+          "expected_answer": "bookshelf",
+          "translation": "قفسهٔ کتاب",
+          "question": "bookshelf",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "قفسهٔ کتاب",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-04",
+          "time_limit": 60,
+          "expected_answer": "carpet",
+          "translation": "فرش",
+          "question": "carpet",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "فرش",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-05",
+          "time_limit": 60,
+          "expected_answer": "couch",
+          "translation": "کاناپه، مبل راحتی",
+          "question": "couch",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "کاناپه، مبل راحتی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-06",
+          "time_limit": 60,
+          "expected_answer": "fridge",
+          "translation": "یخچال",
+          "question": "fridge",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "یخچال",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-07",
+          "time_limit": 60,
+          "expected_answer": "furniture",
+          "translation": "اثاثیه، مبلمان",
+          "question": "furniture",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "اثاثیه، مبلمان",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-08",
+          "time_limit": 60,
+          "expected_answer": "just",
+          "translation": "فقط، صرفاً",
+          "question": "just",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "فقط، صرفاً",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-09",
+          "time_limit": 60,
+          "expected_answer": "lamp",
+          "translation": "چراغ، آباژور",
+          "question": "lamp",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "چراغ، آباژور",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-10",
+          "time_limit": 60,
+          "expected_answer": "light",
+          "translation": "چراغ، نور",
+          "question": "light",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "چراغ، نور",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-11",
+          "time_limit": 60,
+          "expected_answer": "only",
+          "translation": "فقط",
+          "question": "only",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "فقط",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-12",
+          "time_limit": 60,
+          "expected_answer": "problem",
+          "translation": "مشکل",
+          "question": "problem",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مشکل",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-13",
+          "time_limit": 60,
+          "expected_answer": "refrigerator",
+          "translation": "یخچال",
+          "question": "refrigerator",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "یخچال",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-14",
+          "time_limit": 60,
+          "expected_answer": "rug",
+          "translation": "قالیچه، فرش کوچک",
+          "question": "rug",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "قالیچه، فرش کوچک",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-15",
+          "time_limit": 60,
+          "expected_answer": "sink",
+          "translation": "سینک",
+          "question": "sink",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "سینک",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-16",
+          "time_limit": 60,
+          "expected_answer": "small",
+          "translation": "کوچک",
+          "question": "small",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "کوچک",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-17",
+          "time_limit": 60,
+          "expected_answer": "sofa",
+          "translation": "مبل، کاناپه",
+          "question": "sofa",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مبل، کاناپه",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-18",
+          "time_limit": 60,
+          "expected_answer": "space",
+          "translation": "فضا، جا",
+          "question": "space",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "فضا، جا",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-19",
+          "time_limit": 60,
+          "expected_answer": "television",
+          "translation": "تلویزیون",
+          "question": "television",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "تلویزیون",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-20",
+          "time_limit": 60,
+          "expected_answer": "time",
+          "translation": "وقت، زمان",
+          "question": "time",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "وقت، زمان",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-21",
+          "time_limit": 60,
+          "expected_answer": "trouble",
+          "translation": "مشکل",
+          "question": "trouble",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مشکل",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-02-dic-22",
+          "time_limit": 60,
+          "expected_answer": "TV",
+          "translation": "تلویزیون",
+          "question": "TV",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "تلویزیون",
+          "presentation": "audio"
+        }
+      ]
+    }
+  ],
+  "lesson_content": {
+    "vocabulary": [
+      {
+        "word": "big",
+        "ipa": "/bɪɡ/",
+        "meaning": "بزرگ",
+        "pos": "adj."
+      },
+      {
+        "word": "bookcase",
+        "ipa": "/ˈbʊkˌkeɪs/",
+        "meaning": "قفسهٔ کتاب",
+        "pos": "n."
+      },
+      {
+        "word": "bookshelf",
+        "ipa": "/ˈbʊkˌʃɛlf/",
+        "meaning": "قفسهٔ کتاب",
+        "pos": "n."
+      },
+      {
+        "word": "carpet",
+        "ipa": "/ˈkɑːrpɪt/",
+        "meaning": "فرش",
+        "pos": "n."
+      },
+      {
+        "word": "couch",
+        "ipa": "/kaʊtʃ/",
+        "meaning": "کاناپه، مبل راحتی",
+        "pos": "n."
+      },
+      {
+        "word": "fridge",
+        "ipa": "/frɪdʒ/",
+        "meaning": "یخچال",
+        "pos": "n."
+      },
+      {
+        "word": "furniture",
+        "ipa": "/ˈfɝːnɪtʃər/",
+        "meaning": "اثاثیه، مبلمان",
+        "pos": "n."
+      },
+      {
+        "word": "just",
+        "ipa": "/dʒʌst/",
+        "meaning": "فقط، صرفاً",
+        "pos": "adv."
+      },
+      {
+        "word": "lamp",
+        "ipa": "/læmp/",
+        "meaning": "چراغ، آباژور",
+        "pos": "n."
+      },
+      {
+        "word": "light",
+        "ipa": "/laɪt/",
+        "meaning": "چراغ، نور",
+        "pos": "n."
+      },
+      {
+        "word": "only",
+        "ipa": "/ˈoʊnli/",
+        "meaning": "فقط",
+        "pos": "adv."
+      },
+      {
+        "word": "problem",
+        "ipa": "/ˈprɑːbləm/",
+        "meaning": "مشکل",
+        "pos": "n."
+      },
+      {
+        "word": "refrigerator",
+        "ipa": "/rɪˈfrɪdʒəˌreɪtər/",
+        "meaning": "یخچال",
+        "pos": "n."
+      },
+      {
+        "word": "rug",
+        "ipa": "/rʌɡ/",
+        "meaning": "قالیچه، فرش کوچک",
+        "pos": "n."
+      },
+      {
+        "word": "sink",
+        "ipa": "/sɪŋk/",
+        "meaning": "سینک",
+        "pos": "n."
+      },
+      {
+        "word": "small",
+        "ipa": "/smɔːl/",
+        "meaning": "کوچک",
+        "pos": "adj."
+      },
+      {
+        "word": "sofa",
+        "ipa": "/ˈsoʊfə/",
+        "meaning": "مبل، کاناپه",
+        "pos": "n."
+      },
+      {
+        "word": "space",
+        "ipa": "/speɪs/",
+        "meaning": "فضا، جا",
+        "pos": "n."
+      },
+      {
+        "word": "television",
+        "ipa": "/ˈtɛləˌvɪʒən/",
+        "meaning": "تلویزیون",
+        "pos": "n."
+      },
+      {
+        "word": "time",
+        "ipa": "/taɪm/",
+        "meaning": "وقت، زمان",
+        "pos": "n."
+      },
+      {
+        "word": "trouble",
+        "ipa": "/ˈtrʌbəl/",
+        "meaning": "مشکل",
+        "pos": "n."
+      },
+      {
+        "word": "TV",
+        "ipa": "/ˌtiːˈviː/",
+        "meaning": "تلویزیون",
+        "pos": "n."
+      }
+    ],
+    "sentences": [
+      {
+        "en": "Is your house or apartment small?",
+        "fa": "آیا خانه یا آپارتمان شما کوچک است؟"
+      },
+      {
+        "en": "Is your living room small?",
+        "fa": "آیا اتاق نشیمن شما کوچک است؟"
+      },
+      {
+        "en": "Is it really small?",
+        "fa": "آیا واقعاً کوچک است؟"
+      },
+      {
+        "en": "Is it a big or small house?",
+        "fa": "آیا خانه‌ای بزرگ است یا کوچک؟"
+      },
+      {
+        "en": "No space for big furniture?",
+        "fa": "برای اثاثیهٔ بزرگ جا ندارید؟"
+      },
+      {
+        "en": "No dining area in your home?",
+        "fa": "در خانه‌تان فضای غذاخوری ندارید؟"
+      },
+      {
+        "en": "No problem!",
+        "fa": "مشکلی نیست!"
+      },
+      {
+        "en": "This desk isn't just a desk.",
+        "fa": "این میز فقط یک میز نیست."
+      },
+      {
+        "en": "It's a desk and a bed.",
+        "fa": "این هم میز تحریر است و هم تخت‌خواب."
+      },
+      {
+        "en": "It's great for college students.",
+        "fa": "برای دانشجویان کالج عالی است."
+      },
+      {
+        "en": "It's both!",
+        "fa": "هر دوی آن‌هاست!"
+      },
+      {
+        "en": "Is this one chair? Or two chairs?",
+        "fa": "آیا این یک صندلی است؟ یا دو صندلی؟"
+      },
+      {
+        "en": "This couch and table are good for a small space.",
+        "fa": "این کاناپه و میز برای یک فضای کوچک مناسب‌اند."
+      },
+      {
+        "en": "First, it's a nice table for dinner.",
+        "fa": "اول، این یک میز مناسب برای شام است."
+      },
+      {
+        "en": "Then it's a couch!",
+        "fa": "بعد هم یک کاناپه است!"
+      },
+      {
+        "en": "Where's your desk? Is it in your living room?",
+        "fa": "میز تحریرت کجاست؟ آیا در اتاق نشیمن توست؟"
+      },
+      {
+        "en": "No, it's in my bedroom.",
+        "fa": "نه، در اتاق‌خوابم است."
+      },
+      {
+        "en": "Yes, it is.",
+        "fa": "بله، هست."
+      },
+      {
+        "en": "No, it isn't.",
+        "fa": "نه، نیست."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "سؤال بله/خیر با Is it",
+        "explanation": "برای پرسیدن دربارهٔ یک چیز، is را قبل از it می‌آوریم: Is it ...? هدف این است که دربارهٔ یک وسیله یا یک جا سؤال بله/خیر بپرسی.",
+        "examples": [
+          {
+            "en": "Is it really small?",
+            "fa": "آیا واقعاً کوچک است؟"
+          },
+          {
+            "en": "Is it a big or small house?",
+            "fa": "آیا خانه‌ای بزرگ است یا کوچک؟"
+          }
+        ]
+      },
+      {
+        "title": "پاسخ کوتاه با it",
+        "explanation": "در پاسخ کوتاه مثبت بگو Yes, it is. شکل Yes, it's در پایان پاسخ کوتاه درست نیست. در پاسخ منفی بگو No, it isn't.",
+        "examples": [
+          {
+            "en": "Yes, it is.",
+            "fa": "بله، هست."
+          },
+          {
+            "en": "No, it isn't.",
+            "fa": "نه، نیست."
+          }
+        ]
+      },
+      {
+        "title": "منفی با isn't",
+        "explanation": "برای منفی کردن جمله دربارهٔ یک چیز، بعد از is از not استفاده کن. شکل کوتاه is not برابر isn't است.",
+        "examples": [
+          {
+            "en": "This desk isn't just a desk.",
+            "fa": "این میز فقط یک میز نیست."
+          }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "title": "جا ندارید؟ مشکلی نیست!",
+        "lines": [
+          {
+            "en": "No Space? No Problem!",
+            "fa": "جا ندارید؟ مشکلی نیست!"
+          },
+          {
+            "en": "Is your house or apartment small?",
+            "fa": "آیا خانه یا آپارتمان شما کوچک است؟"
+          },
+          {
+            "en": "Is it really small?",
+            "fa": "آیا واقعاً کوچک است؟"
+          },
+          {
+            "en": "No space for big furniture?",
+            "fa": "برای اثاثیهٔ بزرگ جا ندارید؟"
+          },
+          {
+            "en": "No problem!",
+            "fa": "مشکلی نیست!"
+          },
+          {
+            "en": "It's time for smart furniture ...",
+            "fa": "وقتِ استفاده از اثاثیهٔ هوشمندانه است..."
+          },
+          {
+            "en": "This desk isn't just a desk.",
+            "fa": "این میز فقط یک میز نیست."
+          },
+          {
+            "en": "It's a desk and a bed.",
+            "fa": "این هم میز تحریر است و هم تخت‌خواب."
+          },
+          {
+            "en": "It's great for college students.",
+            "fa": "برای دانشجویان کالج عالی است."
+          },
+          {
+            "en": "Is this one chair? Or two chairs?",
+            "fa": "آیا این یک صندلی است؟ یا دو صندلی؟"
+          },
+          {
+            "en": "It's both!",
+            "fa": "هر دوی آن‌هاست!"
+          },
+          {
+            "en": "It's one big chair for you, or it's two small chairs for you and a friend.",
+            "fa": "این یک صندلی بزرگ برای شماست، یا دو صندلی کوچک برای شما و یک دوستتان است."
+          },
+          {
+            "en": "It's not one chair, it's two chairs!",
+            "fa": "این یک صندلی نیست؛ دو صندلی است!"
+          },
+          {
+            "en": "Is your living room small?",
+            "fa": "آیا اتاق نشیمن شما کوچک است؟"
+          },
+          {
+            "en": "No dining area in your home?",
+            "fa": "در خانه‌تان فضای غذاخوری ندارید؟"
+          },
+          {
+            "en": "This couch and table are good for a small space.",
+            "fa": "این کاناپه و میز برای یک فضای کوچک مناسب‌اند."
+          },
+          {
+            "en": "First, it's a nice table for dinner.",
+            "fa": "اول، این یک میز مناسب برای شام است."
+          },
+          {
+            "en": "Then it's a couch!",
+            "fa": "بعد هم یک کاناپه است!"
+          }
+        ]
+      },
+      {
+        "title": "تمرین کتاب",
+        "lines": [
+          {
+            "en": "Their house isn't old. It's new.",
+            "fa": "خانهٔ آن‌ها قدیمی نیست. جدید است."
+          },
+          {
+            "en": "Oh. Is it a big or small house?",
+            "fa": "اوه. آیا خانه‌ای بزرگ است یا کوچک؟"
+          },
+          {
+            "en": "Where's Toronto? Is it in the United States?",
+            "fa": "تورنتو کجاست؟ آیا در ایالات متحده است؟"
+          },
+          {
+            "en": "No, it's in Canada.",
+            "fa": "نه، در کاناداست."
+          },
+          {
+            "en": "We're in your kitchen. It's really cool.",
+            "fa": "ما در آشپزخانهٔ شما هستیم. واقعاً جالب است."
+          },
+          {
+            "en": "Thanks. It's small, but it's really nice.",
+            "fa": "ممنون. کوچک است، اما واقعاً زیباست."
+          },
+          {
+            "en": "Where's your desk? Is it in your living room?",
+            "fa": "میز تحریرت کجاست؟ آیا در اتاق نشیمن توست؟"
+          },
+          {
+            "en": "No, it's in my bedroom.",
+            "fa": "نه، در اتاق‌خوابم است."
+          }
+        ]
+      }
+    ]
+  }
+}

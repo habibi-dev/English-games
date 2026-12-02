@@ -1,0 +1,753 @@
+{
+  "schema_version": "2.0",
+  "book": "evolve-1",
+  "lesson": "lesson-03-04",
+  "title": "Lesson 3.4 – Home-share",
+  "exercises": [
+    {
+      "id": "evolve-1-l03-04-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-04-tr-01",
+          "time_limit": 60,
+          "expected_answer": "Where is it?",
+          "translation": "آن کجاست؟",
+          "question": "آن کجاست؟",
+          "explanation": "Where را برای مکان به کار ببر.",
+          "hint": "سؤال مکان"
+        },
+        {
+          "id": "evolve-1-l03-04-tr-02",
+          "time_limit": 60,
+          "expected_answer": "How many bathrooms are in the house?",
+          "translation": "چند حمام در خانه وجود دارد؟",
+          "question": "چند حمام در خانه وجود دارد؟",
+          "explanation": "How many قبل از اسم جمع می‌آید.",
+          "hint": "پرسیدن تعداد"
+        },
+        {
+          "id": "evolve-1-l03-04-tr-03",
+          "time_limit": 60,
+          "expected_answer": "How many bedrooms and bathrooms are in it?",
+          "translation": "چند اتاق‌خواب و چند حمام در آن وجود دارد؟",
+          "question": "چند اتاق‌خواب و چند حمام در آن وجود دارد؟",
+          "explanation": "اسم‌ها بعد از How many جمع‌اند.",
+          "hint": "پرسیدن تعداد"
+        },
+        {
+          "id": "evolve-1-l03-04-tr-04",
+          "time_limit": 60,
+          "expected_answer": "How old are they?",
+          "translation": "آن‌ها چند سال دارند؟",
+          "question": "آن‌ها چند سال دارند؟",
+          "explanation": "همان الگوی سن در درس‌های قبل.",
+          "hint": "پرسیدن سن"
+        },
+        {
+          "id": "evolve-1-l03-04-tr-05",
+          "time_limit": 60,
+          "expected_answer": "Are they students?",
+          "translation": "آیا آن‌ها دانشجو هستند؟",
+          "question": "آیا آن‌ها دانشجو هستند؟",
+          "explanation": "با they از Are استفاده کن.",
+          "hint": "سؤال بله/خیر"
+        },
+        {
+          "id": "evolve-1-l03-04-tr-06",
+          "time_limit": 60,
+          "expected_answer": "Is it big?",
+          "translation": "آیا بزرگ است؟",
+          "question": "آیا بزرگ است؟",
+          "explanation": "is قبل از it می‌آید.",
+          "hint": "سؤال بله/خیر با it"
+        },
+        {
+          "id": "evolve-1-l03-04-tr-07",
+          "time_limit": 60,
+          "expected_answer": "Are you a student?",
+          "translation": "آیا شما دانشجو هستید؟",
+          "question": "آیا شما دانشجو هستید؟",
+          "explanation": "با you از Are استفاده کن.",
+          "hint": "سؤال بله/خیر"
+        },
+        {
+          "id": "evolve-1-l03-04-tr-08",
+          "time_limit": 60,
+          "expected_answer": "Four people live in the house now.",
+          "translation": "اکنون چهار نفر در خانه زندگی می‌کنند.",
+          "question": "اکنون چهار نفر در خانه زندگی می‌کنند.",
+          "explanation": "تعداد را اول بیاور.",
+          "hint": "جملهٔ خبری"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-04-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-04-vt-01",
+          "time_limit": 60,
+          "expected_answer": "Who are they?",
+          "translation": "آن‌ها چه کسانی هستند؟",
+          "question": "آن‌ها چه کسانی هستند؟",
+          "explanation": "Who را برای «چه کسی» به کار ببر.",
+          "hint": "پرسیدن هویت"
+        },
+        {
+          "id": "evolve-1-l03-04-vt-02",
+          "time_limit": 60,
+          "expected_answer": "How many people are in the house?",
+          "translation": "چند نفر در خانه هستند؟",
+          "question": "چند نفر در خانه هستند؟",
+          "explanation": "How many people فاعل سؤال است.",
+          "hint": "پرسیدن تعداد آدم‌ها"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-04-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-04-sb-01",
+          "time_limit": 60,
+          "expected_answer": "How many people live in the house?",
+          "translation": "چند نفر در خانه زندگی می‌کنند؟",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "How many را اول بگذار.",
+          "hint": "پرسیدن تعداد",
+          "word_bank": [
+            "How",
+            "many",
+            "people",
+            "live",
+            "in",
+            "the",
+            "house?"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-04-sb-02",
+          "time_limit": 60,
+          "expected_answer": "Two are students.",
+          "translation": "دو نفر دانشجو هستند.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "عدد را اول بگذار.",
+          "hint": "جملهٔ خبری کوتاه",
+          "word_bank": [
+            "Two",
+            "are",
+            "students."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-04-word_translation",
+      "type": "word_translation",
+      "title": "ترجمه با کلمات فارسی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-04-wt-01",
+          "time_limit": 60,
+          "expected_answer": "How many people are in the house?",
+          "translation": "چند نفر در خانه هستند؟",
+          "question": "چند نفر در خانه هستند؟",
+          "explanation": "How many people را اول بیاور.",
+          "hint": "پرسیدن تعداد",
+          "word_bank": [
+            "چند",
+            "نفر",
+            "در",
+            "خانه",
+            "هستند؟"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-04-grammar_correction",
+      "type": "grammar_correction",
+      "title": "اصلاح جمله",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-04-gc-01",
+          "time_limit": 60,
+          "expected_answer": "How many bathrooms are in the house?",
+          "translation": "چند حمام در خانه وجود دارد؟",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "bathroom را جمع کن.",
+          "hint": "بعد از How many اسم جمع می‌آید",
+          "incorrect_sentence": "How many bathroom are in the house?"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-04-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-04-mc-01",
+          "time_limit": 60,
+          "expected_answer": "old",
+          "question": "جای خالی را کامل کن: How ___ are they?",
+          "translation": "آن‌ها چند سال دارند؟",
+          "explanation": "عبارت سن را کامل کن.",
+          "hint": "سؤال دربارهٔ سن است",
+          "options": [
+            "old",
+            "many",
+            "where",
+            "who"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-04-vocabulary",
+      "type": "vocabulary",
+      "title": "مترادف و متضاد",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-04-voc-01",
+          "time_limit": 60,
+          "question": "Synonym: ad",
+          "expected_answer": "advertisement",
+          "translation": "آگهی",
+          "explanation": "مترادف را بنویس.",
+          "hint": "ad = آگهی"
+        },
+        {
+          "id": "evolve-1-l03-04-voc-02",
+          "time_limit": 60,
+          "question": "Synonym: advertisement",
+          "expected_answer": "ad",
+          "translation": "آگهی",
+          "explanation": "مترادف را بنویس.",
+          "hint": "advertisement = آگهی"
+        },
+        {
+          "id": "evolve-1-l03-04-voc-03",
+          "time_limit": 60,
+          "question": "Synonym: pet",
+          "expected_answer": "animal",
+          "translation": "حیوان خانگی",
+          "explanation": "مترادف را بنویس.",
+          "hint": "pet = حیوان خانگی"
+        },
+        {
+          "id": "evolve-1-l03-04-voc-04",
+          "time_limit": 60,
+          "question": "Synonym: animal",
+          "expected_answer": "pet",
+          "translation": "حیوان",
+          "explanation": "مترادف را بنویس.",
+          "hint": "animal = حیوان"
+        },
+        {
+          "id": "evolve-1-l03-04-voc-05",
+          "time_limit": 60,
+          "question": "Opposite: owner",
+          "expected_answer": "tenant",
+          "translation": "مالک",
+          "explanation": "متضاد را بنویس.",
+          "hint": "owner = مالک"
+        },
+        {
+          "id": "evolve-1-l03-04-voc-06",
+          "time_limit": 60,
+          "question": "Opposite: tenant",
+          "expected_answer": "owner",
+          "translation": "مستأجر",
+          "explanation": "متضاد را بنویس.",
+          "hint": "tenant = مستأجر"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-04-dictation",
+      "type": "dictation",
+      "title": "دیکته",
+      "presentation": "audio",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-04-dic-01",
+          "time_limit": 60,
+          "expected_answer": "ad",
+          "translation": "آگهی",
+          "question": "ad",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "آگهی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-02",
+          "time_limit": 60,
+          "expected_answer": "advertisement",
+          "translation": "آگهی",
+          "question": "advertisement",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "آگهی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-03",
+          "time_limit": 60,
+          "expected_answer": "animal",
+          "translation": "حیوان",
+          "question": "animal",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "حیوان",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-04",
+          "time_limit": 60,
+          "expected_answer": "contact",
+          "translation": "اطلاعات تماس",
+          "question": "contact",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "اطلاعات تماس",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-05",
+          "time_limit": 60,
+          "expected_answer": "dear",
+          "translation": "عزیز؛ شروع نامهٔ رسمی",
+          "question": "dear",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "عزیز؛ شروع نامهٔ رسمی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-06",
+          "time_limit": 60,
+          "expected_answer": "email",
+          "translation": "ایمیل",
+          "question": "email",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "ایمیل",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-07",
+          "time_limit": 60,
+          "expected_answer": "home-share",
+          "translation": "خانهٔ اشتراکی",
+          "question": "home-share",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "خانهٔ اشتراکی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-08",
+          "time_limit": 60,
+          "expected_answer": "how many",
+          "translation": "چند تا",
+          "question": "how many",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "چند تا",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-09",
+          "time_limit": 60,
+          "expected_answer": "minute",
+          "translation": "دقیقه",
+          "question": "minute",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "دقیقه",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-10",
+          "time_limit": 60,
+          "expected_answer": "owner",
+          "translation": "مالک",
+          "question": "owner",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مالک",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-11",
+          "time_limit": 60,
+          "expected_answer": "pet",
+          "translation": "حیوان خانگی",
+          "question": "pet",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "حیوان خانگی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-12",
+          "time_limit": 60,
+          "expected_answer": "sincerely",
+          "translation": "با احترام؛ پایان نامهٔ رسمی",
+          "question": "sincerely",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "با احترام؛ پایان نامهٔ رسمی",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-04-dic-13",
+          "time_limit": 60,
+          "expected_answer": "tenant",
+          "translation": "مستأجر",
+          "question": "tenant",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "مستأجر",
+          "presentation": "audio"
+        }
+      ]
+    }
+  ],
+  "lesson_content": {
+    "vocabulary": [
+      {
+        "word": "ad",
+        "ipa": "/æd/",
+        "meaning": "آگهی",
+        "pos": "n."
+      },
+      {
+        "word": "advertisement",
+        "ipa": "/ˌædvərˈtaɪzmənt/",
+        "meaning": "آگهی",
+        "pos": "n."
+      },
+      {
+        "word": "animal",
+        "ipa": "/ˈænɪməl/",
+        "meaning": "حیوان",
+        "pos": "n."
+      },
+      {
+        "word": "contact",
+        "ipa": "/ˈkɑːnˌtækt/",
+        "meaning": "اطلاعات تماس",
+        "pos": "n."
+      },
+      {
+        "word": "dear",
+        "ipa": "/dɪr/",
+        "meaning": "عزیز؛ شروع نامهٔ رسمی",
+        "pos": "interj."
+      },
+      {
+        "word": "email",
+        "ipa": "/ˈiːmeɪl/",
+        "meaning": "ایمیل",
+        "pos": "n."
+      },
+      {
+        "word": "home-share",
+        "ipa": "/ˈhoʊm ˌʃɛr/",
+        "meaning": "خانهٔ اشتراکی",
+        "pos": "n."
+      },
+      {
+        "word": "how many",
+        "ipa": "/ˌhaʊ ˈmɛni/",
+        "meaning": "چند تا",
+        "pos": "phr."
+      },
+      {
+        "word": "minute",
+        "ipa": "/ˈmɪnɪt/",
+        "meaning": "دقیقه",
+        "pos": "n."
+      },
+      {
+        "word": "owner",
+        "ipa": "/ˈoʊnər/",
+        "meaning": "مالک",
+        "pos": "n."
+      },
+      {
+        "word": "pet",
+        "ipa": "/pɛt/",
+        "meaning": "حیوان خانگی",
+        "pos": "n."
+      },
+      {
+        "word": "sincerely",
+        "ipa": "/sɪnˈsɪrli/",
+        "meaning": "با احترام؛ پایان نامهٔ رسمی",
+        "pos": "adv."
+      },
+      {
+        "word": "tenant",
+        "ipa": "/ˈtɛnənt/",
+        "meaning": "مستأجر",
+        "pos": "n."
+      }
+    ],
+    "sentences": [
+      {
+        "en": "Where is it?",
+        "fa": "آن کجاست؟"
+      },
+      {
+        "en": "How many bathrooms are in the house?",
+        "fa": "چند حمام در خانه وجود دارد؟"
+      },
+      {
+        "en": "How many people live in the house?",
+        "fa": "چند نفر در خانه زندگی می‌کنند؟"
+      },
+      {
+        "en": "How many bedrooms and bathrooms are in it?",
+        "fa": "چند اتاق‌خواب و چند حمام در آن وجود دارد؟"
+      },
+      {
+        "en": "How many people are in the house?",
+        "fa": "چند نفر در خانه هستند؟"
+      },
+      {
+        "en": "Who are they?",
+        "fa": "آن‌ها چه کسانی هستند؟"
+      },
+      {
+        "en": "How old are they?",
+        "fa": "آن‌ها چند سال دارند؟"
+      },
+      {
+        "en": "Are they students?",
+        "fa": "آیا آن‌ها دانشجو هستند؟"
+      },
+      {
+        "en": "Is it big?",
+        "fa": "آیا بزرگ است؟"
+      },
+      {
+        "en": "Are you a student?",
+        "fa": "آیا شما دانشجو هستید؟"
+      },
+      {
+        "en": "Four people live in the house now.",
+        "fa": "اکنون چهار نفر در خانه زندگی می‌کنند."
+      },
+      {
+        "en": "Two are students.",
+        "fa": "دو نفر دانشجو هستند."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "سؤال تعداد با How many",
+        "explanation": "How many را برای پرسیدن تعداد یک اسم قابل‌شمارش می‌آوریم. بعد از آن اسم معمولاً جمع است و بعد are می‌آید. هدف این است که تعداد را بپرسی.",
+        "examples": [
+          {
+            "en": "How many bathrooms are in the house?",
+            "fa": "چند حمام در خانه وجود دارد؟"
+          },
+          {
+            "en": "How many people live in the house?",
+            "fa": "چند نفر در خانه زندگی می‌کنند؟"
+          }
+        ]
+      },
+      {
+        "title": "سؤال هویت با Who",
+        "explanation": "Who را برای پرسیدن «چه کسی» به کار می‌بریم. Who are they یعنی آن‌ها چه کسانی هستند.",
+        "examples": [
+          {
+            "en": "Who are they?",
+            "fa": "آن‌ها چه کسانی هستند؟"
+          }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "title": "آگهی خانهٔ اشتراکی",
+        "lines": [
+          {
+            "en": "One bedroom, with furniture, in a five-bedroom house.",
+            "fa": "یک اتاق‌خواب، همراه با اثاثیه، در خانه‌ای پنج‌خوابه."
+          },
+          {
+            "en": "Great for a student.",
+            "fa": "مناسب برای یک دانشجو."
+          },
+          {
+            "en": "Fifteen minutes from Morden College.",
+            "fa": "پانزده دقیقه تا کالج Morden."
+          },
+          {
+            "en": "No pets.",
+            "fa": "نگهداری حیوان خانگی مجاز نیست."
+          },
+          {
+            "en": "From March 1.",
+            "fa": "از اول مارس."
+          },
+          {
+            "en": "$650 a month.",
+            "fa": "ماهی ۶۵۰ دلار."
+          },
+          {
+            "en": "Contact: John Redmond at jredmond@bestmail.com",
+            "fa": "تماس: John Redmond"
+          }
+        ]
+      },
+      {
+        "title": "ایمیل‌ها",
+        "lines": [
+          {
+            "en": "Dear Mr. Redmond,",
+            "fa": "آقای Redmond عزیز،"
+          },
+          {
+            "en": "This email is about your home-share in Burnaby.",
+            "fa": "این ایمیل دربارهٔ خانهٔ اشتراکی شما در Burnaby است."
+          },
+          {
+            "en": "Where is it?",
+            "fa": "آن کجاست؟"
+          },
+          {
+            "en": "Is it big?",
+            "fa": "آیا بزرگ است؟"
+          },
+          {
+            "en": "How many bathrooms are in the house?",
+            "fa": "چند حمام در خانه وجود دارد؟"
+          },
+          {
+            "en": "Thank you,",
+            "fa": "با تشکر،"
+          },
+          {
+            "en": "The house is on Grafton Street in Burnaby.",
+            "fa": "خانه در خیابان Grafton در Burnaby است."
+          },
+          {
+            "en": "It's very big, with two bathrooms.",
+            "fa": "خانه بسیار بزرگ است و دو حمام دارد."
+          },
+          {
+            "en": "One bathroom is next to the kitchen and one bathroom is next to the bedroom in my ad.",
+            "fa": "یک حمام کنار آشپزخانه است و حمام دیگر کنار اتاق‌خوابِ آگهی است."
+          },
+          {
+            "en": "Are you a student?",
+            "fa": "آیا شما دانشجو هستید؟"
+          },
+          {
+            "en": "Sincerely,",
+            "fa": "با احترام،"
+          },
+          {
+            "en": "Thanks for your email.",
+            "fa": "از ایمیلتان ممنونم."
+          },
+          {
+            "en": "Yes, I'm a student.",
+            "fa": "بله، من دانشجو هستم."
+          },
+          {
+            "en": "How many people live in the house?",
+            "fa": "چند نفر در خانه زندگی می‌کنند؟"
+          },
+          {
+            "en": "Who are they?",
+            "fa": "آن‌ها چه کسانی هستند؟"
+          },
+          {
+            "en": "How old are they?",
+            "fa": "آن‌ها چند سال دارند؟"
+          },
+          {
+            "en": "Four people live in the house now.",
+            "fa": "اکنون چهار نفر در خانه زندگی می‌کنند."
+          },
+          {
+            "en": "Two are students.",
+            "fa": "دو نفر دانشجو هستند."
+          },
+          {
+            "en": "They are 20 and 22 years old.",
+            "fa": "آن‌ها ۲۰ و ۲۲ سال دارند."
+          },
+          {
+            "en": "Two are not students.",
+            "fa": "دو نفر دانشجو نیستند."
+          },
+          {
+            "en": "Mr. Johnson is 36 years old, and Mrs. Smith is 71.",
+            "fa": "آقای Johnson سی‌وشش ساله است و خانم Smith هفتاد و یک سال دارد."
+          },
+          {
+            "en": "She is my wife's mother.",
+            "fa": "او (زن) مادر همسر من است."
+          },
+          {
+            "en": "How many bedrooms and bathrooms are in it?",
+            "fa": "چند اتاق‌خواب و چند حمام در آن وجود دارد؟"
+          },
+          {
+            "en": "How many people are in the house?",
+            "fa": "چند نفر در خانه هستند؟"
+          },
+          {
+            "en": "Are they students?",
+            "fa": "آیا آن‌ها دانشجو هستند؟"
+          },
+          {
+            "en": "I'm a student at Morden College, and I'm 22.",
+            "fa": "من دانشجوی کالج Morden هستم و ۲۲ سال دارم."
+          },
+          {
+            "en": "Thank you for your email.",
+            "fa": "از ایمیل شما متشکرم."
+          },
+          {
+            "en": "The house is on Bond Street.",
+            "fa": "خانه در خیابان Bond است."
+          },
+          {
+            "en": "It's big, with four bedrooms, three bathrooms, and a big kitchen.",
+            "fa": "خانه بزرگ است و چهار اتاق‌خواب، سه حمام و یک آشپزخانهٔ بزرگ دارد."
+          },
+          {
+            "en": "Three people live in the house now.",
+            "fa": "اکنون سه نفر در خانه زندگی می‌کنند."
+          },
+          {
+            "en": "They are students at Morden College.",
+            "fa": "آن‌ها دانشجوی کالج Morden هستند."
+          },
+          {
+            "en": "They are your age — 22.",
+            "fa": "آن‌ها هم‌سن شما هستند؛ ۲۲ ساله."
+          }
+        ]
+      }
+    ]
+  }
+}

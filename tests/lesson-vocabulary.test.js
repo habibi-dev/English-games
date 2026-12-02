@@ -103,6 +103,10 @@ test('every vocabulary entry has a dictionary-style part-of-speech label', () =>
     'lesson-02-04.json',
     'lesson-02-05.json',
     'lesson-03-01.json',
+    'lesson-03-02.json',
+    'lesson-03-03.json',
+    'lesson-03-04.json',
+    'lesson-03-05.json',
   ];
   for (const file of files) {
     const lesson = JSON.parse(readFileSync(new URL(`../content/evolve-1/${file}`, import.meta.url), 'utf8'));

@@ -1,0 +1,794 @@
+{
+  "schema_version": "2.0",
+  "book": "evolve-1",
+  "lesson": "lesson-03-03",
+  "title": "Lesson 3.3 – Coffee or Tea?",
+  "exercises": [
+    {
+      "id": "evolve-1-l03-03-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-03-tr-01",
+          "time_limit": 60,
+          "expected_answer": "Coffee or tea?",
+          "translation": "قهوه یا چای؟",
+          "question": "قهوه یا چای؟",
+          "explanation": "or بین دو گزینه می‌آید.",
+          "hint": "پیشنهاد یکی از دو نوشیدنی"
+        },
+        {
+          "id": "evolve-1-l03-03-tr-02",
+          "time_limit": 60,
+          "expected_answer": "Coffee, please.",
+          "translation": "قهوه، لطفاً.",
+          "question": "قهوه، لطفاً.",
+          "explanation": "please درخواست را مؤدبانه می‌کند.",
+          "hint": "درخواست مؤدبانه"
+        },
+        {
+          "id": "evolve-1-l03-03-tr-03",
+          "time_limit": 60,
+          "expected_answer": "Sugar?",
+          "translation": "شکر؟",
+          "question": "شکر؟",
+          "explanation": "این سؤال کوتاه کتاب است.",
+          "hint": "پیشنهاد کوتاه"
+        },
+        {
+          "id": "evolve-1-l03-03-tr-04",
+          "time_limit": 60,
+          "expected_answer": "Yes, please.",
+          "translation": "بله، لطفاً.",
+          "question": "بله، لطفاً.",
+          "explanation": "برای قبول پیشنهاد.",
+          "hint": "قبول مؤدبانه"
+        },
+        {
+          "id": "evolve-1-l03-03-tr-05",
+          "time_limit": 60,
+          "expected_answer": "Sure.",
+          "translation": "حتماً.",
+          "question": "حتماً.",
+          "explanation": "Sure در این درس به‌جای بلهٔ غیررسمی است.",
+          "hint": "پاسخ مثبت غیررسمی"
+        },
+        {
+          "id": "evolve-1-l03-03-tr-06",
+          "time_limit": 60,
+          "expected_answer": "Here you are.",
+          "translation": "بفرمایید.",
+          "question": "بفرمایید.",
+          "explanation": "عبارت کتاب هنگام دادن چیزی.",
+          "hint": "وقتی چیزی را می‌دهی"
+        },
+        {
+          "id": "evolve-1-l03-03-tr-07",
+          "time_limit": 60,
+          "expected_answer": "Wow, this is a big cup!",
+          "translation": "وای، این فنجان بزرگی است!",
+          "question": "وای، این فنجان بزرگی است!",
+          "explanation": "جملهٔ کتاب دربارهٔ اندازهٔ فنجان.",
+          "hint": "cup = فنجان"
+        },
+        {
+          "id": "evolve-1-l03-03-tr-08",
+          "time_limit": 60,
+          "expected_answer": "They are small!",
+          "accepted_answers": [
+            "They're small!"
+          ],
+          "translation": "آن‌ها کوچک‌اند!",
+          "question": "آن‌ها کوچک‌اند!",
+          "explanation": "They are می‌تواند They're شود.",
+          "hint": "جمع"
+        },
+        {
+          "id": "evolve-1-l03-03-tr-09",
+          "time_limit": 60,
+          "expected_answer": "Sorry, I don't understand. What's a biscuit?",
+          "accepted_answers": [
+            "Sorry, I do not understand. What's a biscuit?",
+            "Sorry, I don't understand. What is a biscuit?",
+            "Sorry, I do not understand. What is a biscuit?"
+          ],
+          "translation": "ببخشید، متوجه نمی‌شوم. بیسکویت چیست؟",
+          "question": "ببخشید، متوجه نمی‌شوم. بیسکویت چیست؟",
+          "explanation": "don't و what's شکل کوتاه‌اند.",
+          "hint": "اول نفهمیدن، بعد پرسیدن معنی"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-03-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-03-vt-01",
+          "time_limit": 60,
+          "expected_answer": "No, thanks.",
+          "translation": "نه، ممنون.",
+          "question": "نه، ممنون.",
+          "explanation": "برای رد کردن پیشنهاد.",
+          "hint": "رد مؤدبانه"
+        },
+        {
+          "id": "evolve-1-l03-03-vt-02",
+          "time_limit": 60,
+          "expected_answer": "A cookie, please.",
+          "translation": "یک کلوچه، لطفاً.",
+          "question": "یک کلوچه، لطفاً.",
+          "explanation": "درخواست را با please مؤدبانه کن.",
+          "hint": "cookie = کلوچه"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-03-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-03-sb-01",
+          "time_limit": 60,
+          "expected_answer": "With milk?",
+          "translation": "با شیر؟",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "حرف اضافه را اول بگذار.",
+          "hint": "سؤال کوتاه دربارهٔ شیر",
+          "word_bank": [
+            "With",
+            "milk?"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-03-sb-02",
+          "time_limit": 60,
+          "expected_answer": "A cookie, please.",
+          "translation": "یک کلوچه، لطفاً.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "please در پایان می‌آید.",
+          "hint": "cookie = کلوچه",
+          "word_bank": [
+            "A",
+            "cookie,",
+            "please."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-03-word_translation",
+      "type": "word_translation",
+      "title": "ترجمه با کلمات فارسی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-03-wt-01",
+          "time_limit": 60,
+          "expected_answer": "Yes, please.",
+          "translation": "بله، لطفاً.",
+          "question": "بله، لطفاً.",
+          "explanation": "برای قبول پیشنهاد.",
+          "hint": "قبول مؤدبانه",
+          "word_bank": [
+            "بله،",
+            "لطفاً"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-03-grammar_correction",
+      "type": "grammar_correction",
+      "title": "اصلاح جمله",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-03-gc-01",
+          "time_limit": 60,
+          "expected_answer": "Coffee or tea?",
+          "translation": "قهوه یا چای؟",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "برای انتخاب از or استفاده کن.",
+          "hint": "انتخاب بین دو چیز",
+          "incorrect_sentence": "Coffee and tea?"
+        },
+        {
+          "id": "evolve-1-l03-03-gc-02",
+          "time_limit": 60,
+          "expected_answer": "Sorry, I don't understand. What's a biscuit?",
+          "accepted_answers": [
+            "Sorry, I do not understand. What's a biscuit?",
+            "Sorry, I don't understand. What is a biscuit?",
+            "Sorry, I do not understand. What is a biscuit?"
+          ],
+          "translation": "ببخشید، متوجه نمی‌شوم. بیسکویت چیست؟",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "با I فعل کمکی do می‌آید.",
+          "hint": "با I شکل منفی فعل کمکی می‌آید",
+          "incorrect_sentence": "Sorry, I doesn't understand. What's a biscuit?"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-03-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-03-mc-01",
+          "time_limit": 60,
+          "expected_answer": "tea",
+          "question": "جای خالی را کامل کن: Coffee or ___?",
+          "translation": "قهوه یا چای؟",
+          "explanation": "گزینه را از عبارت کتاب انتخاب کن.",
+          "hint": "عبارت پیشنهاد در گفت‌وگوی کتاب",
+          "options": [
+            "tea",
+            "milk",
+            "sugar",
+            "cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-03-vocabulary",
+      "type": "vocabulary",
+      "title": "مترادف و متضاد",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-03-voc-01",
+          "time_limit": 60,
+          "question": "Synonym: cookie",
+          "expected_answer": "biscuit",
+          "translation": "کلوچه",
+          "explanation": "مترادف را بنویس.",
+          "hint": "cookie = کلوچه"
+        },
+        {
+          "id": "evolve-1-l03-03-voc-02",
+          "time_limit": 60,
+          "question": "Synonym: biscuit",
+          "expected_answer": "cookie",
+          "translation": "بیسکویت",
+          "explanation": "مترادف را بنویس.",
+          "hint": "biscuit = بیسکویت"
+        },
+        {
+          "id": "evolve-1-l03-03-voc-03",
+          "time_limit": 60,
+          "question": "Synonym: cup",
+          "expected_answer": "mug",
+          "translation": "فنجان",
+          "explanation": "مترادف را بنویس.",
+          "hint": "cup = فنجان"
+        },
+        {
+          "id": "evolve-1-l03-03-voc-04",
+          "time_limit": 60,
+          "question": "Synonym: mug",
+          "expected_answer": "cup",
+          "translation": "لیوان دسته‌دار",
+          "explanation": "مترادف را بنویس.",
+          "hint": "mug = لیوان دسته‌دار"
+        },
+        {
+          "id": "evolve-1-l03-03-voc-05",
+          "time_limit": 60,
+          "question": "Synonym: offer",
+          "expected_answer": "suggest",
+          "translation": "پیشنهاد دادن، تعارف کردن",
+          "explanation": "مترادف را بنویس.",
+          "hint": "offer = پیشنهاد دادن، تعارف کردن"
+        },
+        {
+          "id": "evolve-1-l03-03-voc-06",
+          "time_limit": 60,
+          "question": "Synonym: suggest",
+          "expected_answer": "offer",
+          "translation": "پیشنهاد کردن",
+          "explanation": "مترادف را بنویس.",
+          "hint": "suggest = پیشنهاد کردن"
+        },
+        {
+          "id": "evolve-1-l03-03-voc-07",
+          "time_limit": 60,
+          "question": "Opposite: accept",
+          "expected_answer": "refuse",
+          "translation": "پذیرفتن",
+          "explanation": "متضاد را بنویس.",
+          "hint": "accept = پذیرفتن"
+        },
+        {
+          "id": "evolve-1-l03-03-voc-08",
+          "time_limit": 60,
+          "question": "Opposite: refuse",
+          "expected_answer": "accept",
+          "translation": "رد کردن",
+          "explanation": "متضاد را بنویس.",
+          "hint": "refuse = رد کردن"
+        },
+        {
+          "id": "evolve-1-l03-03-voc-09",
+          "time_limit": 60,
+          "question": "Synonym: sure",
+          "expected_answer": "yes",
+          "translation": "حتماً، البته",
+          "explanation": "مترادف را بنویس.",
+          "hint": "sure = حتماً، البته"
+        },
+        {
+          "id": "evolve-1-l03-03-voc-10",
+          "time_limit": 60,
+          "question": "Synonym: yeah",
+          "expected_answer": "yes",
+          "translation": "آره",
+          "explanation": "مترادف را بنویس.",
+          "hint": "yeah = آره"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-03-dictation",
+      "type": "dictation",
+      "title": "دیکته",
+      "presentation": "audio",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-03-dic-01",
+          "time_limit": 60,
+          "expected_answer": "accept",
+          "translation": "پذیرفتن",
+          "question": "accept",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پذیرفتن",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-02",
+          "time_limit": 60,
+          "expected_answer": "biscuit",
+          "translation": "بیسکویت",
+          "question": "biscuit",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بیسکویت",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-03",
+          "time_limit": 60,
+          "expected_answer": "coffee",
+          "translation": "قهوه",
+          "question": "coffee",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "قهوه",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-04",
+          "time_limit": 60,
+          "expected_answer": "cookie",
+          "translation": "کلوچه",
+          "question": "cookie",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "کلوچه",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-05",
+          "time_limit": 60,
+          "expected_answer": "cup",
+          "translation": "فنجان",
+          "question": "cup",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "فنجان",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-06",
+          "time_limit": 60,
+          "expected_answer": "here you are",
+          "translation": "بفرمایید",
+          "question": "here you are",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "بفرمایید",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-07",
+          "time_limit": 60,
+          "expected_answer": "milk",
+          "translation": "شیر",
+          "question": "milk",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "شیر",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-08",
+          "time_limit": 60,
+          "expected_answer": "mug",
+          "translation": "لیوان دسته‌دار",
+          "question": "mug",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "لیوان دسته‌دار",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-09",
+          "time_limit": 60,
+          "expected_answer": "offer",
+          "translation": "پیشنهاد دادن، تعارف کردن",
+          "question": "offer",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پیشنهاد دادن، تعارف کردن",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-10",
+          "time_limit": 60,
+          "expected_answer": "refuse",
+          "translation": "رد کردن",
+          "question": "refuse",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "رد کردن",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-11",
+          "time_limit": 60,
+          "expected_answer": "snack",
+          "translation": "میان‌وعده",
+          "question": "snack",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "میان‌وعده",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-12",
+          "time_limit": 60,
+          "expected_answer": "sugar",
+          "translation": "شکر",
+          "question": "sugar",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "شکر",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-13",
+          "time_limit": 60,
+          "expected_answer": "suggest",
+          "translation": "پیشنهاد کردن",
+          "question": "suggest",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "پیشنهاد کردن",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-14",
+          "time_limit": 60,
+          "expected_answer": "sure",
+          "translation": "حتماً، البته",
+          "question": "sure",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "حتماً، البته",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-15",
+          "time_limit": 60,
+          "expected_answer": "tea",
+          "translation": "چای",
+          "question": "tea",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "چای",
+          "presentation": "audio"
+        },
+        {
+          "id": "evolve-1-l03-03-dic-16",
+          "time_limit": 60,
+          "expected_answer": "yeah",
+          "translation": "آره",
+          "question": "yeah",
+          "explanation": "واژه را با املای درست بنویس.",
+          "hint": "آره",
+          "presentation": "audio"
+        }
+      ]
+    }
+  ],
+  "lesson_content": {
+    "vocabulary": [
+      {
+        "word": "accept",
+        "ipa": "/əkˈsɛpt/",
+        "meaning": "پذیرفتن",
+        "pos": "v."
+      },
+      {
+        "word": "biscuit",
+        "ipa": "/ˈbɪskɪt/",
+        "meaning": "بیسکویت",
+        "pos": "n."
+      },
+      {
+        "word": "coffee",
+        "ipa": "/ˈkɑːfi/",
+        "meaning": "قهوه",
+        "pos": "n."
+      },
+      {
+        "word": "cookie",
+        "ipa": "/ˈkʊki/",
+        "meaning": "کلوچه",
+        "pos": "n."
+      },
+      {
+        "word": "cup",
+        "ipa": "/kʌp/",
+        "meaning": "فنجان",
+        "pos": "n."
+      },
+      {
+        "word": "here you are",
+        "ipa": "/ˌhɪr ju ˈɑːr/",
+        "meaning": "بفرمایید",
+        "pos": "phr."
+      },
+      {
+        "word": "milk",
+        "ipa": "/mɪlk/",
+        "meaning": "شیر",
+        "pos": "n."
+      },
+      {
+        "word": "mug",
+        "ipa": "/mʌɡ/",
+        "meaning": "لیوان دسته‌دار",
+        "pos": "n."
+      },
+      {
+        "word": "offer",
+        "ipa": "/ˈɔːfər/",
+        "meaning": "پیشنهاد دادن، تعارف کردن",
+        "pos": "v."
+      },
+      {
+        "word": "refuse",
+        "ipa": "/rɪˈfjuːz/",
+        "meaning": "رد کردن",
+        "pos": "v."
+      },
+      {
+        "word": "snack",
+        "ipa": "/snæk/",
+        "meaning": "میان‌وعده",
+        "pos": "n."
+      },
+      {
+        "word": "sugar",
+        "ipa": "/ˈʃʊɡər/",
+        "meaning": "شکر",
+        "pos": "n."
+      },
+      {
+        "word": "suggest",
+        "ipa": "/səɡˈdʒɛst/",
+        "meaning": "پیشنهاد کردن",
+        "pos": "v."
+      },
+      {
+        "word": "sure",
+        "ipa": "/ʃʊr/",
+        "meaning": "حتماً، البته",
+        "pos": "interj."
+      },
+      {
+        "word": "tea",
+        "ipa": "/tiː/",
+        "meaning": "چای",
+        "pos": "n."
+      },
+      {
+        "word": "yeah",
+        "ipa": "/jɛə/",
+        "meaning": "آره",
+        "pos": "interj."
+      }
+    ],
+    "sentences": [
+      {
+        "en": "Coffee or tea?",
+        "fa": "قهوه یا چای؟"
+      },
+      {
+        "en": "Coffee, please.",
+        "fa": "قهوه، لطفاً."
+      },
+      {
+        "en": "With milk?",
+        "fa": "با شیر؟"
+      },
+      {
+        "en": "No, thanks.",
+        "fa": "نه، ممنون."
+      },
+      {
+        "en": "Yes, please.",
+        "fa": "بله، لطفاً."
+      },
+      {
+        "en": "Sugar?",
+        "fa": "شکر؟"
+      },
+      {
+        "en": "A cookie, please.",
+        "fa": "یک کلوچه، لطفاً."
+      },
+      {
+        "en": "Sure.",
+        "fa": "حتماً."
+      },
+      {
+        "en": "Here you are.",
+        "fa": "بفرمایید."
+      },
+      {
+        "en": "Wow, this is a big cup!",
+        "fa": "وای، این فنجان بزرگی است!"
+      },
+      {
+        "en": "They are small!",
+        "fa": "آن‌ها کوچک‌اند!"
+      },
+      {
+        "en": "Sorry, I don't understand. What's a biscuit?",
+        "fa": "ببخشید، متوجه نمی‌شوم. بیسکویت چیست؟"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "پیشنهاد نوشیدنی یا خوراکی",
+        "explanation": "برای تعارفِ ساده می‌توانی سؤال را کوتاه بگویی. هدف این است که به کسی نوشیدنی یا خوراکی پیشنهاد بدهی.",
+        "examples": [
+          {
+            "en": "Coffee or tea?",
+            "fa": "قهوه یا چای؟"
+          },
+          {
+            "en": "With milk?",
+            "fa": "با شیر؟"
+          },
+          {
+            "en": "Sugar?",
+            "fa": "شکر؟"
+          }
+        ]
+      },
+      {
+        "title": "پذیرفتن یا رد کردن پیشنهاد",
+        "explanation": "برای قبول مؤدبانه از please استفاده کن. برای رد مؤدبانه بگو No, thanks. در گفتار غیررسمی Sure یعنی حتماً.",
+        "examples": [
+          {
+            "en": "Coffee, please.",
+            "fa": "قهوه، لطفاً."
+          },
+          {
+            "en": "Yes, please.",
+            "fa": "بله، لطفاً."
+          },
+          {
+            "en": "No, thanks.",
+            "fa": "نه، ممنون."
+          },
+          {
+            "en": "A cookie, please.",
+            "fa": "یک کلوچه، لطفاً."
+          },
+          {
+            "en": "Sure.",
+            "fa": "حتماً."
+          }
+        ]
+      },
+      {
+        "title": "پرسیدن معنی واژه‌ای که نمی‌فهمیم",
+        "explanation": "اگر واژه‌ای را نفهمیدی، اول بگو متوجه نمی‌شوی و بعد معنی را بپرس.",
+        "examples": [
+          {
+            "en": "Sorry, I don't understand. What's a biscuit?",
+            "fa": "ببخشید، متوجه نمی‌شوم. بیسکویت چیست؟"
+          }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "title": "قهوه یا چای؟",
+        "lines": [
+          {
+            "en": "Coffee or tea?",
+            "fa": "قهوه یا چای؟"
+          },
+          {
+            "en": "Coffee, please.",
+            "fa": "قهوه، لطفاً."
+          },
+          {
+            "en": "With milk?",
+            "fa": "با شیر؟"
+          },
+          {
+            "en": "No, thanks.",
+            "fa": "نه، ممنون."
+          },
+          {
+            "en": "Here you are.",
+            "fa": "بفرمایید."
+          },
+          {
+            "en": "Thanks. Wow, this is a big cup!",
+            "fa": "ممنون. وای، این فنجان بزرگی است!"
+          },
+          {
+            "en": "Sugar?",
+            "fa": "شکر؟"
+          },
+          {
+            "en": "Yes, please.",
+            "fa": "بله، لطفاً."
+          },
+          {
+            "en": "One? Two?",
+            "fa": "یکی؟ دو تا؟"
+          },
+          {
+            "en": "In that cup? Six! No. Two, please.",
+            "fa": "توی آن فنجان؟ شش تا! نه. دو تا، لطفاً."
+          },
+          {
+            "en": "Just two.",
+            "fa": "فقط دو تا."
+          },
+          {
+            "en": "Cookies!",
+            "fa": "کلوچه‌ها!"
+          },
+          {
+            "en": "They are small!",
+            "fa": "آن‌ها کوچک‌اند!"
+          },
+          {
+            "en": "Next to the big cup, yeah — they're really small! But sure. A cookie, please.",
+            "fa": "کنار آن فنجان بزرگ، آره — واقعاً کوچک‌اند! اما حتماً. یک کلوچه، لطفاً."
+          },
+          {
+            "en": "Thank you.",
+            "fa": "متشکرم."
+          },
+          {
+            "en": "Sorry, I don't understand. What's a biscuit?",
+            "fa": "ببخشید، متوجه نمی‌شوم. بیسکویت چیست؟"
+          }
+        ]
+      }
+    ]
+  }
+}
