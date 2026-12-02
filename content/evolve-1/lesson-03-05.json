@@ -309,6 +309,9 @@
           "time_limit": 60,
           "question": "Synonym: decide",
           "expected_answer": "choose",
+          "accepted_answers": [
+            "pick"
+          ],
           "translation": "تصمیم گرفتن",
           "explanation": "مترادف را بنویس.",
           "hint": "decide = تصمیم گرفتن"

@@ -13,6 +13,7 @@ Also apply this short gate so the insert step does not have to repair broken pro
 1. Read every earlier lesson of the same book (`content/index.json` order). Collect known words, sentences, and structures.
 2. Extract **only book sentences** for practice answers and `lesson_content.sentences`. Do not invent or lightly rewrite a book line.
 3. New vocabulary = planned lesson words only (plus allowed synonym/opposite extras from the content rules). No person names in word lists or word exercises.
+4. From this lesson backward, check every new word against earlier lessons. If an earlier lesson already has a clear synonym or opposite, add a `Synonym:` or `Opposite:` exercise here. Do not copy that earlier word into this lesson's vocabulary again.
 
 ## Practice items — must be exam-ready
 

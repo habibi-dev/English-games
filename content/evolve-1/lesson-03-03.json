@@ -341,6 +341,15 @@
           "translation": "آره",
           "explanation": "مترادف را بنویس.",
           "hint": "yeah = آره"
+        },
+        {
+          "id": "evolve-1-l03-03-voc-11",
+          "time_limit": 60,
+          "question": "Synonym: snack",
+          "expected_answer": "refreshments",
+          "translation": "میان‌وعده",
+          "explanation": "مترادف را بنویس.",
+          "hint": "snack = میان‌وعده"
         }
       ]
     },

@@ -31,6 +31,11 @@ their grammar rules and examples, and their sentence structures.
   and of the earlier lessons of the same book. Each one found is written down as a `Synonym: <word>` or
   `Opposite: <word>` vocabulary exercise item, so the study page shows it. An earlier lesson's word that is a synonym
   or antonym of a new word is added to the new word this way, too.
+- **Walk backward through the book.** When a lesson is written, start from that lesson and go back through every
+  earlier lesson, in order. For each new word of this lesson (including a synonym or opposite extra just added),
+  look at the earlier lessons' vocabulary. If an earlier lesson already has a clear synonym or opposite, add the
+  `Synonym:` or `Opposite:` exercise here. If it has more than one, put the others in `accepted_answers`. Do not
+  copy that earlier word into this lesson's vocabulary again.
 - **Every new word that can have a synonym or an opposite gets one or two of them** (verbs, adjectives, adverbs and other
   words with a clear everyday synonym or opposite; not names, and not words where no synonym or opposite makes sense).
   Order of choice: first a synonym or opposite from the book (earlier lessons or this lesson); if there is none, add a
