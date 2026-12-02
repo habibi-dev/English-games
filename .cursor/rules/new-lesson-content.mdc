@@ -152,6 +152,24 @@ their grammar rules and examples, and their sentence structures.
 
 - Every new word of the lesson appears in the practice exercises.
 - Practice sentences are book sentences only (see section 2, "Only sentences from the book").
+- **Clear, loadable prompts (mandatory).** Every practice item must load in the exam with a clear task. An item that
+  fails `flattenLesson` / `validateQuestion` (empty `question`, wrong presentation, and so on) is dropped from the
+  mission and must be fixed before the lesson is finished.
+  - Every item has a non-empty `question` string. Do not rely on `translation` alone.
+  - `sentence_builder`: set `question` to a Persian instruction such as `کلمات را مرتب کن و جمله بساز.` (or the shorter
+    `کلمات را مرتب کن.`). The English tiles stay in `word_bank`; the Persian meaning stays in `translation`.
+  - `grammar_correction`: set `question` to `جملهٔ اشتباه را اصلاح کن.` and put the wrong English in
+    `incorrect_sentence` (the app shows that sentence in the answer box).
+  - `voice_translation`: the exercise (or item) `presentation` must be `text`, never `audio`. The learner reads Persian
+    and speaks English. `audio` is only for `dictation` listening items. A voice item with Persian-only `question` and
+    `presentation: "audio"` is invalid and will not load.
+  - **Gender-clear Persian «او».** When the English answer uses `he` / `she` (or `He's` / `She's`, …) and the Persian
+    prompt or `translation` uses «او», mark the gender in the Persian: `او (مرد)` or `او (زن)`. Do the same in a
+    `word_bank` chip that is bare «او». Skip the mark when a family word already makes the gender clear (`پسر`, `دختر`,
+    `برادر`, `خواهر`, `پدر`, `مادر`, `شوهر`, …) or when «او» is already marked. Dictation, vocabulary and multiple-choice
+    prompts that are not Persian «او» sentences do not need this mark.
+  - After writing or changing practice items, confirm `flattenLesson` reports **zero** invalid items for that lesson
+    (same check the app uses when loading the exam).
 - Every answer that can be shortened has all of its forms in `accepted_answers`, so the learner can answer in any
   correct form. The app compares the text exactly, so a form that is not listed is marked wrong.
   - Pronoun + be: `I am` = `I'm`; `you are`, `we are`, `they are` = `you're`, `we're`, `they're`; `he is`, `she is`,
@@ -203,5 +221,7 @@ their grammar rules and examples, and their sentence structures.
 - Lesson titles must follow the existing naming of the book.
 - Before finishing a new or changed lesson, confirm every `lesson_content.vocabulary` entry has `word`, `ipa`,
   `meaning`, and a valid `pos` (see Part of speech above).
+- Before finishing, confirm every practice item is loadable: `flattenLesson` invalid count is `0`, every item has a
+  clear `question`, `voice_translation` uses `presentation: "text"`, and gendered «او» prompts follow section 4.
 - Run `npm test` before finishing. A test that fails because of these rules is a real problem to fix, not a number to
   change.

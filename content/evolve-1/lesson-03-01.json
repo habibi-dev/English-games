@@ -72,8 +72,8 @@
           "accepted_answers": [
             "She is our cat."
           ],
-          "translation": "او گربه ماست.",
-          "question": "او گربه ماست.",
+          "translation": "او (زن) گربه ماست.",
+          "question": "او (زن) گربه ماست.",
           "explanation": "our یعنی مال ما؛ cat یعنی گربه.",
           "hint": "cat = گربه"
         },
@@ -111,7 +111,7 @@
           "accepted_answers": [
             "She is our cat."
           ],
-          "translation": "او گربه ماست.",
+          "translation": "او (زن) گربه ماست.",
           "hint": "cat = گربه",
           "word_bank": [
             "او (زن)",
@@ -153,7 +153,7 @@
       "id": "evolve-1-l03-01-voice_translation",
       "type": "voice_translation",
       "title": "ترجمه با صدا",
-      "presentation": "audio",
+      "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
@@ -181,8 +181,8 @@
           "accepted_answers": [
             "She is our cat."
           ],
-          "translation": "او گربه ماست.",
-          "question": "او گربه ماست.",
+          "translation": "او (زن) گربه ماست.",
+          "question": "او (زن) گربه ماست.",
           "explanation": "our + cat",
           "hint": "cat = گربه"
         }
@@ -207,7 +207,8 @@
             "windows",
             "are",
             "old."
-          ]
+          ],
+          "question": "کلمات را مرتب کن و جمله بساز."
         },
         {
           "id": "evolve-1-l03-01-sb-02",
@@ -225,20 +226,22 @@
             "with",
             "two",
             "windows."
-          ]
+          ],
+          "question": "کلمات را مرتب کن و جمله بساز."
         },
         {
           "id": "evolve-1-l03-01-sb-03",
           "time_limit": 60,
           "expected_answer": "She's our cat.",
-          "translation": "او گربه ماست.",
+          "translation": "او (زن) گربه ماست.",
           "explanation": "She's = She is",
           "hint": "cat = گربه",
           "word_bank": [
             "She's",
             "our",
             "cat."
-          ]
+          ],
+          "question": "کلمات را مرتب کن و جمله بساز."
         }
       ]
     },
