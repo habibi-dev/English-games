@@ -4,7 +4,7 @@
 
 // The version of the app. Change it on every release: the browser sees a new service worker (so the installed
 // app updates), and the cache of the old version is deleted when the new one activates.
-const VERSION = '2026-12-03.01';
+const VERSION = '2026-12-03.02';
 const CACHE = `english-quest-${VERSION}`;
 
 /** Same-origin assets to cache on install so the shell and course files open without a live network. */
@@ -42,6 +42,7 @@ const PRECACHE = [
   './js/progress/lesson-unlock.js',
   './js/progress/mission-report.js',
   './js/progress/player.js',
+  './js/progress/practice-reminder.js',
   './js/progress/report.js',
   './js/progress/spaced-repetition.js',
   './js/progress/tracker.js',
@@ -60,6 +61,7 @@ const PRECACHE = [
   './js/ui/native-feel.js',
   './js/ui/play.js',
   './js/ui/prompt.js',
+  './js/ui/reminders.js',
   './js/ui/reports.js',
   './js/ui/result-card.js',
   './js/ui/result-stage.js',
@@ -93,6 +95,21 @@ self.addEventListener('activate', (event) => {
         if (key !== CACHE) await caches.delete(key);
       }
       await self.clients.claim();
+    })(),
+  );
+});
+
+// A tap on the practice reminder opens the app, or brings it forward when it is already open.
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const target = new URL(event.notification.data?.url || './', self.location.href).href;
+  event.waitUntil(
+    (async () => {
+      const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+      for (const client of windows) {
+        if ('focus' in client) return client.focus();
+      }
+      if (self.clients.openWindow) return self.clients.openWindow(target);
     })(),
   );
 });

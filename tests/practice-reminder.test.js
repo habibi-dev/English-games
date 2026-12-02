@@ -1,0 +1,59 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { reminderAt, shiftQuietHours, REMINDER_MIN_GAP_MS } from '../js/progress/practice-reminder.js';
+import { scheduleOf } from '../js/progress/spaced-repetition.js';
+
+const MIN = 60 * 1000;
+const q = (id) => ({ id, enabled: true });
+const ok = (questionId, at) => ({ questionId, correct: true, at });
+
+test('a due time in the evening waits until the next morning', () => {
+  const night = new Date(2026, 5, 2, 23, 30, 0, 0).getTime();
+  const morning = new Date(shiftQuietHours(night));
+  assert.equal(morning.getFullYear(), 2026);
+  assert.equal(morning.getMonth(), 5);
+  assert.equal(morning.getDate(), 3);
+  assert.equal(morning.getHours(), 8);
+  assert.equal(morning.getMinutes(), 0);
+});
+
+test('a due time after midnight waits until 8 in the morning', () => {
+  const early = new Date(2026, 5, 2, 3, 15, 0, 0).getTime();
+  const morning = new Date(shiftQuietHours(early));
+  assert.equal(morning.getDate(), 2);
+  assert.equal(morning.getHours(), 8);
+  assert.equal(morning.getMinutes(), 0);
+});
+
+test('a due time in the day stays where it is', () => {
+  const afternoon = new Date(2026, 5, 2, 15, 0, 0, 0).getTime();
+  assert.equal(shiftQuietHours(afternoon), afternoon);
+});
+
+test('the 10-minute review is not a notification, the later practice is', () => {
+  const now = new Date(2026, 5, 2, 15, 0, 0, 0).getTime();
+  const schedule = new Map([
+    ['soon', { phase: 'learning', step: 1, box: 1, lapsed: false, at: now }],
+    ['later', { phase: 'learning', step: 2, box: 1, lapsed: false, at: now }],
+  ]);
+  const when = reminderAt([q('soon'), q('later'), q('fresh')], schedule, now);
+  assert.equal(when, now + 4 * 60 * MIN);
+  assert.ok(when - now >= REMINDER_MIN_GAP_MS);
+});
+
+test('a night practice time is reminded in the morning', () => {
+  const now = new Date(2026, 5, 2, 20, 0, 0, 0).getTime();
+  const due = new Date(2026, 5, 2, 23, 0, 0, 0).getTime();
+  const schedule = new Map([['a', { phase: 'review', step: 0, box: 1, lapsed: false, at: due - 24 * 60 * MIN }]]);
+  const when = reminderAt([q('a')], schedule, now);
+  const morning = new Date(when);
+  assert.equal(morning.getDate(), 3);
+  assert.equal(morning.getHours(), 8);
+});
+
+test('nothing far enough away means no reminder', () => {
+  const now = 1_000_000;
+  const schedule = scheduleOf([ok('a', now)]);
+  assert.equal(reminderAt([q('a'), { id: 'off', enabled: false }], schedule, now), null);
+  assert.equal(reminderAt([], schedule, now), null);
+});

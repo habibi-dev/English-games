@@ -37,6 +37,7 @@ import { shareResultCard, saveResultCard } from './result-card.js';
 import { beginMission, endMission } from '../progress/activity.js';
 import { keepScreenOn } from './wake-lock.js';
 import { applySpellingMode } from '../engine/spelling.js';
+import { offerPracticeReminder } from './reminders.js';
 
 /** True when `word` appears as a whole word in `sentence` (case-insensitive). */
 function containsWord(sentence, word) {
@@ -2310,6 +2311,8 @@ function renderResults(root, session, flow) {
   countUp(xpLine, xpGained);
   // Each result look has its own jingle (see playResultJingle in sounds.js).
   playResultJingleIfEnabled(tier);
+  // One reminder for the next real practice. The short review inside a mission is not notified.
+  offerPracticeReminder();
   // The results start at the top of the page, whatever the scroll was during the mission.
   scrollToTop();
 }

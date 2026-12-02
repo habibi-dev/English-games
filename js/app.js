@@ -11,6 +11,7 @@ import { unlockSounds } from './ui/sounds.js';
 // Behaves like an app: no zoom, no browser menus on long press (see native-feel.js).
 keepAppFeel();
 import { endMission } from './progress/activity.js';
+import { refreshPracticeReminder } from './ui/reminders.js';
 
 // Browsers only allow sound after a tap: the first tap anywhere prepares the sound effects.
 document.addEventListener('pointerdown', unlockSounds, { once: true });
@@ -169,6 +170,8 @@ async function boot() {
     navigator.serviceWorker
       .register('./sw.js')
       .then((registration) => {
+        // Keep the one Chrome reminder lined up with the next practice, when permission is already on.
+        refreshPracticeReminder().catch(() => {});
         // Check for a new version each time the app comes back to the front (a phone may have been closed for days).
         document.addEventListener('visibilitychange', () => {
           if (document.visibilityState !== 'visible') return;
