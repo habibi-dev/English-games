@@ -115,6 +115,22 @@ test('a question answered correctly is not asked again in the same mission', () 
   assert.equal(session.total, 2);
 });
 
+test('repeatLater asks the current question once more after a short gap', () => {
+  const session = new GameSession([make('x'), make('y'), make('z')]);
+  session.submit('I am a developer.');
+  assert.equal(session.repeatLater(), true);
+  assert.equal(session.repeatLater(), false);
+  assert.equal(session.total, 4);
+  session.next();
+  assert.equal(session.current.question.id, 'y');
+  session.submit('I am a developer.');
+  session.next();
+  assert.equal(session.current.question.id, 'z');
+  session.submit('wrong');
+  session.next();
+  assert.equal(session.current.question.id, 'x');
+});
+
 test('a question that already gave points pays nothing on a correct answer', () => {
   const session = new GameSession([make('x')], { alreadyScored: ['x'] });
   const outcome = session.submit('I am a developer.');

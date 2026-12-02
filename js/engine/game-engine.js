@@ -90,6 +90,7 @@ export class GameSession {
   #answered = false;
   // Questions that already gave points (earlier missions or this one). They score nothing again.
   #scored;
+  #echoed = new Set();
 
   constructor(questions, { clock = () => Date.now(), alreadyScored = [] } = {}) {
     this.#questions = [...questions];
@@ -185,6 +186,20 @@ export class GameSession {
   #assertOpen() {
     if (this.finished) throw new Error('This exercise is already finished.');
     if (this.#answered) throw new Error('This question has already been answered.');
+  }
+
+  /**
+   * Asks the current question once more, after two other questions (or at the end, when fewer remain).
+   * A question is repeated at most once per mission. Call this after the answer is recorded.
+   */
+  repeatLater() {
+    if (!this.#answered || this.finished) return false;
+    const question = this.#questions[this.#index];
+    if (!question || this.#echoed.has(question.id)) return false;
+    this.#echoed.add(question.id);
+    const at = Math.min(this.#index + 1 + 2, this.#questions.length);
+    this.#questions.splice(at, 0, question);
+    return true;
   }
 
   #record(data) {

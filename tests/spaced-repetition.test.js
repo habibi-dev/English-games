@@ -2,8 +2,9 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { scheduleOf, isDue, nextDueAt, missionQuestions, INTERVAL_DAYS, MAX_BOX } from '../js/progress/spaced-repetition.js';
 
+const MIN = 60 * 1000;
 const DAY = 24 * 60 * 60 * 1000;
-const q = (id) => ({ id, enabled: true });
+const q = (id, category = 'quick_translation') => ({ id, enabled: true, category });
 const ok = (questionId, at) => ({ questionId, correct: true, at });
 const bad = (questionId, at) => ({ questionId, correct: false, at });
 
@@ -11,15 +12,23 @@ test('a new question is due at once', () => {
   assert.equal(isDue(scheduleOf([]), 'a', 0), true);
 });
 
-test('a correct answer waits the first interval, then the next correct answer waits longer', () => {
-  const schedule = scheduleOf([ok('a', 0)]);
-  assert.equal(isDue(schedule, 'a', DAY - 1), false);
-  assert.equal(isDue(schedule, 'a', DAY), true);
+test('the first correct answers stay on the same day, then the day ladder starts', () => {
+  const once = scheduleOf([ok('a', 0)]);
+  assert.equal(once.get('a').phase, 'learning');
+  assert.equal(isDue(once, 'a', 10 * MIN - 1), false);
+  assert.equal(isDue(once, 'a', 10 * MIN), true);
 
-  const second = scheduleOf([ok('a', 0), ok('a', DAY)]);
-  // Box 2: 3 days after the second correct answer.
-  assert.equal(isDue(second, 'a', DAY + 3 * DAY - 1), false);
-  assert.equal(isDue(second, 'a', DAY + 3 * DAY), true);
+  const twice = scheduleOf([ok('a', 0), ok('a', 10 * MIN)]);
+  assert.equal(twice.get('a').step, 2);
+  assert.equal(isDue(twice, 'a', 10 * MIN + 4 * 60 * MIN - 1), false);
+  assert.equal(isDue(twice, 'a', 10 * MIN + 4 * 60 * MIN), true);
+
+  const graduated = scheduleOf([ok('a', 0), ok('a', 10 * MIN), ok('a', 10 * MIN + 4 * 60 * MIN)]);
+  assert.equal(graduated.get('a').phase, 'review');
+  assert.equal(graduated.get('a').box, 1);
+  const graduatedAt = 10 * MIN + 4 * 60 * MIN;
+  assert.equal(isDue(graduated, 'a', graduatedAt + DAY - 1), false);
+  assert.equal(isDue(graduated, 'a', graduatedAt + DAY), true);
 });
 
 test('the waits grow with every correct answer and stop at the last box', () => {
@@ -28,41 +37,80 @@ test('the waits grow with every correct answer and stop at the last box', () => 
   assert.equal(INTERVAL_DAYS[MAX_BOX], 120);
 });
 
-test('a wrong answer or a timeout puts the question back to box 0, due at once', () => {
-  const schedule = scheduleOf([ok('a', 0), ok('a', DAY), ok('a', 5 * DAY), bad('a', 6 * DAY)]);
-  assert.equal(schedule.get('a').box, 0);
-  assert.equal(isDue(schedule, 'a', 6 * DAY), true);
+test('a miss while learning brings the question back at once', () => {
+  const schedule = scheduleOf([ok('a', 0), bad('a', 5 * MIN)]);
+  assert.equal(schedule.get('a').phase, 'learning');
+  assert.equal(schedule.get('a').step, 0);
+  assert.equal(isDue(schedule, 'a', 5 * MIN), true);
 });
 
-test('after a mistake the question comes back to box 1 with the first correct answer', () => {
-  const schedule = scheduleOf([ok('a', 0), ok('a', DAY), bad('a', 2 * DAY), ok('a', 2 * DAY + 1000)]);
+test('a miss on the day ladder steps back one box and returns in 10 minutes', () => {
+  const graduatedAt = 10 * MIN + 4 * 60 * MIN;
+  const again = graduatedAt + DAY;
+  const schedule = scheduleOf([
+    ok('a', 0),
+    ok('a', 10 * MIN),
+    ok('a', graduatedAt),
+    ok('a', again),
+    bad('a', again + 1000),
+  ]);
+  assert.equal(schedule.get('a').phase, 'learning');
+  assert.equal(schedule.get('a').lapsed, true);
   assert.equal(schedule.get('a').box, 1);
-  assert.equal(isDue(schedule, 'a', 2 * DAY + 1000 + DAY - 1), false);
+  assert.equal(isDue(schedule, 'a', again + 1000 + 10 * MIN - 1), false);
+  assert.equal(isDue(schedule, 'a', again + 1000 + 10 * MIN), true);
+
+  const recovered = scheduleOf([
+    ok('a', 0),
+    ok('a', 10 * MIN),
+    ok('a', graduatedAt),
+    ok('a', again),
+    bad('a', again + 1000),
+    ok('a', again + 1000 + 10 * MIN),
+  ]);
+  assert.equal(recovered.get('a').phase, 'review');
+  assert.equal(recovered.get('a').box, 1);
 });
 
 test('attempts are replayed in time order, whatever their order in the list', () => {
-  const schedule = scheduleOf([ok('a', DAY), ok('a', 0)]);
-  assert.equal(schedule.get('a').box, 2);
-  assert.equal(schedule.get('a').at, DAY);
+  const schedule = scheduleOf([ok('a', 10 * MIN), ok('a', 0)]);
+  assert.equal(schedule.get('a').step, 2);
+  assert.equal(schedule.get('a').at, 10 * MIN);
 });
 
 test('nextDueAt is the earliest time a waiting question comes back', () => {
   const questions = [q('a'), q('b'), q('c')];
   const schedule = scheduleOf([ok('a', 0), ok('b', 0)]);
-  assert.equal(nextDueAt(questions, schedule, 10), DAY);
-  assert.equal(nextDueAt(questions, schedule, DAY), null);
+  assert.equal(nextDueAt(questions, schedule, 10), 10 * MIN);
+  assert.equal(nextDueAt(questions, schedule, 10 * MIN), null);
 });
 
 test('a mission takes due questions only, reviews before new ones, and never more than count', () => {
   const questions = [q('new1'), q('new2'), q('waiting'), q('old')];
-  // "old" was answered 10 days ago and is due again (box 1 waits one day).
-  // "waiting" was answered at 0 and is not due yet at now = half a day.
-  const schedule = scheduleOf([ok('waiting', 0), ok('old', -10 * DAY)]);
+  const graduatedAt = 10 * MIN + 4 * 60 * MIN;
+  const schedule = scheduleOf([
+    ok('waiting', 0),
+    ok('waiting', 10 * MIN),
+    ok('waiting', graduatedAt),
+    ok('old', -10 * DAY),
+    ok('old', -10 * DAY + 10 * MIN),
+    ok('old', -10 * DAY + graduatedAt),
+  ]);
   const now = DAY / 2;
   const picked = missionQuestions(questions, schedule, now, { count: 2, random: () => 0.5 }).map((x) => x.id);
   assert.equal(picked.length, 2);
-  assert.ok(picked.includes('old'), 'a due review is picked before new questions');
+  assert.equal(picked[0], 'old');
   assert.ok(!picked.includes('waiting'), 'questions that are not due are never picked');
+});
+
+test('new questions are ordered words first, then sentences', () => {
+  const questions = [
+    q('sentence', 'quick_translation'),
+    q('word', 'dictation'),
+    q('choice', 'multiple_choice'),
+  ];
+  const picked = missionQuestions(questions, scheduleOf([]), 0).map((item) => item.id);
+  assert.deepEqual(picked, ['word', 'sentence', 'choice']);
 });
 
 test('a mission with count=Infinity takes every due question', () => {

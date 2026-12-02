@@ -20,8 +20,9 @@ const q = (id, lesson = 'lesson-01', extra = {}) => ({
 test('a question answered correctly is done until its interval expires', () => {
   const questions = [q('a')];
   const attempts = [{ questionId: 'a', correct: true, at: 1000 }];
-  assert.deepEqual([...doneIds(questions, attempts, 1000 + DAY - 1)], ['a']);
-  assert.deepEqual([...doneIds(questions, attempts, 1000 + DAY)], []);
+  const tenMinutes = 10 * 60 * 1000;
+  assert.deepEqual([...doneIds(questions, attempts, 1000 + tenMinutes - 1)], ['a']);
+  assert.deepEqual([...doneIds(questions, attempts, 1000 + tenMinutes)], []);
 });
 
 test('a wrong answer leaves the question not done', () => {
@@ -39,13 +40,18 @@ test('a question that was never answered is not done', () => {
 
 test('each correct answer in a row makes the wait longer', () => {
   const questions = [q('a')];
+  const tenMinutes = 10 * 60 * 1000;
+  const fourHours = 4 * 60 * 60 * 1000;
+  const secondAt = tenMinutes;
+  const thirdAt = secondAt + fourHours;
   const attempts = [
     { questionId: 'a', correct: true, at: 0 },
-    { questionId: 'a', correct: true, at: 2 * DAY },
+    { questionId: 'a', correct: true, at: secondAt },
+    { questionId: 'a', correct: true, at: thirdAt },
   ];
-  // Box 2 waits 3 days after the second correct answer.
-  assert.deepEqual([...doneIds(questions, attempts, 2 * DAY + 3 * DAY - 1)], ['a']);
-  assert.deepEqual([...doneIds(questions, attempts, 2 * DAY + 3 * DAY)], []);
+  // The third correct answer starts the 1-day wait.
+  assert.deepEqual([...doneIds(questions, attempts, thirdAt + DAY - 1)], ['a']);
+  assert.deepEqual([...doneIds(questions, attempts, thirdAt + DAY)], []);
 });
 
 test('attempts of questions that no longer exist are ignored', () => {

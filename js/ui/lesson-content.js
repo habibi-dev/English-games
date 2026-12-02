@@ -35,6 +35,11 @@ function posTag(code) {
   );
 }
 
+/** Quiet mark for a word whose dictation has passed the same-day steps. */
+function familiarTag() {
+  return h('span', { class: 'lc-familiar' }, 'Familiar');
+}
+
 const EYE_ICON =
   '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' +
   '<path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>';
@@ -1259,6 +1264,7 @@ export function linesPage({
               { class: 'lc-head', dir: 'ltr' },
               h('strong', { class: 'lc-word' }, entry.english),
               isWordRow ? posTag(entry.pos) : null,
+              isWordRow && entry.familiar ? familiarTag() : null,
             )
           : h('span', { class: 'lc-hidden', dir: 'ltr' }, '• • • • • •'),
         englishShown && entry.ipa ? h('span', { class: 'lc-ipa', dir: 'ltr' }, entry.ipa) : null,
@@ -1845,6 +1851,7 @@ export function linesPage({
             { class: 'lc-deck-en' },
             entry.english,
             entry.pos ? posTag(entry.pos) : null,
+            entry.familiar ? familiarTag() : null,
           )
         : h('p', { class: 'lc-deck-en lc-deck-hidden' }, '• • • • • •'),
       englishShown && entry.ipa ? h('span', { class: 'lc-deck-ipa' }, entry.ipa) : null,

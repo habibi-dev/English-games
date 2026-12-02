@@ -474,12 +474,14 @@ async function startReview(root, ids) {
   const byId = new Map(questions.map((q) => [q.id, q]));
   const saved = getSettings();
   const voiceOnly = saved.answerInput === 'voice';
+  const reviewSchedule = scheduleOf(attempts);
   const pool = shuffle(
     ids
       .map((id) => byId.get(id))
       .filter((q) => q && q.enabled !== false)
       .map((q) => {
-        const spelled = applySpellingMode(q);
+        const entry = reviewSchedule.get(q.id);
+        const spelled = applySpellingMode({ ...q, learning: !entry || entry.phase === 'learning' });
         return applyPlayMode(voiceOnly ? { ...spelled, answer_input: 'voice' } : spelled, saved.mode);
       }),
   ).slice(0, MAX_MISSION_QUESTIONS);
@@ -613,8 +615,10 @@ async function showSetup(root, restore = null) {
     const forced = state.presentation[0];
     const voiceOnly = state.input[0] === 'voice';
     const picked = chosen.map((question) => {
+      const entry = freshSchedule.get(question.id);
+      const withLearning = { ...question, learning: !entry || entry.phase === 'learning' };
       // A dictation word picks its spelling mode (audio, meaning or letters) when the exercise keeps its own presentation.
-      const next = forced === 'auto' ? applySpellingMode(question) : { ...question, presentation: forced };
+      const next = forced === 'auto' ? applySpellingMode(withLearning) : { ...withLearning, presentation: forced };
       const withInput = voiceOnly ? { ...next, answer_input: 'voice' } : next;
       return applyPlayMode(withInput, state.mode[0]);
     });
@@ -963,6 +967,15 @@ async function showSetup(root, restore = null) {
       const wordStudy = buildWordStudyIndex(chosenQuestions, material.sentences, {
         vocabulary: [...material.words, ...bookWords],
       });
+      // A word is familiar once its dictation has passed the same-day steps and is not due yet.
+      const familiar = new Set();
+      for (const question of chosenQuestions) {
+        if (question.category !== 'dictation') continue;
+        const entry = schedule.get(question.id);
+        if (entry?.phase === 'review' && !isDue(schedule, question.id, now)) {
+          familiar.add(String(question.expected_answer).toLowerCase());
+        }
+      }
       body = h(
         'div',
         {},
@@ -993,6 +1006,7 @@ async function showSetup(root, restore = null) {
                   ipa: w.ipa,
                   pos: w.pos,
                   category: w.category,
+                  familiar: familiar.has(w.word.toLowerCase()),
                   synonyms: extra.synonyms,
                   antonyms: extra.antonyms,
                   examples: extra.examples,
@@ -1793,6 +1807,9 @@ function renderQuestion(root, session, flow) {
 
   function finish(outcome) {
     stopTimer();
+    // A question still being learned today, or a miss, comes back once after a short gap in this mission.
+    // A question the learner already knows, answered correctly, is not asked again here.
+    if (q.learning || !outcome.correct) session.repeatLater();
     widget.lock(q.expected_answer);
     submitButton.hidden = true;
     skipButton.hidden = true;
