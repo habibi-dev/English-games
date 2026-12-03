@@ -3414,6 +3414,36 @@ textarea {
   font-size: 0.95rem;
 }
 
+/* Meaning-mode task line: readable, so the Persian gloss below is not taken as the instruction. */
+.stage .instruction.meaning-instruction {
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.02rem;
+}
+
+/* The Persian gloss sits in a card under an English "Meaning" label. */
+.meaning-card {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--primary);
+}
+
+.meaning-kicker {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.meaning-card .meaning-question {
+  margin: 0;
+}
+
 .stage .question {
   margin: 4px 0 0;
   font-size: 1.35rem;

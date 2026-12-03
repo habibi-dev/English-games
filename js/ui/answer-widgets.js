@@ -27,7 +27,7 @@ export const INSTRUCTIONS = {
 /** The instruction line for a question. Dictation words have one per spelling mode. */
 export function instructionFor(question) {
   if (question.category === 'dictation') {
-    if (question.presentation === 'meaning') return 'Write the English word for this meaning.';
+    if (question.presentation === 'meaning') return 'Write the English word for the meaning below.';
     if (question.presentation === 'letters') return 'Tap the letters in the right order to spell the word.';
   }
   return INSTRUCTIONS[question.category] ?? '';

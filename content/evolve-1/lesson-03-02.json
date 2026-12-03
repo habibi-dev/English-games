@@ -350,7 +350,7 @@
           "time_limit": 60,
           "question": "Synonym: bookcase",
           "expected_answer": "bookshelf",
-          "translation": "قفسهٔ کتاب",
+          "translation": "طبقهٔ کتاب",
           "explanation": "مترادف را بنویس.",
           "hint": "bookcase = قفسهٔ کتاب"
         },
@@ -359,7 +359,7 @@
           "time_limit": 60,
           "question": "Synonym: bookshelf",
           "expected_answer": "bookcase",
-          "translation": "قفسهٔ کتاب",
+          "translation": "کمد کتاب",
           "explanation": "مترادف را بنویس.",
           "hint": "bookshelf = قفسهٔ کتاب"
         },
@@ -395,7 +395,7 @@
           "time_limit": 60,
           "question": "Synonym: fridge",
           "expected_answer": "refrigerator",
-          "translation": "یخچال",
+          "translation": "شکل کامل یخچال",
           "explanation": "مترادف را بنویس.",
           "hint": "fridge = یخچال"
         },
@@ -404,7 +404,7 @@
           "time_limit": 60,
           "question": "Synonym: television",
           "expected_answer": "TV",
-          "translation": "تلویزیون",
+          "translation": "شکل کوتاه تلویزیون",
           "explanation": "مترادف را بنویس.",
           "hint": "television = تلویزیون"
         },
@@ -413,7 +413,7 @@
           "time_limit": 60,
           "question": "Synonym: TV",
           "expected_answer": "television",
-          "translation": "تلویزیون",
+          "translation": "شکل کامل تلویزیون",
           "explanation": "مترادف را بنویس.",
           "hint": "TV = تلویزیون"
         },
@@ -476,7 +476,7 @@
           "time_limit": 60,
           "question": "Synonym: problem",
           "expected_answer": "trouble",
-          "translation": "مشکل",
+          "translation": "دردسر",
           "explanation": "مترادف را بنویس.",
           "hint": "problem = مشکل"
         },
@@ -530,20 +530,20 @@
           "id": "evolve-1-l03-02-dic-02",
           "time_limit": 60,
           "expected_answer": "bookcase",
-          "translation": "قفسهٔ کتاب",
+          "translation": "کمد کتاب",
           "question": "bookcase",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "قفسهٔ کتاب",
+          "hint": "کمد کتاب",
           "presentation": "audio"
         },
         {
           "id": "evolve-1-l03-02-dic-03",
           "time_limit": 60,
           "expected_answer": "bookshelf",
-          "translation": "قفسهٔ کتاب",
+          "translation": "طبقهٔ کتاب",
           "question": "bookshelf",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "قفسهٔ کتاب",
+          "hint": "طبقهٔ کتاب",
           "presentation": "audio"
         },
         {
@@ -560,10 +560,10 @@
           "id": "evolve-1-l03-02-dic-05",
           "time_limit": 60,
           "expected_answer": "couch",
-          "translation": "کاناپه، مبل راحتی",
+          "translation": "مبل راحتی",
           "question": "couch",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "کاناپه، مبل راحتی",
+          "hint": "مبل راحتی",
           "presentation": "audio"
         },
         {
@@ -590,30 +590,30 @@
           "id": "evolve-1-l03-02-dic-08",
           "time_limit": 60,
           "expected_answer": "just",
-          "translation": "فقط، صرفاً",
+          "translation": "صرفاً",
           "question": "just",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "فقط، صرفاً",
+          "hint": "صرفاً",
           "presentation": "audio"
         },
         {
           "id": "evolve-1-l03-02-dic-09",
           "time_limit": 60,
           "expected_answer": "lamp",
-          "translation": "چراغ، آباژور",
+          "translation": "آباژور",
           "question": "lamp",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "چراغ، آباژور",
+          "hint": "آباژور",
           "presentation": "audio"
         },
         {
           "id": "evolve-1-l03-02-dic-10",
           "time_limit": 60,
           "expected_answer": "light",
-          "translation": "چراغ، نور",
+          "translation": "نور",
           "question": "light",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "چراغ، نور",
+          "hint": "نور",
           "presentation": "audio"
         },
         {
@@ -640,10 +640,10 @@
           "id": "evolve-1-l03-02-dic-13",
           "time_limit": 60,
           "expected_answer": "refrigerator",
-          "translation": "یخچال",
+          "translation": "شکل کامل یخچال",
           "question": "refrigerator",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "یخچال",
+          "hint": "شکل کامل یخچال",
           "presentation": "audio"
         },
         {
@@ -680,10 +680,10 @@
           "id": "evolve-1-l03-02-dic-17",
           "time_limit": 60,
           "expected_answer": "sofa",
-          "translation": "مبل، کاناپه",
+          "translation": "کاناپه",
           "question": "sofa",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "مبل، کاناپه",
+          "hint": "کاناپه",
           "presentation": "audio"
         },
         {
@@ -700,10 +700,10 @@
           "id": "evolve-1-l03-02-dic-19",
           "time_limit": 60,
           "expected_answer": "television",
-          "translation": "تلویزیون",
+          "translation": "شکل کامل تلویزیون",
           "question": "television",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "تلویزیون",
+          "hint": "شکل کامل تلویزیون",
           "presentation": "audio"
         },
         {
@@ -720,20 +720,20 @@
           "id": "evolve-1-l03-02-dic-21",
           "time_limit": 60,
           "expected_answer": "trouble",
-          "translation": "مشکل",
+          "translation": "دردسر",
           "question": "trouble",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "مشکل",
+          "hint": "دردسر",
           "presentation": "audio"
         },
         {
           "id": "evolve-1-l03-02-dic-22",
           "time_limit": 60,
           "expected_answer": "TV",
-          "translation": "تلویزیون",
+          "translation": "شکل کوتاه تلویزیون",
           "question": "TV",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "تلویزیون",
+          "hint": "شکل کوتاه تلویزیون",
           "presentation": "audio"
         }
       ]
@@ -750,13 +750,13 @@
       {
         "word": "bookcase",
         "ipa": "/ˈbʊkˌkeɪs/",
-        "meaning": "قفسهٔ کتاب",
+        "meaning": "کمد کتاب",
         "pos": "n."
       },
       {
         "word": "bookshelf",
         "ipa": "/ˈbʊkˌʃɛlf/",
-        "meaning": "قفسهٔ کتاب",
+        "meaning": "طبقهٔ کتاب",
         "pos": "n."
       },
       {
@@ -768,7 +768,7 @@
       {
         "word": "couch",
         "ipa": "/kaʊtʃ/",
-        "meaning": "کاناپه، مبل راحتی",
+        "meaning": "مبل راحتی",
         "pos": "n."
       },
       {
@@ -786,19 +786,19 @@
       {
         "word": "just",
         "ipa": "/dʒʌst/",
-        "meaning": "فقط، صرفاً",
+        "meaning": "صرفاً",
         "pos": "adv."
       },
       {
         "word": "lamp",
         "ipa": "/læmp/",
-        "meaning": "چراغ، آباژور",
+        "meaning": "آباژور",
         "pos": "n."
       },
       {
         "word": "light",
         "ipa": "/laɪt/",
-        "meaning": "چراغ، نور",
+        "meaning": "نور",
         "pos": "n."
       },
       {
@@ -816,7 +816,7 @@
       {
         "word": "refrigerator",
         "ipa": "/rɪˈfrɪdʒəˌreɪtər/",
-        "meaning": "یخچال",
+        "meaning": "شکل کامل یخچال",
         "pos": "n."
       },
       {
@@ -840,7 +840,7 @@
       {
         "word": "sofa",
         "ipa": "/ˈsoʊfə/",
-        "meaning": "مبل، کاناپه",
+        "meaning": "کاناپه",
         "pos": "n."
       },
       {
@@ -852,7 +852,7 @@
       {
         "word": "television",
         "ipa": "/ˈtɛləˌvɪʒən/",
-        "meaning": "تلویزیون",
+        "meaning": "شکل کامل تلویزیون",
         "pos": "n."
       },
       {
@@ -864,13 +864,13 @@
       {
         "word": "trouble",
         "ipa": "/ˈtrʌbəl/",
-        "meaning": "مشکل",
+        "meaning": "دردسر",
         "pos": "n."
       },
       {
         "word": "TV",
         "ipa": "/ˌtiːˈviː/",
-        "meaning": "تلویزیون",
+        "meaning": "شکل کوتاه تلویزیون",
         "pos": "n."
       }
     ],

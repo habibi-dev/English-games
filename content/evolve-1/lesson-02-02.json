@@ -641,10 +641,10 @@
           "id": "evolve-1-l02-02-dic-app-03",
           "time_limit": 60,
           "expected_answer": "pretty",
-          "translation": "زیبا، خوشگل",
+          "translation": "خوشگل",
           "question": "pretty",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "زیبا، خوشگل",
+          "hint": "خوشگل",
           "presentation": "audio",
           "group": "Appearance"
         },
@@ -663,10 +663,10 @@
           "id": "evolve-1-l02-02-dic-per-02",
           "time_limit": 60,
           "expected_answer": "funny",
-          "translation": "بامزه، خنده‌دار",
+          "translation": "خنده‌دار",
           "question": "funny",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "بامزه، خنده‌دار",
+          "hint": "خنده‌دار",
           "presentation": "audio",
           "group": "Personality"
         },
@@ -685,10 +685,10 @@
           "id": "evolve-1-l02-02-dic-per-04",
           "time_limit": 60,
           "expected_answer": "interesting",
-          "translation": "جالب، جذاب",
+          "translation": "جالب",
           "question": "interesting",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "جالب، جذاب",
+          "hint": "جالب",
           "presentation": "audio",
           "group": "Personality"
         },
@@ -707,10 +707,10 @@
           "id": "evolve-1-l02-02-dic-per-06",
           "time_limit": 60,
           "expected_answer": "smart",
-          "translation": "باهوش، زرنگ",
+          "translation": "زرنگ",
           "question": "smart",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "باهوش، زرنگ",
+          "hint": "زرنگ",
           "presentation": "audio",
           "group": "Personality"
         },
@@ -718,10 +718,10 @@
           "id": "evolve-1-l02-02-dic-per-07",
           "time_limit": 60,
           "expected_answer": "cool",
-          "translation": "باحال، جذاب",
+          "translation": "باحال",
           "question": "cool",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "باحال، جذاب",
+          "hint": "باحال",
           "presentation": "audio",
           "group": "Personality"
         },
@@ -729,10 +729,10 @@
           "id": "evolve-1-l02-02-dic-per-08",
           "time_limit": 60,
           "expected_answer": "humorous",
-          "translation": "شوخ‌طبع، بامزه",
+          "translation": "شوخ‌طبع",
           "question": "humorous",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "شوخ‌طبع، بامزه",
+          "hint": "شوخ‌طبع",
           "presentation": "audio",
           "group": "Personality"
         },
@@ -740,10 +740,10 @@
           "id": "evolve-1-l02-02-dic-per-09",
           "time_limit": 60,
           "expected_answer": "clever",
-          "translation": "باهوش، زیرک",
+          "translation": "زیرک",
           "question": "clever",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "باهوش، زیرک",
+          "hint": "زیرک",
           "presentation": "audio",
           "group": "Personality"
         },
@@ -805,20 +805,20 @@
           "id": "evolve-1-l02-02-dic-o-02",
           "time_limit": 60,
           "expected_answer": "very",
-          "translation": "خیلی، بسیار",
+          "translation": "بسیار",
           "question": "very",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "خیلی، بسیار",
+          "hint": "بسیار",
           "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-02-dic-o-03",
           "time_limit": 60,
           "expected_answer": "so",
-          "translation": "خیلی، آن‌قدر",
+          "translation": "آن‌قدر",
           "question": "so",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "خیلی، آن‌قدر",
+          "hint": "آن‌قدر",
           "presentation": "audio"
         },
         {
@@ -845,40 +845,40 @@
           "id": "evolve-1-l02-02-dic-o-06",
           "time_limit": 60,
           "expected_answer": "a little bit",
-          "translation": "کمی، اندکی",
+          "translation": "کمی",
           "question": "a little bit",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "کمی، اندکی",
+          "hint": "کمی",
           "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-02-dic-o-07",
           "time_limit": 60,
           "expected_answer": "slightly",
-          "translation": "اندکی، کمی",
+          "translation": "اندکی",
           "question": "slightly",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "اندکی، کمی",
+          "hint": "اندکی",
           "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-02-dic-o-08",
           "time_limit": 60,
           "expected_answer": "character",
-          "translation": "شخصیت، منش",
+          "translation": "منش",
           "question": "character",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "شخصیت، منش",
+          "hint": "منش",
           "presentation": "audio"
         },
         {
           "id": "evolve-1-l02-02-dic-o-09",
           "time_limit": 60,
           "expected_answer": "personality",
-          "translation": "شخصیت، خصوصیات رفتاری",
+          "translation": "شخصیت",
           "question": "personality",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "شخصیت، خصوصیات رفتاری",
+          "hint": "شخصیت",
           "presentation": "audio"
         },
         {
@@ -977,7 +977,7 @@
       {
         "word": "pretty",
         "ipa": "/ˈprɪti/",
-        "meaning": "زیبا، خوشگل",
+        "meaning": "خوشگل",
         "pos": "adj.",
         "category": "Appearance"
       },
@@ -991,7 +991,7 @@
       {
         "word": "funny",
         "ipa": "/ˈfʌni/",
-        "meaning": "بامزه، خنده‌دار",
+        "meaning": "خنده‌دار",
         "pos": "adj.",
         "category": "Personality"
       },
@@ -1005,7 +1005,7 @@
       {
         "word": "interesting",
         "ipa": "/ˈɪntrəstɪŋ/",
-        "meaning": "جالب، جذاب",
+        "meaning": "جالب",
         "pos": "adj.",
         "category": "Personality"
       },
@@ -1019,28 +1019,28 @@
       {
         "word": "smart",
         "ipa": "/smɑːrt/",
-        "meaning": "باهوش، زرنگ",
+        "meaning": "زرنگ",
         "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "cool",
         "ipa": "/kuːl/",
-        "meaning": "باحال، جذاب",
+        "meaning": "باحال",
         "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "humorous",
         "ipa": "/ˈhjuːmərəs/",
-        "meaning": "شوخ‌طبع، بامزه",
+        "meaning": "شوخ‌طبع",
         "pos": "adj.",
         "category": "Personality"
       },
       {
         "word": "clever",
         "ipa": "/ˈklevər/",
-        "meaning": "باهوش، زیرک",
+        "meaning": "زیرک",
         "pos": "adj.",
         "category": "Personality"
       },
@@ -1081,13 +1081,13 @@
       {
         "word": "very",
         "ipa": "/ˈveri/",
-        "meaning": "خیلی، بسیار",
+        "meaning": "بسیار",
         "pos": "adv."
       },
       {
         "word": "so",
         "ipa": "/soʊ/",
-        "meaning": "خیلی، آن‌قدر",
+        "meaning": "آن‌قدر",
         "pos": "adv."
       },
       {
@@ -1105,25 +1105,25 @@
       {
         "word": "a little bit",
         "ipa": "/ə ˈlɪtəl bɪt/",
-        "meaning": "کمی، اندکی",
+        "meaning": "کمی",
         "pos": "phr."
       },
       {
         "word": "slightly",
         "ipa": "/ˈslaɪtli/",
-        "meaning": "اندکی، کمی",
+        "meaning": "اندکی",
         "pos": "adv."
       },
       {
         "word": "character",
         "ipa": "/ˈkærəktər/",
-        "meaning": "شخصیت، منش",
+        "meaning": "منش",
         "pos": "n."
       },
       {
         "word": "personality",
         "ipa": "/ˌpɝːsəˈnæləti/",
-        "meaning": "شخصیت، خصوصیات رفتاری",
+        "meaning": "شخصیت",
         "pos": "n."
       },
       {

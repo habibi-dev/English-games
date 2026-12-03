@@ -410,7 +410,7 @@
           "time_limit": 60,
           "question": "Synonym: for example",
           "expected_answer": "for instance",
-          "translation": "برای مثال",
+          "translation": "برای نمونه",
           "explanation": "مترادف یا متضاد مناسب را بنویس.",
           "hint": "for example = برای مثال"
         }
@@ -427,10 +427,10 @@
           "id": "evolve-1-l02-05-dic-w-01",
           "time_limit": 60,
           "expected_answer": "season",
-          "translation": "فصل",
+          "translation": "فصل سال",
           "question": "season",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "فصل",
+          "hint": "فصل سال",
           "presentation": "audio",
           "group": "Weather"
         },
@@ -558,10 +558,10 @@
           "id": "evolve-1-l02-05-dic-x-02",
           "time_limit": 60,
           "expected_answer": "same",
-          "translation": "یکسان، همان",
+          "translation": "یکسان",
           "question": "same",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "یکسان، همان",
+          "hint": "یکسان",
           "presentation": "audio"
         },
         {
@@ -688,10 +688,10 @@
           "id": "evolve-1-l02-05-dic-x-15",
           "time_limit": 60,
           "expected_answer": "for instance",
-          "translation": "برای مثال",
+          "translation": "برای نمونه",
           "question": "for instance",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "برای مثال",
+          "hint": "برای نمونه",
           "presentation": "audio"
         }
       ]
@@ -702,7 +702,7 @@
       {
         "word": "season",
         "ipa": "/ˈsiːzən/",
-        "meaning": "فصل",
+        "meaning": "فصل سال",
         "pos": "n.",
         "category": "Weather"
       },
@@ -785,7 +785,7 @@
       {
         "word": "same",
         "ipa": "/seɪm/",
-        "meaning": "یکسان، همان",
+        "meaning": "یکسان",
         "pos": "adj."
       },
       {
@@ -863,7 +863,7 @@
       {
         "word": "for instance",
         "ipa": "/fɔːr ˈɪnstəns/",
-        "meaning": "برای مثال",
+        "meaning": "برای نمونه",
         "pos": "phr."
       }
     ],

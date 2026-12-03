@@ -366,7 +366,7 @@
           "expected_answer": "front desk clerk",
           "explanation": "receptionist و front desk clerk هر دو مسئول پذیرش هستند.",
           "hint": "receptionist = مسئول پذیرش",
-          "translation": "مسئول پذیرش",
+          "translation": "کارمند میز پذیرش",
           "time_limit": 60,
           "group": "Jobs"
         },
@@ -424,7 +424,7 @@
           "expected_answer": "snap a picture",
           "explanation": "take a picture و snap a picture هر دو یعنی عکس گرفتن.",
           "hint": "take a picture = عکس گرفتن",
-          "translation": "عکس گرفتن",
+          "translation": "عکس فوری گرفتن",
           "time_limit": 60
         },
         {
@@ -433,7 +433,7 @@
           "expected_answer": "live in",
           "explanation": "inhabit و live in هر دو یعنی جایی زندگی کردن.",
           "hint": "inhabit = سکونت داشتن",
-          "translation": "سکونت داشتن",
+          "translation": "زندگی کردن در جایی",
           "time_limit": 60
         },
         {
@@ -442,7 +442,7 @@
           "expected_answer": "inhabit",
           "explanation": "live in و inhabit هر دو یعنی جایی زندگی کردن.",
           "hint": "live in = سکونت داشتن",
-          "translation": "سکونت داشتن",
+          "translation": "سکونت رسمی",
           "time_limit": 60
         },
         {
@@ -532,7 +532,7 @@
           "expected_answer": "author",
           "explanation": "writer و author هر دو به معنی نویسنده هستند.",
           "hint": "writer = نویسنده",
-          "translation": "نویسنده",
+          "translation": "نویسندهٔ کتاب",
           "time_limit": 60,
           "group": "Jobs"
         },
@@ -655,7 +655,7 @@
           "expected_answer": "sacred",
           "explanation": "saint اسم است؛ sacred صفت مرتبط است، نه مترادف دقیق.",
           "hint": "saint = قدیس",
-          "translation": "مقدس، متبرک",
+          "translation": "متبرک",
           "time_limit": 60
         },
         {
@@ -664,7 +664,7 @@
           "expected_answer": "sacred",
           "explanation": "holy و sacred نزدیک‌اند و هر دو به معنی مقدس به کار می‌روند.",
           "hint": "holy = مقدس",
-          "translation": "مقدس، متبرک",
+          "translation": "متبرک",
           "time_limit": 60
         },
         {
@@ -691,7 +691,7 @@
           "expected_answer": "reduction",
           "explanation": "discount و reduction نزدیک‌اند؛ هر دو به کاهش قیمت اشاره دارند.",
           "hint": "discount = تخفیف",
-          "translation": "کاهش، تخفیف",
+          "translation": "کاهش",
           "time_limit": 60
         },
         {
@@ -871,7 +871,7 @@
           "expected_answer": "duty",
           "explanation": "task و duty نزدیک‌اند، اما معنای یکسان ندارند.",
           "hint": "task = وظیفه",
-          "translation": "مسئولیت، وظیفه",
+          "translation": "مسئولیت",
           "time_limit": 60
         },
         {
@@ -880,7 +880,7 @@
           "expected_answer": "task",
           "explanation": "duty و task نزدیک‌اند، اما معنای یکسان ندارند.",
           "hint": "duty = مسئولیت",
-          "translation": "وظیفه، کار",
+          "translation": "وظیفه",
           "time_limit": 60
         },
         {
@@ -934,7 +934,7 @@
           "expected_answer": "investigation",
           "explanation": "research و investigation هر دو تحقیق هستند.",
           "hint": "research = تحقیق",
-          "translation": "بررسی، تحقیق",
+          "translation": "بررسی یک موضوع",
           "time_limit": 60
         },
         {
@@ -943,7 +943,7 @@
           "expected_answer": "research",
           "explanation": "investigation و research هر دو تحقیق هستند.",
           "hint": "investigation = بررسی",
-          "translation": "تحقیق، پژوهش",
+          "translation": "پژوهش",
           "time_limit": 60
         },
         {
@@ -961,7 +961,7 @@
           "expected_answer": "celebration",
           "explanation": "party و celebration در بعضی کاربردها نزدیک‌اند.",
           "hint": "party = مهمانی",
-          "translation": "جشن، مراسم",
+          "translation": "جشن",
           "time_limit": 60
         },
         {
@@ -1052,9 +1052,9 @@
           "expected_answer": "nice",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "خوب، دلپذیر",
+          "translation": "دلپذیر",
           "question": "nice",
-          "hint": "خوب، دلپذیر",
+          "hint": "دلپذیر",
           "presentation": "audio"
         },
         {
@@ -1072,9 +1072,9 @@
           "expected_answer": "bye",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "خداحافظ",
+          "translation": "خداحافظی کوتاه",
           "question": "bye",
-          "hint": "خداحافظ",
+          "hint": "خداحافظی کوتاه",
           "presentation": "audio"
         },
         {
@@ -1132,9 +1132,9 @@
           "expected_answer": "front desk clerk",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "مسئول پذیرش",
+          "translation": "کارمند میز پذیرش",
           "question": "front desk clerk",
-          "hint": "مسئول پذیرش",
+          "hint": "کارمند میز پذیرش",
           "presentation": "audio",
           "group": "Jobs"
         },
@@ -1187,9 +1187,9 @@
           "expected_answer": "author",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "نویسنده",
+          "translation": "نویسندهٔ کتاب",
           "question": "author",
-          "hint": "نویسنده",
+          "hint": "نویسندهٔ کتاب",
           "presentation": "audio",
           "group": "Jobs"
         },
@@ -1273,9 +1273,9 @@
           "expected_answer": "snap a picture",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "عکس گرفتن",
+          "translation": "عکس فوری گرفتن",
           "question": "snap a picture",
-          "hint": "عکس گرفتن",
+          "hint": "عکس فوری گرفتن",
           "presentation": "audio"
         },
         {
@@ -1293,9 +1293,9 @@
           "expected_answer": "inhabit",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "سکونت داشتن",
+          "translation": "سکونت رسمی",
           "question": "inhabit",
-          "hint": "سکونت داشتن",
+          "hint": "سکونت رسمی",
           "presentation": "audio"
         },
         {
@@ -1303,9 +1303,9 @@
           "expected_answer": "live in",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "سکونت داشتن",
+          "translation": "زندگی کردن در جایی",
           "question": "live in",
-          "hint": "سکونت داشتن",
+          "hint": "زندگی کردن در جایی",
           "presentation": "audio"
         },
         {
@@ -1363,9 +1363,9 @@
           "expected_answer": "a moment",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "یک لحظه",
+          "translation": "مدت خیلی کوتاه",
           "question": "a moment",
-          "hint": "یک لحظه",
+          "hint": "مدت خیلی کوتاه",
           "presentation": "audio"
         },
         {
@@ -1373,9 +1373,9 @@
           "expected_answer": "by",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "کنار / در نزدیکی",
+          "translation": "در کنار",
           "question": "by",
-          "hint": "کنار / در نزدیکی",
+          "hint": "در کنار",
           "presentation": "audio"
         },
         {
@@ -1425,7 +1425,7 @@
           "time_limit": 60,
           "translation": "مکان‌یابی",
           "question": "locate",
-          "hint": "مکان‌یابی، پیدا کردن",
+          "hint": "مکان‌یابی",
           "presentation": "audio"
         },
         {
@@ -1493,9 +1493,9 @@
           "expected_answer": "sacred",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "مقدس",
+          "translation": "متبرک",
           "question": "sacred",
-          "hint": "مقدس، متبرک",
+          "hint": "متبرک",
           "presentation": "audio"
         },
         {
@@ -1535,7 +1535,7 @@
           "time_limit": 60,
           "translation": "کاهش",
           "question": "reduction",
-          "hint": "کاهش، تخفیف",
+          "hint": "کاهش",
           "presentation": "audio"
         },
         {
@@ -1683,9 +1683,9 @@
           "expected_answer": "commence",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "آغاز کردن",
+          "translation": "آغاز رسمی",
           "question": "commence",
-          "hint": "آغاز کردن",
+          "hint": "آغاز رسمی",
           "presentation": "audio"
         },
         {
@@ -1755,7 +1755,7 @@
           "time_limit": 60,
           "translation": "وظیفه",
           "question": "task",
-          "hint": "وظیفه، کار",
+          "hint": "وظیفه",
           "presentation": "audio"
         },
         {
@@ -1765,7 +1765,7 @@
           "time_limit": 60,
           "translation": "مسئولیت",
           "question": "duty",
-          "hint": "مسئولیت، وظیفه",
+          "hint": "مسئولیت",
           "presentation": "audio"
         },
         {
@@ -1783,9 +1783,9 @@
           "expected_answer": "the past",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "گذشته",
+          "translation": "زمان گذشته",
           "question": "the past",
-          "hint": "گذشته",
+          "hint": "زمان گذشته",
           "presentation": "audio"
         },
         {
@@ -1823,9 +1823,9 @@
           "expected_answer": "alter",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "تغییر دادن",
+          "translation": "تغییر جزئی",
           "question": "alter",
-          "hint": "تغییر دادن",
+          "hint": "تغییر جزئی",
           "presentation": "audio"
         },
         {
@@ -1833,9 +1833,9 @@
           "expected_answer": "research",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "تحقیق",
+          "translation": "پژوهش",
           "question": "research",
-          "hint": "تحقیق، پژوهش",
+          "hint": "پژوهش",
           "presentation": "audio"
         },
         {
@@ -1843,9 +1843,9 @@
           "expected_answer": "investigation",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "بررسی",
+          "translation": "بررسی یک موضوع",
           "question": "investigation",
-          "hint": "بررسی، تحقیق",
+          "hint": "بررسی یک موضوع",
           "presentation": "audio"
         },
         {
@@ -1865,7 +1865,7 @@
           "time_limit": 60,
           "translation": "مهمانی",
           "question": "party",
-          "hint": "مهمانی، جشن",
+          "hint": "مهمانی",
           "presentation": "audio"
         },
         {
@@ -1875,7 +1875,7 @@
           "time_limit": 60,
           "translation": "جشن",
           "question": "celebration",
-          "hint": "جشن، مراسم",
+          "hint": "جشن",
           "presentation": "audio"
         },
         {
@@ -1885,7 +1885,7 @@
           "time_limit": 60,
           "translation": "ملت",
           "question": "nation",
-          "hint": "ملت، کشور",
+          "hint": "ملت",
           "presentation": "audio"
         },
         {
@@ -1948,7 +1948,7 @@
       {
         "word": "nice",
         "ipa": "/naɪs/",
-        "meaning": "خوب، دلپذیر",
+        "meaning": "دلپذیر",
         "pos": "adj."
       },
       {
@@ -1966,7 +1966,7 @@
       {
         "word": "bye",
         "ipa": "/baɪ/",
-        "meaning": "خداحافظ (غیررسمی)",
+        "meaning": "خداحافظی کوتاه",
         "pos": "interj."
       },
       {
@@ -1996,7 +1996,7 @@
       {
         "word": "front desk clerk",
         "ipa": "/ˌfrʌnt ˈdesk klɜːrk/",
-        "meaning": "مسئول پذیرش",
+        "meaning": "کارمند میز پذیرش",
         "pos": "n.",
         "category": "Jobs"
       },
@@ -2031,7 +2031,7 @@
       {
         "word": "author",
         "ipa": "/ˈɔːθər/",
-        "meaning": "نویسنده",
+        "meaning": "نویسندهٔ کتاب",
         "pos": "n.",
         "category": "Jobs"
       },
@@ -2085,7 +2085,7 @@
       {
         "word": "snap a picture",
         "ipa": "/snæp ə ˈpɪktʃər/",
-        "meaning": "عکس گرفتن",
+        "meaning": "عکس فوری گرفتن",
         "pos": "v."
       },
       {
@@ -2097,13 +2097,13 @@
       {
         "word": "inhabit",
         "ipa": "/ɪnˈhæbɪt/",
-        "meaning": "سکونت داشتن",
+        "meaning": "سکونت رسمی",
         "pos": "v."
       },
       {
         "word": "live in",
         "ipa": "/lɪv ɪn/",
-        "meaning": "سکونت داشتن",
+        "meaning": "زندگی کردن در جایی",
         "pos": "v."
       },
       {
@@ -2139,13 +2139,13 @@
       {
         "word": "a moment",
         "ipa": "/ə ˈmoʊmənt/",
-        "meaning": "یک لحظه",
+        "meaning": "مدت خیلی کوتاه",
         "pos": "phr."
       },
       {
         "word": "by",
         "ipa": "/baɪ/",
-        "meaning": "کنار / در نزدیکی",
+        "meaning": "در کنار",
         "pos": "prep."
       },
       {
@@ -2175,7 +2175,7 @@
       {
         "word": "locate",
         "ipa": "/ˈloʊkeɪt/",
-        "meaning": "مکان‌یابی، پیدا کردن",
+        "meaning": "مکان‌یابی",
         "pos": "v."
       },
       {
@@ -2217,7 +2217,7 @@
       {
         "word": "sacred",
         "ipa": "/ˈseɪkrɪd/",
-        "meaning": "مقدس، متبرک",
+        "meaning": "متبرک",
         "pos": "n."
       },
       {
@@ -2241,7 +2241,7 @@
       {
         "word": "reduction",
         "ipa": "/rɪˈdʌkʃn/",
-        "meaning": "کاهش، تخفیف",
+        "meaning": "کاهش",
         "pos": "n."
       },
       {
@@ -2331,7 +2331,7 @@
       {
         "word": "commence",
         "ipa": "/kəˈmens/",
-        "meaning": "آغاز کردن",
+        "meaning": "آغاز رسمی",
         "pos": "v."
       },
       {
@@ -2373,13 +2373,13 @@
       {
         "word": "task",
         "ipa": "/tæsk/",
-        "meaning": "وظیفه، کار",
+        "meaning": "وظیفه",
         "pos": "n."
       },
       {
         "word": "duty",
         "ipa": "/ˈduːti/",
-        "meaning": "مسئولیت، وظیفه",
+        "meaning": "مسئولیت",
         "pos": "n."
       },
       {
@@ -2391,7 +2391,7 @@
       {
         "word": "the past",
         "ipa": "/ðə pæst/",
-        "meaning": "گذشته",
+        "meaning": "زمان گذشته",
         "pos": "n."
       },
       {
@@ -2415,19 +2415,19 @@
       {
         "word": "alter",
         "ipa": "/ˈɔːltər/",
-        "meaning": "تغییر دادن",
+        "meaning": "تغییر جزئی",
         "pos": "v."
       },
       {
         "word": "research",
         "ipa": "/ˈriːsɜːrtʃ/",
-        "meaning": "تحقیق، پژوهش",
+        "meaning": "پژوهش",
         "pos": "n."
       },
       {
         "word": "investigation",
         "ipa": "/ɪnˌvestɪˈɡeɪʃn/",
-        "meaning": "بررسی، تحقیق",
+        "meaning": "بررسی یک موضوع",
         "pos": "n."
       },
       {
@@ -2439,19 +2439,19 @@
       {
         "word": "party",
         "ipa": "/ˈpɑːrti/",
-        "meaning": "مهمانی، جشن",
+        "meaning": "مهمانی",
         "pos": "n."
       },
       {
         "word": "celebration",
         "ipa": "/ˌseləˈbreɪʃn/",
-        "meaning": "جشن، مراسم",
+        "meaning": "جشن",
         "pos": "n."
       },
       {
         "word": "nation",
         "ipa": "/ˈneɪʃn/",
-        "meaning": "ملت، کشور",
+        "meaning": "ملت",
         "pos": "n."
       },
       {

@@ -494,7 +494,7 @@
           "time_limit": 60,
           "question": "Synonym: dinner",
           "expected_answer": "supper",
-          "translation": "شام",
+          "translation": "شام سبک شب",
           "explanation": "مترادف یا متضاد مناسب را بنویس.",
           "hint": "dinner = شام"
         },
@@ -610,10 +610,10 @@
           "id": "evolve-1-l03-01-dic-10",
           "time_limit": 60,
           "expected_answer": "flat",
-          "translation": "آپارتمان (انگلیسی بریتانیایی)",
+          "translation": "آپارتمان بریتانیایی",
           "question": "flat",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "آپارتمان (انگلیسی بریتانیایی)",
+          "hint": "آپارتمان بریتانیایی",
           "presentation": "audio"
         },
         {
@@ -640,10 +640,10 @@
           "id": "evolve-1-l03-01-dic-13",
           "time_limit": 60,
           "expected_answer": "living room",
-          "translation": "اتاق نشیمن، پذیرایی",
+          "translation": "اتاق پذیرایی",
           "question": "living room",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "اتاق نشیمن، پذیرایی",
+          "hint": "اتاق پذیرایی",
           "presentation": "audio"
         },
         {
@@ -680,10 +680,10 @@
           "id": "evolve-1-l03-01-dic-17",
           "time_limit": 60,
           "expected_answer": "supper",
-          "translation": "شام",
+          "translation": "شام سبک شب",
           "question": "supper",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "شام",
+          "hint": "شام سبک شب",
           "presentation": "audio"
         },
         {
@@ -818,7 +818,7 @@
       {
         "word": "flat",
         "ipa": "/flæt/",
-        "meaning": "آپارتمان (انگلیسی بریتانیایی)",
+        "meaning": "آپارتمان بریتانیایی",
         "pos": "n."
       },
       {
@@ -836,7 +836,7 @@
       {
         "word": "living room",
         "ipa": "/ˈlɪvɪŋ ˌruːm/",
-        "meaning": "اتاق نشیمن، پذیرایی",
+        "meaning": "اتاق پذیرایی",
         "pos": "n."
       },
       {
@@ -860,7 +860,7 @@
       {
         "word": "supper",
         "ipa": "/ˈsʌpər/",
-        "meaning": "شام",
+        "meaning": "شام سبک شب",
         "pos": "n."
       },
       {

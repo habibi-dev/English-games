@@ -731,10 +731,10 @@
           "id": "evolve-1-l02-01-dic-f-05",
           "time_limit": 60,
           "expected_answer": "dad",
-          "translation": "بابا، پدر (غیررسمی)",
+          "translation": "بابا",
           "question": "dad",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "بابا، پدر (غیررسمی)",
+          "hint": "بابا",
           "presentation": "audio",
           "group": "Family"
         },
@@ -753,10 +753,10 @@
           "id": "evolve-1-l02-01-dic-f-07",
           "time_limit": 60,
           "expected_answer": "grandpa",
-          "translation": "پدربزرگ (غیررسمی)",
+          "translation": "بابابزرگ",
           "question": "grandpa",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "پدربزرگ (غیررسمی)",
+          "hint": "بابابزرگ",
           "presentation": "audio",
           "group": "Family"
         },
@@ -1294,7 +1294,7 @@
       {
         "word": "dad",
         "ipa": "/dæd/",
-        "meaning": "بابا، پدر (غیررسمی)",
+        "meaning": "بابا",
         "pos": "n.",
         "category": "Family"
       },
@@ -1308,7 +1308,7 @@
       {
         "word": "grandpa",
         "ipa": "/ˈɡrænˌpɑː/",
-        "meaning": "پدربزرگ (غیررسمی)",
+        "meaning": "بابابزرگ",
         "pos": "n.",
         "category": "Family"
       },

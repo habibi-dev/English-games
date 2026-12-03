@@ -233,7 +233,7 @@
           "time_limit": 60,
           "question": "Synonym: ad",
           "expected_answer": "advertisement",
-          "translation": "آگهی",
+          "translation": "شکل کامل آگهی",
           "explanation": "مترادف را بنویس.",
           "hint": "ad = آگهی"
         },
@@ -242,7 +242,7 @@
           "time_limit": 60,
           "question": "Synonym: advertisement",
           "expected_answer": "ad",
-          "translation": "آگهی",
+          "translation": "شکل کوتاه آگهی",
           "explanation": "مترادف را بنویس.",
           "hint": "advertisement = آگهی"
         },
@@ -295,20 +295,20 @@
           "id": "evolve-1-l03-04-dic-01",
           "time_limit": 60,
           "expected_answer": "ad",
-          "translation": "آگهی",
+          "translation": "شکل کوتاه آگهی",
           "question": "ad",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "آگهی",
+          "hint": "شکل کوتاه آگهی",
           "presentation": "audio"
         },
         {
           "id": "evolve-1-l03-04-dic-02",
           "time_limit": 60,
           "expected_answer": "advertisement",
-          "translation": "آگهی",
+          "translation": "شکل کامل آگهی",
           "question": "advertisement",
           "explanation": "واژه را با املای درست بنویس.",
-          "hint": "آگهی",
+          "hint": "شکل کامل آگهی",
           "presentation": "audio"
         },
         {
@@ -429,13 +429,13 @@
       {
         "word": "ad",
         "ipa": "/æd/",
-        "meaning": "آگهی",
+        "meaning": "شکل کوتاه آگهی",
         "pos": "n."
       },
       {
         "word": "advertisement",
         "ipa": "/ˌædvərˈtaɪzmənt/",
-        "meaning": "آگهی",
+        "meaning": "شکل کامل آگهی",
         "pos": "n."
       },
       {

@@ -1718,8 +1718,11 @@ function renderQuestion(root, session, flow) {
   const timerIcon = h('span', { class: 'timer-icon', 'aria-hidden': 'true' }, uiIcon('clock'));
   const timerText = h('span', { class: 'timer-text' });
   const feedback = h('div', { class: 'feedback', hidden: true, role: 'alert' });
-  // In meaning mode the hint is already the question, so there is no hint button.
-  const hintText = q.hint && q.presentation !== 'meaning' ? h('p', { class: 'hint', dir: 'rtl', hidden: true }, q.hint) : null;
+  // Meaning and letters already show the Persian meaning as the question, so there is no second hint.
+  const hintText =
+    q.hint && q.presentation !== 'meaning' && q.presentation !== 'letters'
+      ? h('p', { class: 'hint', dir: 'rtl', hidden: true }, q.hint)
+      : null;
   const submitButton = h('button', { type: 'button', class: 'btn primary', onclick: submit }, 'Submit answer');
   // Small red button beside Submit: gives up on the question. It counts as a wrong answer, and the correct answer is shown.
   const skipButton = h('button', { type: 'button', class: 'btn danger skip-btn', onclick: skip }, 'Skip');
@@ -1950,7 +1953,11 @@ function renderQuestion(root, session, flow) {
           badge(topicLabel(q.topic)),
           badge(DIFFICULTIES[q.difficulty] ?? q.difficulty),
         ),
-        h('p', { class: 'instruction', dir: 'auto' }, instructionFor(q)),
+        h(
+          'p',
+          { class: `instruction${q.presentation === 'meaning' ? ' meaning-instruction' : ''}`, dir: 'auto' },
+          instructionFor(q),
+        ),
         questionBlock(q),
       ),
       // Answer zone: the input (or choices) and the optional hint.
@@ -1993,6 +2000,20 @@ function persianPrompt(q, text, wordNodes) {
     ? questionSpeakButton(text, { lang: 'fa-IR', label: 'Read the Persian sentence aloud' })
     : null;
   return button ? h('div', { class: 'q-english-row', dir: 'rtl' }, line, button) : line;
+}
+
+/**
+ * A dictation meaning, labeled so it is read as a definition and not as an order
+ * ("fill the blank", "choose", and similar glosses).
+ */
+function meaningCard(hint) {
+  if (!hint) return null;
+  return h(
+    'div',
+    { class: 'meaning-card' },
+    h('span', { class: 'meaning-kicker' }, 'Meaning'),
+    h('p', { class: 'question meaning-question', dir: 'rtl' }, hint),
+  );
 }
 
 /**
@@ -2041,19 +2062,16 @@ function questionBlock(q) {
   // Two separate lines: the Persian instruction (right-to-left) and the English sentence (left-to-right).
   const { instruction, sentence: englishLine } = splitPrompt(q.question);
 
-  // Meaning mode (dictation): the Persian meaning is the question, and the learner writes the English word.
+  // Meaning mode (dictation): the Persian line is a definition, not an instruction.
+  // The "Meaning" label keeps a gloss such as a verb from looking like the task itself.
   if (q.presentation === 'meaning') {
-    return h('div', { class: 'question-block' }, h('p', { class: 'question meaning-question', dir: 'rtl' }, q.hint));
+    return h('div', { class: 'question-block' }, meaningCard(q.hint));
   }
 
   // Letters mode (dictation): the letter tiles are the answer, built by the answer widget.
   // The Persian meaning is shown above them, so the learner knows which word to spell.
   if (q.presentation === 'letters') {
-    return h(
-      'div',
-      { class: 'question-block letters-only' },
-      q.hint ? h('p', { class: 'question meaning-question', dir: 'rtl' }, q.hint) : null,
-    );
+    return h('div', { class: 'question-block letters-only' }, meaningCard(q.hint));
   }
 
   // Listening question: the English text stays hidden, only the play button is shown (no glossary either,

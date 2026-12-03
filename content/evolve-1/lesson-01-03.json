@@ -701,7 +701,7 @@
           "expected_answer": "an",
           "explanation": "apple با صدای صدادار شروع می‌شود، پس an می‌آید.",
           "time_limit": 60,
-          "translation": "یک (قبل از صدای صدادار)",
+          "translation": "یکِ پیش از صدای صدادار",
           "question": "جای خالی را کامل کن: Here's ___ apple.",
           "hint": "apple = سیب. راهنما: صدای اول کلمه صدادار است.",
           "options": [
@@ -1511,9 +1511,9 @@
           "expected_answer": "one moment",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "یک لحظه",
+          "translation": "خواهش برای کمی صبر",
           "question": "one moment",
-          "hint": "یک لحظه",
+          "hint": "خواهش برای کمی صبر",
           "presentation": "audio"
         },
         {
@@ -1651,9 +1651,9 @@
           "expected_answer": "an",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "یک (قبل از صدای صدادار)",
+          "translation": "یکِ پیش از صدای صدادار",
           "question": "an",
-          "hint": "یک (قبل از صدای صدادار)",
+          "hint": "یکِ پیش از صدای صدادار",
           "presentation": "audio"
         },
         {
@@ -1721,9 +1721,9 @@
           "expected_answer": "quickly",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "سریع (قید)",
+          "translation": "به سرعت",
           "question": "quickly",
-          "hint": "سریع (قید)",
+          "hint": "به سرعت",
           "presentation": "audio"
         },
         {
@@ -1761,9 +1761,9 @@
           "expected_answer": "neatly",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "مرتب (قید)",
+          "translation": "با نظم",
           "question": "neatly",
-          "hint": "مرتب (قید)",
+          "hint": "با نظم",
           "presentation": "audio"
         },
         {
@@ -2036,7 +2036,7 @@
       {
         "word": "one moment",
         "ipa": "/wʌn ˈmoʊmənt/",
-        "meaning": "یک لحظه",
+        "meaning": "خواهش برای کمی صبر",
         "pos": "phr."
       },
       {
@@ -2120,7 +2120,7 @@
       {
         "word": "an",
         "ipa": "/ən/",
-        "meaning": "یک (قبل از صدای صدادار)",
+        "meaning": "یکِ پیش از صدای صدادار",
         "pos": "det."
       },
       {
@@ -2162,7 +2162,7 @@
       {
         "word": "quickly",
         "ipa": "/ˈkwɪkli/",
-        "meaning": "سریع (قید)",
+        "meaning": "به سرعت",
         "pos": "adv."
       },
       {
@@ -2186,7 +2186,7 @@
       {
         "word": "neatly",
         "ipa": "/ˈniːtli/",
-        "meaning": "مرتب (قید)",
+        "meaning": "با نظم",
         "pos": "adv."
       },
       {

@@ -1125,7 +1125,7 @@
           "expected_answer": "put on",
           "explanation": "Wear و put on هر دو به معنی پوشیدن لباس هستند.",
           "time_limit": 60,
-          "translation": "پوشیدن (لباس)",
+          "translation": "به تن کردن",
           "question": "کدام عبارت هم‌معنی wear است؟",
           "hint": "wear = پوشیدن (لباس)",
           "options": [
@@ -1206,7 +1206,7 @@
           "explanation": "Complete و fill in وقتی دربارهٔ پر کردن فرم یا جای خالی حرف می‌زنیم هم‌معنی‌اند.",
           "hint": "complete = کامل کردن",
           "time_limit": 60,
-          "translation": "جای خالی را پر کردن"
+          "translation": "پر کردن فرم"
         },
         {
           "id": "evolve-1-l02-voc-02",
@@ -1229,7 +1229,7 @@
           "explanation": "Then و after در معنی سپس یا بعد از آن هم‌معنی‌اند.",
           "hint": "then = سپس",
           "time_limit": 60,
-          "translation": "بعد از / سپس"
+          "translation": "بعد از"
         },
         {
           "id": "evolve-1-l02-voc-04",
@@ -1270,7 +1270,7 @@
           "explanation": "Pupil و learner هر دو به کسی اشاره می‌کنند که یاد می‌گیرد؛ هر دو را بنویس.",
           "hint": "student = دانش‌آموز / دانشجو",
           "time_limit": 60,
-          "translation": "دانش‌آموز"
+          "translation": "دانش‌آموز مدرسه"
         },
         {
           "id": "evolve-1-l02-voc-08",
@@ -1288,7 +1288,7 @@
           "explanation": "Talk و speak در معنی حرف زدن تقریباً به یک معنی به کار می‌روند.",
           "hint": "talk = صحبت کردن",
           "time_limit": 60,
-          "translation": "صحبت کردن"
+          "translation": "سخن گفتن"
         },
         {
           "id": "evolve-1-l02-voc-10",
@@ -1458,7 +1458,7 @@
           "explanation": "Fall و autumn هر دو نام فصل پاییز هستند.",
           "hint": "fall = پاییز",
           "time_limit": 60,
-          "translation": "پاییز"
+          "translation": "پاییز بریتانیایی"
         },
         {
           "id": "evolve-1-l02-voc-26",
@@ -1476,7 +1476,7 @@
           "explanation": "Wear و put on هر دو به معنی پوشیدن لباس هستند.",
           "hint": "wear = پوشیدن",
           "time_limit": 60,
-          "translation": "پوشیدن (لباس)"
+          "translation": "به تن کردن"
         },
         {
           "id": "evolve-1-l02-voc-28",
@@ -2015,9 +2015,9 @@
           "expected_answer": "the United States",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "ایالات متحده",
+          "translation": "ایالات متحده با حرف تعریف",
           "question": "the United States",
-          "hint": "ایالات متحده",
+          "hint": "ایالات متحده با حرف تعریف",
           "presentation": "audio",
           "group": "Countries"
         },
@@ -2268,9 +2268,9 @@
           "expected_answer": "point",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "نکته / نقطه",
+          "translation": "نکته",
           "question": "point",
-          "hint": "نکته / نقطه",
+          "hint": "نکته",
           "presentation": "audio"
         },
         {
@@ -2319,9 +2319,9 @@
           "expected_answer": "fill in",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "جای خالی را پر کردن",
+          "translation": "پر کردن فرم",
           "question": "fill in",
-          "hint": "جای خالی را پر کردن",
+          "hint": "پر کردن فرم",
           "presentation": "audio"
         },
         {
@@ -2339,9 +2339,9 @@
           "expected_answer": "chart",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "جدول / نمودار",
+          "translation": "هم جدول و هم نمودار",
           "question": "chart",
-          "hint": "جدول / نمودار",
+          "hint": "هم جدول و هم نمودار",
           "presentation": "audio"
         },
         {
@@ -2379,9 +2379,9 @@
           "expected_answer": "after",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "بعد از / سپس",
+          "translation": "بعد از",
           "question": "after",
-          "hint": "بعد از / سپس",
+          "hint": "بعد از",
           "presentation": "audio"
         },
         {
@@ -2450,9 +2450,9 @@
           "expected_answer": "student",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "دانش‌آموز / دانشجو",
+          "translation": "دانش‌آموز یا دانشجو",
           "question": "student",
-          "hint": "دانش‌آموز / دانشجو",
+          "hint": "دانش‌آموز یا دانشجو",
           "presentation": "audio"
         },
         {
@@ -2460,9 +2460,9 @@
           "expected_answer": "pupil",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "دانش‌آموز",
+          "translation": "دانش‌آموز مدرسه",
           "question": "pupil",
-          "hint": "دانش‌آموز",
+          "hint": "دانش‌آموز مدرسه",
           "presentation": "audio"
         },
         {
@@ -2551,9 +2551,9 @@
           "expected_answer": "correct",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "درست / اصلاح کردن",
+          "translation": "صحیح یا اصلاح کردن",
           "question": "correct",
-          "hint": "درست / اصلاح کردن",
+          "hint": "صحیح یا اصلاح کردن",
           "presentation": "audio"
         },
         {
@@ -2661,9 +2661,9 @@
           "expected_answer": "choose",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "انتخاب کردن",
+          "translation": "برگزیدن",
           "question": "choose",
-          "hint": "انتخاب کردن",
+          "hint": "برگزیدن",
           "presentation": "audio"
         },
         {
@@ -2751,9 +2751,9 @@
           "expected_answer": "talk",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "صحبت کردن",
+          "translation": "گفتگو کردن",
           "question": "talk",
-          "hint": "صحبت کردن",
+          "hint": "گفتگو کردن",
           "presentation": "audio"
         },
         {
@@ -2842,9 +2842,9 @@
           "expected_answer": "speak",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "صحبت کردن",
+          "translation": "سخن گفتن",
           "question": "speak",
-          "hint": "صحبت کردن",
+          "hint": "سخن گفتن",
           "presentation": "audio"
         },
         {
@@ -2982,9 +2982,9 @@
           "expected_answer": "fall",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "پاییز",
+          "translation": "پاییز آمریکایی",
           "question": "fall",
-          "hint": "پاییز",
+          "hint": "پاییز آمریکایی",
           "presentation": "audio"
         },
         {
@@ -2992,9 +2992,9 @@
           "expected_answer": "autumn",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "پاییز",
+          "translation": "پاییز بریتانیایی",
           "question": "autumn",
-          "hint": "پاییز",
+          "hint": "پاییز بریتانیایی",
           "presentation": "audio"
         },
         {
@@ -3022,9 +3022,9 @@
           "expected_answer": "generally",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "به‌طور کلی / معمولاً",
+          "translation": "به‌طور کلی",
           "question": "generally",
-          "hint": "به‌طور کلی / معمولاً",
+          "hint": "به‌طور کلی",
           "presentation": "audio"
         },
         {
@@ -3032,9 +3032,9 @@
           "expected_answer": "wear",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "پوشیدن (لباس)",
+          "translation": "بر تن داشتن",
           "question": "wear",
-          "hint": "پوشیدن (لباس)",
+          "hint": "بر تن داشتن",
           "presentation": "audio"
         },
         {
@@ -3042,9 +3042,9 @@
           "expected_answer": "put on",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "پوشیدن (لباس)",
+          "translation": "به تن کردن",
           "question": "put on",
-          "hint": "پوشیدن (لباس)",
+          "hint": "به تن کردن",
           "presentation": "audio"
         },
         {
@@ -3082,9 +3082,9 @@
           "expected_answer": "match",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "وصل کردن / جور کردن",
+          "translation": "جور کردن",
           "question": "match",
-          "hint": "وصل کردن / جور کردن",
+          "hint": "جور کردن",
           "presentation": "audio"
         },
         {
@@ -3102,9 +3102,9 @@
           "expected_answer": "join",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "پیوستن / وصل کردن",
+          "translation": "پیوستن",
           "question": "join",
-          "hint": "پیوستن / وصل کردن",
+          "hint": "پیوستن",
           "presentation": "audio"
         },
         {
@@ -3112,9 +3112,9 @@
           "expected_answer": "link",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "پیوند دادن / وصل کردن",
+          "translation": "پیوند دادن",
           "question": "link",
-          "hint": "پیوند دادن / وصل کردن",
+          "hint": "پیوند دادن",
           "presentation": "audio"
         },
         {
@@ -3152,9 +3152,9 @@
           "expected_answer": "true",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "درست / راست",
+          "translation": "راست و حقیقت",
           "question": "true",
-          "hint": "درست / راست",
+          "hint": "راست و حقیقت",
           "presentation": "audio"
         },
         {
@@ -3212,9 +3212,9 @@
           "expected_answer": "discover",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "کشف کردن / پیدا کردن",
+          "translation": "کشف کردن",
           "question": "discover",
-          "hint": "کشف کردن / پیدا کردن",
+          "hint": "کشف کردن",
           "presentation": "audio"
         },
         {
@@ -3252,9 +3252,9 @@
           "expected_answer": "the same",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "یکسان / همان",
+          "translation": "یکسان با حرف تعریف",
           "question": "the same",
-          "hint": "یکسان / همان",
+          "hint": "یکسان با حرف تعریف",
           "presentation": "audio"
         },
         {
@@ -3305,7 +3305,7 @@
       {
         "word": "point",
         "ipa": "/pɔɪnt/",
-        "meaning": "نکته / نقطه",
+        "meaning": "نکته",
         "pos": "n."
       },
       {
@@ -3329,7 +3329,7 @@
       {
         "word": "fill in",
         "ipa": "/fɪl ɪn/",
-        "meaning": "جای خالی را پر کردن",
+        "meaning": "پر کردن فرم",
         "pos": "v."
       },
       {
@@ -3341,7 +3341,7 @@
       {
         "word": "chart",
         "ipa": "/tʃɑːrt/",
-        "meaning": "جدول / نمودار",
+        "meaning": "هم جدول و هم نمودار",
         "pos": "n."
       },
       {
@@ -3365,7 +3365,7 @@
       {
         "word": "after",
         "ipa": "/ˈæftər/",
-        "meaning": "بعد از / سپس",
+        "meaning": "بعد از",
         "pos": "prep."
       },
       {
@@ -3401,13 +3401,13 @@
       {
         "word": "student",
         "ipa": "/ˈstuːdnt/",
-        "meaning": "دانش‌آموز / دانشجو",
+        "meaning": "دانش‌آموز یا دانشجو",
         "pos": "n."
       },
       {
         "word": "pupil",
         "ipa": "/ˈpjuːpəl/",
-        "meaning": "دانش‌آموز",
+        "meaning": "دانش‌آموز مدرسه",
         "pos": "n."
       },
       {
@@ -3455,7 +3455,7 @@
       {
         "word": "correct",
         "ipa": "/kəˈrekt/",
-        "meaning": "درست / اصلاح کردن",
+        "meaning": "صحیح یا اصلاح کردن",
         "pos": "adj."
       },
       {
@@ -3521,7 +3521,7 @@
       {
         "word": "choose",
         "ipa": "/tʃuːz/",
-        "meaning": "انتخاب کردن",
+        "meaning": "برگزیدن",
         "pos": "v."
       },
       {
@@ -3575,7 +3575,7 @@
       {
         "word": "talk",
         "ipa": "/tɔːk/",
-        "meaning": "صحبت کردن",
+        "meaning": "گفتگو کردن",
         "pos": "v."
       },
       {
@@ -3623,7 +3623,7 @@
       {
         "word": "speak",
         "ipa": "/spiːk/",
-        "meaning": "صحبت کردن",
+        "meaning": "سخن گفتن",
         "pos": "v."
       },
       {
@@ -3937,7 +3937,7 @@
       {
         "word": "the United States",
         "ipa": "/ðə juˌnaɪtɪd ˈsteɪts/",
-        "meaning": "ایالات متحده",
+        "meaning": "ایالات متحده با حرف تعریف",
         "pos": "n.",
         "category": "Countries"
       },
@@ -4170,13 +4170,13 @@
       {
         "word": "fall",
         "ipa": "/fɔːl/",
-        "meaning": "پاییز",
+        "meaning": "پاییز آمریکایی",
         "pos": "n."
       },
       {
         "word": "autumn",
         "ipa": "/ˈɔːtəm/",
-        "meaning": "پاییز",
+        "meaning": "پاییز بریتانیایی",
         "pos": "n."
       },
       {
@@ -4194,19 +4194,19 @@
       {
         "word": "generally",
         "ipa": "/ˈdʒenrəli/",
-        "meaning": "به‌طور کلی / معمولاً",
+        "meaning": "به‌طور کلی",
         "pos": "adv."
       },
       {
         "word": "wear",
         "ipa": "/wer/",
-        "meaning": "پوشیدن (لباس)",
+        "meaning": "بر تن داشتن",
         "pos": "v."
       },
       {
         "word": "put on",
         "ipa": "/pʊt ɑːn/",
-        "meaning": "پوشیدن (لباس)",
+        "meaning": "به تن کردن",
         "pos": "v."
       },
       {
@@ -4230,7 +4230,7 @@
       {
         "word": "match",
         "ipa": "/mætʃ/",
-        "meaning": "وصل کردن / جور کردن",
+        "meaning": "جور کردن",
         "pos": "v."
       },
       {
@@ -4242,13 +4242,13 @@
       {
         "word": "join",
         "ipa": "/dʒɔɪn/",
-        "meaning": "پیوستن / وصل کردن",
+        "meaning": "پیوستن",
         "pos": "v."
       },
       {
         "word": "link",
         "ipa": "/lɪŋk/",
-        "meaning": "پیوند دادن / وصل کردن",
+        "meaning": "پیوند دادن",
         "pos": "v."
       },
       {
@@ -4272,7 +4272,7 @@
       {
         "word": "true",
         "ipa": "/truː/",
-        "meaning": "درست / راست",
+        "meaning": "راست و حقیقت",
         "pos": "adj."
       },
       {
@@ -4308,7 +4308,7 @@
       {
         "word": "discover",
         "ipa": "/dɪˈskʌvər/",
-        "meaning": "کشف کردن / پیدا کردن",
+        "meaning": "کشف کردن",
         "pos": "v."
       },
       {
@@ -4332,7 +4332,7 @@
       {
         "word": "the same",
         "ipa": "/ðə seɪm/",
-        "meaning": "یکسان / همان",
+        "meaning": "یکسان با حرف تعریف",
         "pos": "phr."
       },
       {

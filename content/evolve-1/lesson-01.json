@@ -246,7 +246,7 @@
           "question": "به من بگو.",
           "expected_answer": "Tell me.",
           "explanation": "جمله‌ی فارسی را با صدا یا تایپ به انگلیسی بگو.",
-          "hint": "کلمه‌های کلیدی: tell = گفتن (به کسی). راهنما: جمله‌ی فارسی را بشنو و بعد آن را با صدای بلند به انگلیسی بگو.",
+          "hint": "کلمه‌های کلیدی: tell = به کسی گفتن. راهنما: جمله‌ی فارسی را بشنو و بعد آن را با صدای بلند به انگلیسی بگو.",
           "time_limit": 60,
           "translation": "به من بگو."
         },
@@ -2138,7 +2138,7 @@
           "expected_answer": "Tell me.",
           "explanation": "جمله‌ی فارسی را با صدا یا تایپ به انگلیسی بگو.",
           "time_limit": 60,
-          "hint": "کلمه‌های کلیدی: tell = گفتن (به کسی). راهنما: جمله‌ی فارسی را بشنو و بعد آن را با صدای بلند به انگلیسی بگو.",
+          "hint": "کلمه‌های کلیدی: tell = به کسی گفتن. راهنما: جمله‌ی فارسی را بشنو و بعد آن را با صدای بلند به انگلیسی بگو.",
           "translation": "به من بگو."
         },
         {
@@ -3106,7 +3106,7 @@
             "is"
           ],
           "explanation": "شکل درست فعل را با فاعل جمله انتخاب کن.",
-          "hint": "check = بررسی کردن / چک کردن",
+          "hint": "check = چک کردن",
           "time_limit": 60,
           "translation": "من ثبت ورود می‌کنم."
         },
@@ -3120,7 +3120,7 @@
             "is"
           ],
           "explanation": "شکل درست فعل را با فاعل جمله انتخاب کن.",
-          "hint": "check = بررسی کردن / چک کردن",
+          "hint": "check = چک کردن",
           "time_limit": 60,
           "translation": "من ترک هتل می‌کنم."
         },
@@ -3357,7 +3357,7 @@
           "explanation": "First name و given name هر دو به معنی نام کوچک هستند.",
           "hint": "first name = نام کوچک",
           "time_limit": 60,
-          "translation": "نام کوچک"
+          "translation": "نام کوچک رسمی"
         },
         {
           "id": "evolve-1-l01-voc-02",
@@ -3366,7 +3366,7 @@
           "explanation": "Family name نیز به معنی نام خانوادگی است.",
           "hint": "last name = نام خانوادگی",
           "time_limit": 60,
-          "translation": "نام خانوادگی"
+          "translation": "نام خانوادگی رسمی"
         },
         {
           "id": "evolve-1-l01-voc-03",
@@ -3403,7 +3403,7 @@
           "explanation": "Close و shut در معنی فعل بستن به هم نزدیک‌اند.",
           "hint": "close = بستن / نزدیک",
           "time_limit": 60,
-          "translation": "بستن (در و پنجره)"
+          "translation": "بستن در و پنجره"
         },
         {
           "id": "evolve-1-l01-voc-06",
@@ -3412,7 +3412,7 @@
           "explanation": "Start و begin هر دو به معنی شروع کردن هستند.",
           "hint": "start = شروع کردن",
           "time_limit": 60,
-          "translation": "شروع کردن"
+          "translation": "آغاز کردن"
         },
         {
           "id": "evolve-1-l01-voc-07",
@@ -3430,7 +3430,7 @@
           "explanation": "Example و instance در بسیاری از جمله‌ها به معنی نمونه هستند.",
           "hint": "example = مثال / نمونه",
           "time_limit": 60,
-          "translation": "نمونه / مثال"
+          "translation": "نمونه"
         },
         {
           "id": "evolve-1-l01-voc-09",
@@ -3499,7 +3499,7 @@
           "explanation": "Open و close در اینجا به معنی باز کردن و بستن هستند.",
           "hint": "open = باز کردن / باز",
           "time_limit": 60,
-          "translation": "بستن / نزدیک"
+          "translation": "هم بستن و هم نزدیک"
         },
         {
           "id": "evolve-1-l01-voc-16",
@@ -3661,7 +3661,7 @@
           "explanation": "کلمه‌ای را بنویس که معنای مخالف دارد.",
           "hint": "this = این",
           "time_limit": 60,
-          "translation": "آن"
+          "translation": "آن، برای اشاره"
         },
         {
           "id": "evolve-1-l01-voc-34",
@@ -3796,7 +3796,7 @@
           "question": "Synonym: tell",
           "expected_answer": "say",
           "explanation": "tell و say تقریباً هم‌معنی هستند.",
-          "hint": "tell = گفتن (به کسی)",
+          "hint": "tell = به کسی گفتن",
           "translation": "گفتن"
         },
         {
@@ -3866,9 +3866,9 @@
           "question": "given name",
           "expected_answer": "given name",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "نام کوچک",
+          "hint": "نام کوچک رسمی",
           "time_limit": 60,
-          "translation": "نام کوچک"
+          "translation": "نام کوچک رسمی"
         },
         {
           "id": "evolve-1-l01-dic-007",
@@ -3884,9 +3884,9 @@
           "question": "family name",
           "expected_answer": "family name",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "نام خانوادگی",
+          "hint": "نام خانوادگی رسمی",
           "time_limit": 60,
-          "translation": "نام خانوادگی"
+          "translation": "نام خانوادگی رسمی"
         },
         {
           "id": "evolve-1-l01-dic-009",
@@ -3902,9 +3902,9 @@
           "question": "that",
           "expected_answer": "that",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "آن",
+          "hint": "آن، برای اشاره",
           "time_limit": 60,
-          "translation": "آن"
+          "translation": "آن، برای اشاره"
         },
         {
           "id": "evolve-1-l01-dic-011",
@@ -4091,9 +4091,9 @@
           "question": "tell",
           "expected_answer": "tell",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "گفتن (به کسی)",
+          "hint": "به کسی گفتن",
           "time_limit": 60,
-          "translation": "گفتن (به کسی)"
+          "translation": "به کسی گفتن"
         },
         {
           "id": "evolve-1-l01-dic-032",
@@ -4190,18 +4190,18 @@
           "question": "close",
           "expected_answer": "close",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "بستن / نزدیک",
+          "hint": "هم بستن و هم نزدیک",
           "time_limit": 60,
-          "translation": "بستن / نزدیک"
+          "translation": "هم بستن و هم نزدیک"
         },
         {
           "id": "evolve-1-l01-dic-043",
           "question": "shut",
           "expected_answer": "shut",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "بستن (در و پنجره)",
+          "hint": "بستن در و پنجره",
           "time_limit": 60,
-          "translation": "بستن (در و پنجره)"
+          "translation": "بستن در و پنجره"
         },
         {
           "id": "evolve-1-l01-dic-044",
@@ -4253,9 +4253,9 @@
           "question": "speaking",
           "expected_answer": "speaking",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "صحبت کردن",
+          "hint": "در حال صحبت کردن",
           "time_limit": 60,
-          "translation": "صحبت کردن"
+          "translation": "در حال صحبت کردن"
         },
         {
           "id": "evolve-1-l01-dic-050",
@@ -4388,18 +4388,18 @@
           "question": "example",
           "expected_answer": "example",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "مثال / نمونه",
+          "hint": "مثال",
           "time_limit": 60,
-          "translation": "مثال / نمونه"
+          "translation": "مثال"
         },
         {
           "id": "evolve-1-l01-dic-065",
           "question": "instance",
           "expected_answer": "instance",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "نمونه / مثال",
+          "hint": "نمونه",
           "time_limit": 60,
-          "translation": "نمونه / مثال"
+          "translation": "نمونه"
         },
         {
           "id": "evolve-1-l01-dic-066",
@@ -4424,9 +4424,9 @@
           "question": "purpose",
           "expected_answer": "purpose",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "منظور / هدف",
+          "hint": "منظور",
           "time_limit": 60,
-          "translation": "منظور / هدف"
+          "translation": "منظور"
         },
         {
           "id": "evolve-1-l01-dic-069",
@@ -4496,9 +4496,9 @@
           "question": "check",
           "expected_answer": "check",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "بررسی کردن / چک کردن",
+          "hint": "چک کردن",
           "time_limit": 60,
-          "translation": "بررسی کردن / چک کردن"
+          "translation": "چک کردن"
         },
         {
           "id": "evolve-1-l01-dic-077",
@@ -4874,9 +4874,9 @@
           "question": "chapter",
           "expected_answer": "chapter",
           "explanation": "به ترتیب حروف و فاصله‌ی بین کلمات دقت کن.",
-          "hint": "فصل (کتاب)",
+          "hint": "فصل کتاب",
           "time_limit": 60,
-          "translation": "فصل (کتاب)"
+          "translation": "فصل کتاب"
         },
         {
           "id": "evolve-1-l01-dic-117",
@@ -5237,7 +5237,7 @@
       {
         "word": "begin",
         "ipa": "/bɪˈɡɪn/",
-        "meaning": "شروع کردن",
+        "meaning": "آغاز کردن",
         "pos": "v."
       },
       {
@@ -5273,13 +5273,13 @@
       {
         "word": "chapter",
         "ipa": "/ˈtʃæptər/",
-        "meaning": "فصل (کتاب)",
+        "meaning": "فصل کتاب",
         "pos": "n."
       },
       {
         "word": "check",
         "ipa": "/tʃek/",
-        "meaning": "بررسی کردن",
+        "meaning": "چک کردن",
         "pos": "v."
       },
       {
@@ -5315,7 +5315,7 @@
       {
         "word": "close",
         "ipa": "/kloʊz/",
-        "meaning": "بستن / نزدیک",
+        "meaning": "هم بستن و هم نزدیک",
         "pos": "n."
       },
       {
@@ -5393,7 +5393,7 @@
       {
         "word": "example",
         "ipa": "/ɪɡˈzæmpəl/",
-        "meaning": "مثال / نمونه",
+        "meaning": "مثال",
         "pos": "n."
       },
       {
@@ -5405,7 +5405,7 @@
       {
         "word": "family name",
         "ipa": "/ˈfæməli neɪm/",
-        "meaning": "نام خانوادگی",
+        "meaning": "نام خانوادگی رسمی",
         "pos": "n."
       },
       {
@@ -5465,7 +5465,7 @@
       {
         "word": "given name",
         "ipa": "/ˈɡɪvən neɪm/",
-        "meaning": "نام کوچک",
+        "meaning": "نام کوچک رسمی",
         "pos": "n."
       },
       {
@@ -5903,7 +5903,7 @@
       {
         "word": "purpose",
         "ipa": "/ˈpɜːrpəs/",
-        "meaning": "منظور / هدف",
+        "meaning": "منظور",
         "pos": "n."
       },
       {
@@ -6059,7 +6059,7 @@
       {
         "word": "shut",
         "ipa": "/ʃʌt/",
-        "meaning": "بستن (در و پنجره)",
+        "meaning": "بستن در و پنجره",
         "pos": "n."
       },
       {
@@ -6077,7 +6077,7 @@
       {
         "word": "speaking",
         "ipa": "/ˈspiːkɪŋ/",
-        "meaning": "صحبت کردن",
+        "meaning": "در حال صحبت کردن",
         "pos": "v."
       },
       {
@@ -6161,13 +6161,13 @@
       {
         "word": "tell",
         "ipa": "/tel/",
-        "meaning": "گفتن (به کسی)",
+        "meaning": "به کسی گفتن",
         "pos": "v."
       },
       {
         "word": "that",
         "ipa": "/ðæt/",
-        "meaning": "آن",
+        "meaning": "آن، برای اشاره",
         "pos": "det."
       },
       {

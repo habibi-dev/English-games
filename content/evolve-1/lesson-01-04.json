@@ -557,9 +557,9 @@
           "expected_answer": "salesperson",
           "explanation": "به ترتیب حروف و شکل نوشتاری واژه با دقت توجه کن.",
           "time_limit": 60,
-          "translation": "فروشنده",
+          "translation": "فروشندهٔ فروشگاه",
           "question": "salesperson",
-          "hint": "فروشنده",
+          "hint": "فروشندهٔ فروشگاه",
           "presentation": "audio",
           "group": "Jobs"
         },
@@ -778,7 +778,7 @@
       {
         "word": "salesperson",
         "ipa": "/ˈseɪlzpɜːrsn/",
-        "meaning": "فروشنده",
+        "meaning": "فروشندهٔ فروشگاه",
         "pos": "n.",
         "category": "Jobs"
       },
