@@ -49,6 +49,7 @@ class MainActivity : Activity() {
     private var pageLoaded = false
     private var gotInsets = false
     private var insetsApplied = false
+    private var splashDone = false
     private var safeTop = 0
     private var safeBottom = 0
     private var safeLeft = 0
@@ -188,6 +189,7 @@ class MainActivity : Activity() {
         webView.postDelayed({
             pageLoaded = true
             insetsApplied = true
+            showUpdateAfterSplash()
         }, 2500)
 
         if (savedInstanceState == null) {
@@ -211,7 +213,15 @@ class MainActivity : Activity() {
         """.trimIndent()
         webView.evaluateJavascript(js) {
             if (gotInsets) insetsApplied = true
+            showUpdateAfterSplash()
         }
+    }
+
+    /** The update question must wait until the splash screen is gone, or it is shown behind it and lost. */
+    private fun showUpdateAfterSplash() {
+        if (splashDone || !pageLoaded || !insetsApplied) return
+        splashDone = true
+        window.decorView.post { appUpdate.check() }
     }
 
     private fun cssPx(px: Int): String {
@@ -288,7 +298,7 @@ class MainActivity : Activity() {
 
     override fun onStart() {
         super.onStart()
-        appUpdate.check()
+        if (splashDone) appUpdate.check()
     }
 
     override fun onResume() {

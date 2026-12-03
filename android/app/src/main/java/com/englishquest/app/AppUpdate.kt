@@ -64,6 +64,9 @@ class AppUpdate(private val activity: MainActivity) {
                 prefs().edit().putLong(IGNORED, remote.versionCode).apply()
                 busy = false
             }
+            .setOnDismissListener {
+                if (!downloading) busy = false
+            }
             .setCancelable(false)
             .show()
     }
