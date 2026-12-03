@@ -55,6 +55,21 @@
             "Here you are.",
             "Sugar?"
           ]
+        },
+        {
+          "id": "evolve-1-l03-03-mc-04",
+          "time_limit": 60,
+          "expected_answer": "don't",
+          "question": "Sorry, I ___ understand.",
+          "translation": "ببخشید، متوجه نمی‌شوم.",
+          "explanation": "با I از don't استفاده کن، نه doesn't.",
+          "hint": "فاعل اول‌شخص مفرد است",
+          "options": [
+            "don't",
+            "doesn't",
+            "isn't",
+            "aren't"
+          ]
         }
       ]
     },
@@ -74,21 +89,6 @@
           "explanation": "برای انتخاب یکی از دو چیز از or استفاده کن. and یعنی هر دو.",
           "hint": "برای انتخاب یکی از دو چیز",
           "incorrect_sentence": "Coffee and tea?"
-        },
-        {
-          "id": "evolve-1-l03-03-gc-02",
-          "time_limit": 60,
-          "expected_answer": "Sorry, I don't understand. What's a biscuit?",
-          "accepted_answers": [
-            "Sorry, I do not understand. What's a biscuit?",
-            "Sorry, I don't understand. What is a biscuit?",
-            "Sorry, I do not understand. What is a biscuit?"
-          ],
-          "translation": "ببخشید، متوجه نمی‌شوم. بیسکویت چیست؟",
-          "question": "جملهٔ اشتباه را اصلاح کن.",
-          "explanation": "با I از don't استفاده کن، نه doesn't.",
-          "hint": "فاعل اول‌شخص مفرد است",
-          "incorrect_sentence": "Sorry, I doesn't understand. What's a biscuit?"
         }
       ]
     },

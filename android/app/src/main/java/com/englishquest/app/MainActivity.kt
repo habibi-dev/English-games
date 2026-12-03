@@ -25,6 +25,9 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.webkit.PermissionRequest
 import android.widget.Toast
+import androidx.activity.ComponentActivity
+import androidx.activity.OnBackPressedCallback
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
@@ -40,7 +43,7 @@ import java.util.Locale
  * The window behaves like a normal Android app: its own splash, no browser
  * chrome, and the page draws under the status bar and the gesture bar.
  */
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
     private lateinit var webView: WebView
     private lateinit var speaker: NativeSpeaker
     private val appUpdate = AppUpdate(this)
@@ -57,6 +60,35 @@ class MainActivity : Activity() {
     private var keyboardPx = 0
     private var openPractice = false
 
+    /** System "save as" dialog for a progress export from the page. */
+    private val exportLauncher = registerForActivityResult(ActivityResultContracts.CreateDocument("text/plain")) { uri ->
+        val text = pendingExport
+        pendingExport = null
+        if (text == null || uri == null) return@registerForActivityResult
+        val saved = try {
+            contentResolver.openOutputStream(uri)?.use { stream ->
+                stream.write(text.toByteArray(Charsets.UTF_8))
+            }
+            true
+        } catch (_: Exception) {
+            false
+        }
+        Toast.makeText(
+            this,
+            if (saved) "File saved." else "Could not save the file.",
+            Toast.LENGTH_SHORT,
+        ).show()
+    }
+
+    /** WebView file picker (import / choose a file). */
+    private val openDocumentLauncher = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+        val callback = fileCallback
+        fileCallback = null
+        val uri = result.data?.data
+        if (result.resultCode == RESULT_OK && uri != null) callback?.onReceiveValue(arrayOf(uri))
+        else callback?.onReceiveValue(null)
+    }
+
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
         val splash = installSplashScreen()
@@ -67,6 +99,23 @@ class MainActivity : Activity() {
         }
         askForPermissions()
         openPractice = intent?.getBooleanExtra(EXTRA_OPEN_PRACTICE, false) == true
+        // Back climbs parent screens in the page; only leaves the app at the root.
+        onBackPressedDispatcher.addCallback(
+            this,
+            object : OnBackPressedCallback(true) {
+                override fun handleOnBackPressed() {
+                    if (!::webView.isInitialized) {
+                        finish()
+                        return
+                    }
+                    webView.evaluateJavascript(
+                        "(function(){try{return !!(window.__egqAppBack&&window.__egqAppBack());}catch(e){return false;}})()",
+                    ) { result ->
+                        if (result != "true") finish()
+                    }
+                }
+            },
+        )
 
         val assetLoader = WebViewAssetLoader.Builder()
             .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
@@ -132,7 +181,7 @@ class MainActivity : Activity() {
                     type = "text/plain"
                 }
                 return try {
-                    startActivityForResult(intent, REQUEST_OPEN)
+                    openDocumentLauncher.launch(intent)
                     true
                 } catch (_: ActivityNotFoundException) {
                     fileCallback = null
@@ -286,49 +335,11 @@ class MainActivity : Activity() {
     fun startExport(name: String, content: String) {
         pendingExport = content
         val safe = name.substringAfterLast('/').substringAfterLast('\\').ifBlank { "progress.txt" }
-        val intent = Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
-            addCategory(Intent.CATEGORY_OPENABLE)
-            type = "text/plain"
-            putExtra(Intent.EXTRA_TITLE, safe)
-        }
         try {
-            startActivityForResult(intent, REQUEST_EXPORT)
+            exportLauncher.launch(safe)
         } catch (_: ActivityNotFoundException) {
             pendingExport = null
             Toast.makeText(this, "Could not save the file.", Toast.LENGTH_SHORT).show()
-        }
-    }
-
-    @Deprecated("Activity results for the system file dialogs.")
-    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
-        super.onActivityResult(requestCode, resultCode, data)
-        when (requestCode) {
-            REQUEST_EXPORT -> {
-                val text = pendingExport
-                pendingExport = null
-                val uri = data?.data
-                if (resultCode != RESULT_OK || text == null || uri == null) return
-                val saved = try {
-                    contentResolver.openOutputStream(uri)?.use { stream ->
-                        stream.write(text.toByteArray(Charsets.UTF_8))
-                    }
-                    true
-                } catch (_: Exception) {
-                    false
-                }
-                Toast.makeText(
-                    this,
-                    if (saved) "File saved." else "Could not save the file.",
-                    Toast.LENGTH_SHORT,
-                ).show()
-            }
-            REQUEST_OPEN -> {
-                val callback = fileCallback
-                fileCallback = null
-                val uri = data?.data
-                if (resultCode == RESULT_OK && uri != null) callback?.onReceiveValue(arrayOf(uri))
-                else callback?.onReceiveValue(null)
-            }
         }
     }
 
@@ -368,11 +379,6 @@ class MainActivity : Activity() {
         super.onDestroy()
     }
 
-    @Deprecated("Still the reliable back path for this WebView shell.")
-    override fun onBackPressed() {
-        if (webView.canGoBack()) webView.goBack() else super.onBackPressed()
-    }
-
     private fun askForPermissions() {
         val needed = mutableListOf<String>()
         if (Build.VERSION.SDK_INT >= 33 &&
@@ -392,8 +398,6 @@ class MainActivity : Activity() {
     }
 
     companion object {
-        private const val REQUEST_EXPORT = 41
-        private const val REQUEST_OPEN = 42
         const val EXTRA_OPEN_PRACTICE = "open_practice"
     }
 }

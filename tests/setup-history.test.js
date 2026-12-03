@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { openingScreen, setupHistoryStates, setupStepKey } from '../js/ui/setup-history.js';
+import { openingScreen, parentSetupStep, setupHistoryStates, setupStepKey } from '../js/ui/setup-history.js';
 
 test('a remembered unit opens on book series, then the book, the unit, and its lessons', () => {
   const states = setupHistoryStates(
@@ -49,4 +49,43 @@ test('openingScreen keeps the picker screens and drops pages inside a lesson', (
   });
   assert.equal(openingScreen({ name: 'words', book: 'evolve-1', unit: 'evolve-1/unit-01' }), null);
   assert.equal(openingScreen({ name: 'lesson', book: 'evolve-1' }), null);
+});
+
+test('parentSetupStep climbs the book hierarchy, not the visit path', () => {
+  assert.equal(parentSetupStep({ name: 'series' }), null);
+  assert.deepEqual(parentSetupStep({ name: 'book', series: 'evolve' }), { name: 'series' });
+  assert.deepEqual(parentSetupStep({ name: 'unit', book: 'evolve-1' }, 'evolve'), {
+    name: 'book',
+    series: 'evolve',
+  });
+  assert.deepEqual(parentSetupStep({ name: 'lesson', book: 'evolve-1', unit: 'evolve-1/unit-01' }), {
+    name: 'unit',
+    book: 'evolve-1',
+  });
+  assert.deepEqual(
+    parentSetupStep({ name: 'hub', book: 'evolve-1', unit: 'evolve-1/unit-01', lessons: ['evolve-1/1'] }),
+    { name: 'lesson', book: 'evolve-1', unit: 'evolve-1/unit-01' },
+  );
+  assert.deepEqual(parentSetupStep({ name: 'hub', book: 'evolve-1', unit: null, lessons: ['a', 'b'] }), {
+    name: 'unit',
+    book: 'evolve-1',
+  });
+  assert.deepEqual(
+    parentSetupStep({
+      name: 'words',
+      book: 'evolve-1',
+      unit: 'evolve-1/unit-01',
+      lessons: ['evolve-1/1'],
+    }),
+    { name: 'hub', book: 'evolve-1', unit: 'evolve-1/unit-01', lessons: ['evolve-1/1'] },
+  );
+  assert.deepEqual(
+    parentSetupStep({
+      name: 'settings',
+      book: 'evolve-1',
+      unit: 'evolve-1/unit-01',
+      lessons: ['evolve-1/1'],
+    }),
+    { name: 'hub', book: 'evolve-1', unit: 'evolve-1/unit-01', lessons: ['evolve-1/1'] },
+  );
 });

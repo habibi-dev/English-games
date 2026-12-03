@@ -126,15 +126,6 @@
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l03-04-tr-01",
-          "time_limit": 60,
-          "expected_answer": "How many people are in the house?",
-          "translation": "چند نفر در خانه هستند؟",
-          "question": "چند نفر در خانه هستند؟",
-          "explanation": "How many people برای پرسیدن تعداد آدم‌هاست و فعل are می‌آید.",
-          "hint": "پرسیدن تعداد"
-        },
-        {
           "id": "evolve-1-l03-04-tr-02",
           "time_limit": 60,
           "expected_answer": "Who are they?",
@@ -155,11 +146,11 @@
         {
           "id": "evolve-1-l03-04-vt-01",
           "time_limit": 60,
-          "expected_answer": "How many people live in the house?",
-          "translation": "چند نفر در خانه زندگی می‌کنند؟",
-          "question": "چند نفر در خانه زندگی می‌کنند؟",
-          "explanation": "این‌جا فعل live است، چون معنی «زندگی می‌کنند» است نه «هستند».",
-          "hint": "پرسیدن تعداد؛ فعل زندگی کردن"
+          "expected_answer": "Are they students?",
+          "translation": "آیا آن‌ها دانشجو هستند؟",
+          "question": "آیا آن‌ها دانشجو هستند؟",
+          "explanation": "با they از Are استفاده کن.",
+          "hint": "سؤال بله/خیر"
         }
       ]
     },

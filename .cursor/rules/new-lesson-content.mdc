@@ -173,6 +173,8 @@ their grammar rules and examples, and their sentence structures.
     teaches, not of every short reply (`No problem!`, `Sure.`, `Sugar?`, `Good idea!`). At most **1** voice
     translation, of a frame worth saying. Do not ask for that same full sentence again as a word translation, a
     voice item, and a sentence builder.
+  - A quick translation, a voice translation, or a word translation is at most **6** words. A longer book sentence
+    is a blank, a one-error correction, or a sentence builder, so the learner does not type the whole line.
   - A sentence builder needs real word order: at least **5** words. Do not build a two-piece line (`With milk?`,
     `It's both!`, `Yes, please.`, `Good idea!`). The app shuffles the tiles when the question is shown, so
     `word_bank` order does not matter. A sentence of 5 or more words also shows its Persian `translation`

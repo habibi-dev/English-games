@@ -34,7 +34,7 @@ Every exercise item must pass `flattenLesson` / `validateQuestion` (invalid coun
 
 - Most sentence items are one decision: a grammar blank, or a correction of one real error in a book sentence.
 - A wrong multiple-choice option is ungrammatical or has the wrong job. A blank where every option is grammatical, and only the word from the scene is correct, is not allowed.
-- At most 3 quick translations, and only of the new frame. At most 1 voice translation.
+- At most 3 quick translations, and only of the new frame. At most 1 voice translation. None of those typed or spoken answers is longer than 6 words.
 - No sentence builder shorter than 5 words. A fixed phrase (`Here you are.`, `No, thanks.`) is produced once or chosen once, not copied into every exercise type.
 - The same book sentence is typed out in full only once.
 

@@ -11,8 +11,8 @@ android {
         applicationId = "com.englishquest.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 15
-        versionName = "2.4"
+        versionCode = 18
+        versionName = "2.7"
     }
 
     signingConfigs {
@@ -65,6 +65,7 @@ androidComponents {
 dependencies {
     // These versions match Android Gradle plugin 8.5.2 and compileSdk 35.
     // Newer AndroidX releases demand plugin 8.6 or 9.1 and compileSdk 37.
+    implementation("androidx.activity:activity-ktx:1.9.0")
     implementation("androidx.webkit:webkit:1.11.0")
     implementation("androidx.work:work-runtime-ktx:2.9.1")
     implementation("androidx.core:core-ktx:1.13.1")

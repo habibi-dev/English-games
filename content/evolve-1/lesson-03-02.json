@@ -40,6 +40,36 @@
             "don't",
             "isn't"
           ]
+        },
+        {
+          "id": "evolve-1-l03-02-mc-03",
+          "time_limit": 60,
+          "expected_answer": "Is",
+          "question": "Where's your desk? ___ it in your living room?",
+          "translation": "میز تحریرت کجاست؟ آیا در اتاق نشیمن توست؟",
+          "explanation": "سؤال دوم بله/خیر است، پس Is قبل از it می‌آید.",
+          "hint": "سؤال دوم بله/خیر است؛ فعل قبل از it",
+          "options": [
+            "Is",
+            "Are",
+            "It's",
+            "It"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-02-mc-04",
+          "time_limit": 60,
+          "expected_answer": "and",
+          "question": "It's a desk ___ a bed.",
+          "translation": "این هم میز تحریر است و هم تخت‌خواب.",
+          "explanation": "and دو کارِ میز را به هم وصل می‌کند.",
+          "hint": "دو کارِ یک چیز",
+          "options": [
+            "and",
+            "or",
+            "but",
+            "not"
+          ]
         }
       ]
     },
@@ -148,30 +178,6 @@
           "question": "آیا واقعاً کوچک است؟",
           "explanation": "در سؤال بله/خیر، is قبل از it می‌آید.",
           "hint": "سؤال بله/خیر"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-02",
-          "time_limit": 60,
-          "expected_answer": "Where's your desk? Is it in your living room?",
-          "accepted_answers": [
-            "Where is your desk? Is it in your living room?"
-          ],
-          "translation": "میز تحریرت کجاست؟ آیا در اتاق نشیمن توست؟",
-          "question": "میز تحریرت کجاست؟ آیا در اتاق نشیمن توست؟",
-          "explanation": "Where is می‌تواند Where's شود. سؤال دوم باز هم با Is it شروع می‌شود.",
-          "hint": "اول مکان، بعد سؤال بله/خیر"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-03",
-          "time_limit": 60,
-          "expected_answer": "It's a desk and a bed.",
-          "accepted_answers": [
-            "It is a desk and a bed."
-          ],
-          "translation": "این هم میز تحریر است و هم تخت‌خواب.",
-          "question": "این هم میز تحریر است و هم تخت‌خواب.",
-          "explanation": "It is می‌تواند It's شود. and دو کار میز را به هم وصل می‌کند.",
-          "hint": "شکل کوتاه فعل بودن"
         }
       ]
     },

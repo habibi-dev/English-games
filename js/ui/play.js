@@ -7,7 +7,15 @@ import { CATEGORIES, DIFFICULTIES, topicLabel, lessonKey, unitKey, persianSenten
 import { filterQuestions, shuffle, GameSession, PLAY_MODES, applyPlayMode, MAX_MISSION_QUESTIONS } from '../engine/game-engine.js';
 import { validateAnswer } from '../engine/validator.js';
 import { clearReviewHandoff, hasReviewIntent, requestReview, takeReview } from './review-handoff.js';
-import { lessonHub, linesPage, storiesPage, stopStoryReading, stopLinesPlayback, handleCardViewBack } from './lesson-content.js';
+import {
+  lessonHub,
+  linesPage,
+  storiesPage,
+  stopStoryReading,
+  stopLinesPlayback,
+  handleCardViewBack,
+  closeCardViewIfOpen,
+} from './lesson-content.js';
 import { lessonMaterial, buildWordStudyIndex, wordRows } from '../bank/lesson-vocabulary.js';
 import { recordOutcome, loadAttempts } from '../progress/tracker.js';
 import { playerProfile, levelFor, starsFor, levelStartXp, resultTier } from '../progress/player.js';
@@ -38,7 +46,7 @@ import { beginMission, endMission } from '../progress/activity.js';
 import { keepScreenOn } from './wake-lock.js';
 import { applySpellingMode } from '../engine/spelling.js';
 import { offerPracticeReminder } from './reminders.js';
-import { openingScreen, setupHistoryStates, setupStepKey } from './setup-history.js';
+import { openingScreen, parentSetupStep, setupHistoryStates, setupStepKey } from './setup-history.js';
 
 /** True when `word` appears as a whole word in `sentence` (case-insensitive). */
 function containsWord(sentence, word) {
@@ -118,6 +126,8 @@ let skipPop = false;
 let pendingHome = false;
 // While a review from reports is loading, a second router run must not open the setup on an old history step.
 let reviewLoadPromise = null;
+// Hierarchical back for the open setup (parent screen). Cleared when Play is left.
+let setupBackToParent = null;
 
 /** Same action as the in-page “← Back” button on setup screens; null on the root screen and during a game. */
 function setTopbarBack(handler) {
@@ -214,7 +224,7 @@ window.addEventListener('popstate', async () => {
   else if (gameInProgress) pushGuard();
 });
 
-// The back and forward buttons between the setup steps (see showSetup: each step is a history entry).
+// Phone / browser back between setup steps: always the parent screen, not the earlier visit path.
 window.addEventListener('popstate', (event) => {
   // The card view of a lesson page (words / sentences) closes on back: that is not a setup step either.
   if (handleCardViewBack()) return;
@@ -231,13 +241,38 @@ window.addEventListener('popstate', (event) => {
   }
   // Another kind of entry (for example the game guard) is not a setup step.
   if (event.state && !event.state.setup) return;
-  const step = event.state?.setup ?? null;
   // A change of screen fires hashchange right after this event: wait for the router, so only this screen's steps are drawn here.
   setTimeout(() => {
     if (!playShowing || gameInProgress || !setupRoot) return;
-    showSetup(setupRoot, step);
+    // Prefer the logical parent. Falling back to the landed entry only when already on the root.
+    if (setupBackToParent?.()) return;
+    showSetup(setupRoot, event.state?.setup ?? null);
   }, 0);
 });
+
+/**
+ * App / phone back. Walks up parents (card view → game → setup parent → leave).
+ * Returns true when the app handled the back press; false when the shell may leave.
+ */
+export function handleAppBack() {
+  if (closeCardViewIfOpen()) return true;
+  if (gameInProgress) {
+    confirmLeaveGame().then((ok) => {
+      if (ok) endGame();
+    });
+    return true;
+  }
+  const hash = location.hash.replace(/^#\/?/, '').split('/')[0] || 'play';
+  if (hash === 'reports' || hash === 'admin') {
+    history.replaceState(history.state, '', '#/play');
+    window.dispatchEvent(new Event('egq-route'));
+    return true;
+  }
+  if (playShowing && setupBackToParent?.()) return true;
+  return false;
+}
+
+if (typeof window !== 'undefined') window.__egqAppBack = handleAppBack;
 
 /**
  * Ends the running game on this screen: its time is saved and the setup screen comes back.
@@ -327,6 +362,7 @@ export async function renderPlay(root) {
   return () => {
     playShowing = false;
     setupRoot = null;
+    setupBackToParent = null;
     stopTimer();
     closeModal();
     stopStoryReading();
@@ -669,7 +705,7 @@ async function showSetup(root, restore = null) {
 
   // Every step the learner opens is a history entry. A step is { name, series?, book?, unit?, lessons?, depth }:
   // name is series, book, unit, lesson or settings; the entry's depth counts the steps before it in this visit.
-  // So the back button (phone or in-app) returns to the step before, and the forward button goes on again.
+  // Back always goes to the parent screen (not an earlier sibling visit on the browser stack).
   function show(step) {
     // A story or play-all list stops when the learner goes to another step.
     stopStoryReading();
@@ -692,25 +728,54 @@ async function showSetup(root, restore = null) {
     return setupStepKey(step);
   }
 
-  // Opens a step one level deeper, as a new history entry. The entry records the screen it came from (`from`).
+  function seriesIdFor(step) {
+    if (step?.series) return step.series;
+    if (step?.book) return seriesOf(step.book)?.id ?? '';
+    return '';
+  }
+
+  // Opens a child screen (push) or a sibling under the same parent (replace), so Back stays hierarchical.
   function go(step) {
     const current = history.state?.setup ?? null;
-    const depth = (current?.depth ?? 0) + 1;
-    history.pushState({ setup: { ...step, depth, from: stepKey(current) } }, '', location.href);
+    const seriesId = seriesIdFor(step) || seriesIdFor(current);
+    const parentOfNew = parentSetupStep(step, seriesId);
+    const parentOfCurrent = parentSetupStep(current, seriesIdFor(current) || seriesId);
+    const childOfCurrent = current && parentOfNew && stepKey(parentOfNew) === stepKey(current);
+    const siblingOfCurrent =
+      current && parentOfNew && parentOfCurrent && stepKey(parentOfNew) === stepKey(parentOfCurrent);
+    const from = parentOfNew ? stepKey(parentOfNew) : stepKey(current);
+    if (siblingOfCurrent && !childOfCurrent) {
+      const depth = current?.depth ?? 0;
+      history.replaceState({ setup: { ...step, depth, from } }, '', location.href);
+    } else {
+      const depth = (current?.depth ?? 0) + 1;
+      history.pushState({ setup: { ...step, depth, from } }, '', location.href);
+    }
     show(step);
   }
 
-  // Header back (setTopbarBack) uses the same rules: history back when the entry below matches, otherwise replaceState.
+  // Header / phone back: always the parent screen via replaceState (never history.back through old visits).
   function back(parent) {
     const current = history.state?.setup ?? null;
-    if (current?.depth > 0 && current.from === stepKey(parent)) {
-      history.back();
-      return;
-    }
     const depth = Math.max((current?.depth ?? 1) - 1, 0);
-    history.replaceState({ setup: { ...parent, depth, from: null } }, '', location.href);
+    const seriesId = seriesIdFor(parent) || seriesIdFor(current);
+    const grandparent = parentSetupStep(parent, seriesId);
+    history.replaceState(
+      { setup: { ...parent, depth, from: grandparent ? stepKey(grandparent) : null } },
+      '',
+      location.href,
+    );
     show(parent);
   }
+
+  setupBackToParent = () => {
+    const current = history.state?.setup ?? null;
+    if (!current) return false;
+    const parent = parentSetupStep(current, seriesIdFor(current));
+    if (!parent) return false;
+    back(parent);
+    return true;
+  };
 
   // Screens of the picker, in order: series -> book -> unit -> lessons -> settings (exercise types, presentation, length).
   // "Continue" sits directly under the cards it applies to.
@@ -941,7 +1006,10 @@ async function showSetup(root, restore = null) {
     let backTo = hubStep;
     let body;
     if (step.name === 'hub') {
-      backTo = unit ? { name: 'lesson', book: state.book, unit: unit.key } : { name: 'book', series: seriesOf(state.book)?.id };
+      // Parent of the hub: the lesson list for one unit, or the unit list for "All lessons".
+      backTo = unit
+        ? { name: 'lesson', book: state.book, unit: unit.key }
+        : { name: 'unit', book: state.book };
       // The road, in the learning order: read the words, learn the grammar, practise the sentences, read a story,
       // then practise the exercises (the finish).
       const tiles = [

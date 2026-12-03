@@ -27,6 +27,36 @@
           ]
         },
         {
+          "id": "evolve-1-l03-05-mc-04",
+          "time_limit": 60,
+          "expected_answer": "for",
+          "question": "Where's a good place ___ a couch?",
+          "translation": "جای مناسب برای یک کاناپه کجاست؟",
+          "explanation": "جای مناسب یک وسیله را با a good place for بگو.",
+          "hint": "جای مناسب یک وسیله",
+          "options": [
+            "for",
+            "to",
+            "at",
+            "of"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-05-mc-05",
+          "time_limit": 60,
+          "expected_answer": "not",
+          "question": "It's ___ good for him.",
+          "translation": "این برای او (مرد) مناسب نیست.",
+          "explanation": "بعد از It's از not استفاده کن. ضمیر him عوض نمی‌شود.",
+          "hint": "منفی را جدا بگذار؛ ضمیر را عوض نکن",
+          "options": [
+            "not",
+            "no",
+            "don't",
+            "isn't"
+          ]
+        },
+        {
           "id": "evolve-1-l03-05-mc-02",
           "time_limit": 60,
           "expected_answer": "cheap",
@@ -94,29 +124,6 @@
       ]
     },
     {
-      "id": "evolve-1-l03-05-positive_negative_question",
-      "type": "positive_negative_question",
-      "title": "مثبت، منفی، سؤال",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
-        {
-          "id": "evolve-1-l03-05-pn-01",
-          "time_limit": 60,
-          "expected_answer": "It's not good for him.",
-          "accepted_answers": [
-            "It is not good for him.",
-            "It isn't good for him."
-          ],
-          "translation": "این برای او (مرد) مناسب نیست.",
-          "question": "جمله را منفی کن: It's good for him.",
-          "explanation": "منفی It is با not یا isn't ساخته می‌شود. ضمیر him عوض نمی‌شود.",
-          "hint": "فعل بودن را منفی کن؛ ضمیر را عوض نکن",
-          "operation": "negative"
-        }
-      ]
-    },
-    {
       "id": "evolve-1-l03-05-sentence_builder",
       "type": "sentence_builder",
       "title": "جمله‌سازی",
@@ -165,18 +172,6 @@
       "presentation": "text",
       "difficulty": "easy",
       "items": [
-        {
-          "id": "evolve-1-l03-05-tr-01",
-          "time_limit": 60,
-          "expected_answer": "Where's a good place for a couch?",
-          "accepted_answers": [
-            "Where is a good place for a couch?"
-          ],
-          "translation": "جای مناسب برای یک کاناپه کجاست؟",
-          "question": "جای مناسب برای یک کاناپه کجاست؟",
-          "explanation": "Where is می‌تواند Where's شود. جای مناسب را با a good place for بگو.",
-          "hint": "پرسیدن جای مناسب"
-        },
         {
           "id": "evolve-1-l03-05-tr-02",
           "time_limit": 60,

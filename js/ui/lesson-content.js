@@ -256,6 +256,16 @@ export function handleCardViewBack() {
   return true;
 }
 
+/**
+ * Closes the card view from the app back handler (phone back or header) without walking history first.
+ * Returns true when a card view was open and is now closing.
+ */
+export function closeCardViewIfOpen() {
+  if (!cardViewEntry) return false;
+  closeManualFn?.('header');
+  return true;
+}
+
 /** After scrollIntoView(smooth), wait before TTS so long lists settle on the current row. */
 const PLAY_SCROLL_SETTLE_MS = 500;
 const PLAY_SCROLL_ALREADY_MS = 80;

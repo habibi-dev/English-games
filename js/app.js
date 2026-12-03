@@ -2,6 +2,7 @@
 
 import { syncContent } from './bank/repository.js';
 import { renderPlay, isGameInProgress, setTabMode, startFromNav, confirmLeaveGame, endGame } from './ui/play.js';
+// handleAppBack is registered on window by play.js for the Android back key.
 import { renderReports } from './ui/reports.js';
 import { renderAdmin } from './ui/admin.js';
 import { h, toast, fa, scrollToTop } from './ui/dom.js';
@@ -35,8 +36,7 @@ function openPracticeFromReminder() {
   }
   window.__egqOpenPracticePending = false;
   if (isGameInProgress()) return;
-  if (location.hash === '#/play' || location.hash === '') route();
-  else location.hash = '#/play';
+  goTab('#/play');
 }
 
 window.__egqOpenPractice = openPracticeFromReminder;
@@ -83,6 +83,17 @@ async function route() {
   }
 }
 
+/** Switch the main tab without stacking it on the back path (Back should climb parents, not old tabs). */
+function goTab(hash) {
+  const target = hash.startsWith('#') ? hash : `#/${hash}`;
+  if (location.hash === target || (target === '#/play' && (location.hash === '' || location.hash === '#'))) {
+    route();
+    return;
+  }
+  history.replaceState(history.state, '', target);
+  route();
+}
+
 // Bottom Play tab. On the Difficulty step it reads "Play" and starts the mission (see setTabMode in play.js).
 // Everywhere else it reads "Home" and goes to the first screen; during a mission it asks first.
 document.querySelectorAll('[data-nav="play"]').forEach((link) => {
@@ -93,8 +104,7 @@ document.querySelectorAll('[data-nav="play"]').forEach((link) => {
       if (await confirmLeaveGame()) endGame();
       return;
     }
-    if (location.hash === '#/play' || location.hash === '') route();
-    else location.hash = '#/play';
+    goTab('#/play');
   });
 });
 
@@ -108,40 +118,30 @@ document.querySelector('.brand-home')?.addEventListener('click', async (event) =
     if (await confirmLeaveGame()) endGame();
     return;
   }
-  if (location.hash === '#/play' || location.hash === '') route();
-  else location.hash = '#/play';
+  goTab('#/play');
 });
 
-// Top-right button: Settings normally. While a game runs it leaves the game instead, after asking.
+// Top-right Settings: leave a running game after asking, otherwise open Settings (replace, not stack).
 document.querySelector('.topbar-admin')?.addEventListener('click', async (event) => {
-  if (!isGameInProgress()) return; // a normal link to Settings
   event.preventDefault();
-  if (await confirmLeaveGame()) endGame();
+  if (isGameInProgress()) {
+    if (await confirmLeaveGame()) endGame();
+    return;
+  }
+  const href = event.currentTarget.getAttribute('href') ?? '#/admin';
+  goTab(href);
 });
 
 // Reports and the other tabs: leaving a running game asks first, like the logo does.
-// The Play tab is left out: it has its own rule (see above). The top-right button has its own rule too.
+// Tab changes replace the history entry so Back does not replay Play → Reports → Settings.
 document.querySelectorAll('[data-nav]:not([data-nav="play"]):not(.topbar-admin)').forEach((link) => {
   link.addEventListener('click', async (event) => {
-    if (!isGameInProgress()) return;
     event.preventDefault();
-    if (!(await confirmLeaveGame())) return;
-    const target = link.getAttribute('href') ?? `#/${link.dataset.nav}`;
-    if (location.hash === target) route();
-    else location.hash = target;
-  });
-});
-
-// Bottom nav: when the hash is already the target, the browser does not fire hashchange, so re-run the router.
-document.querySelectorAll('[data-nav]:not([data-nav="play"])').forEach((link) => {
-  link.addEventListener('click', (event) => {
-    if (isGameInProgress()) return;
-    const href = link.getAttribute('href');
-    if (!href?.startsWith('#')) return;
-    if (location.hash === href) {
-      event.preventDefault();
-      route();
+    if (isGameInProgress()) {
+      if (!(await confirmLeaveGame())) return;
     }
+    const target = link.getAttribute('href') ?? `#/${link.dataset.nav}`;
+    goTab(target);
   });
 });
 

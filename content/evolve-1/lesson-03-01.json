@@ -21,15 +21,6 @@
           "hint": "عبارت خوش‌آمدگویی به خانه"
         },
         {
-          "id": "evolve-1-l03-01-tr-02",
-          "time_limit": 60,
-          "expected_answer": "We live in an apartment, not a house.",
-          "translation": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل.",
-          "question": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل.",
-          "explanation": "apartment یعنی آپارتمان؛ house یعنی خانه مستقل.",
-          "hint": "apartment = آپارتمان"
-        },
-        {
           "id": "evolve-1-l03-01-tr-03",
           "time_limit": 60,
           "expected_answer": "This is your bedroom.",
@@ -46,24 +37,6 @@
           "question": "این اتاق‌خواب او (زن) است.",
           "explanation": "برای she از her استفاده کن.",
           "hint": "صفت ملکی her"
-        },
-        {
-          "id": "evolve-1-l03-01-tr-05",
-          "time_limit": 60,
-          "expected_answer": "And this is my bedroom, with two windows.",
-          "translation": "و این اتاق‌خواب من است که دو پنجره دارد.",
-          "question": "و این اتاق‌خواب من است که دو پنجره دارد.",
-          "explanation": "window یعنی پنجره.",
-          "hint": "window = پنجره"
-        },
-        {
-          "id": "evolve-1-l03-01-tr-06",
-          "time_limit": 60,
-          "expected_answer": "And here, this is my parents' bedroom, with a second bathroom.",
-          "translation": "و اینجا اتاق‌خواب والدینم است که یک حمام دوم هم دارد.",
-          "question": "و اینجا اتاق‌خواب والدینم است که یک حمام دوم هم دارد.",
-          "explanation": "بعد از parents فقط آپاستروف می‌آید: parents'.",
-          "hint": "مالکیت جمع: parents'"
         },
         {
           "id": "evolve-1-l03-01-tr-07",
@@ -121,21 +94,6 @@
           ]
         },
         {
-          "id": "evolve-1-l03-01-wt-02",
-          "time_limit": 60,
-          "expected_answer": "We live in an apartment, not a house.",
-          "translation": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل.",
-          "hint": "apartment = آپارتمان",
-          "word_bank": [
-            "ما",
-            "زندگی می‌کنیم",
-            "در",
-            "آپارتمان",
-            "نه",
-            "خانه"
-          ]
-        },
-        {
           "id": "evolve-1-l03-01-wt-03",
           "time_limit": 60,
           "expected_answer": "Its windows are old.",
@@ -164,15 +122,6 @@
           "question": "به خانه من خوش آمدید.",
           "explanation": "با Welcome to شروع کن.",
           "hint": "خوش‌آمدگویی"
-        },
-        {
-          "id": "evolve-1-l03-01-vt-02",
-          "time_limit": 60,
-          "expected_answer": "We live in an apartment, not a house.",
-          "translation": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل.",
-          "question": "ما در یک آپارتمان زندگی می‌کنیم، نه در یک خانه مستقل.",
-          "explanation": "apartment یعنی آپارتمان.",
-          "hint": "apartment = آپارتمان"
         },
         {
           "id": "evolve-1-l03-01-vt-03",
@@ -261,16 +210,6 @@
           "explanation": "بعد از mom باید 's بیاید.",
           "hint": "مالکیت اسم مفرد با 's",
           "incorrect_sentence": "This is my mom favorite picture."
-        },
-        {
-          "id": "evolve-1-l03-01-gc-02",
-          "time_limit": 60,
-          "expected_answer": "And here, this is my parents' bedroom, with a second bathroom.",
-          "translation": "و اینجا اتاق‌خواب والدینم است که یک حمام دوم هم دارد.",
-          "question": "جملهٔ اشتباه را اصلاح کن.",
-          "explanation": "بعد از parents فقط ' می‌آید، نه 's.",
-          "hint": "parents' نه parent's",
-          "incorrect_sentence": "And here, this is my parent's bedroom, with a second bathroom."
         },
         {
           "id": "evolve-1-l03-01-gc-03",
