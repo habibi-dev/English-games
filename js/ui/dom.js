@@ -88,6 +88,11 @@ export function toast(message, kind = 'info') {
 }
 
 export function download(filename, content, mime) {
+  const bridge = typeof window !== 'undefined' ? window.EnglishQuestNative : null;
+  if (typeof window !== 'undefined' && window.EGQ_ANDROID && typeof bridge?.exportText === 'function') {
+    bridge.exportText(String(filename), String(content));
+    return;
+  }
   const blob = new Blob([content], { type: `${mime};charset=utf-8` });
   const url = URL.createObjectURL(blob);
   const link = h('a', { href: url, download: filename });

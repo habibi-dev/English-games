@@ -16,9 +16,11 @@ import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebSettings
+import android.webkit.ValueCallback
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.webkit.PermissionRequest
+import android.widget.Toast
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
@@ -37,6 +39,8 @@ import java.util.Locale
 class MainActivity : Activity() {
     private lateinit var webView: WebView
     private lateinit var speaker: NativeSpeaker
+    private var pendingExport: String? = null
+    private var fileCallback: ValueCallback<Array<Uri>>? = null
     private var pageLoaded = false
     private var gotInsets = false
     private var insetsApplied = false
@@ -90,7 +94,7 @@ class MainActivity : Activity() {
             javaScriptCanOpenWindowsAutomatically = false
             setSupportMultipleWindows(false)
             allowFileAccess = false
-            allowContentAccess = false
+            allowContentAccess = true
             if (Build.VERSION.SDK_INT >= 33) {
                 isAlgorithmicDarkeningAllowed = false
             } else if (Build.VERSION.SDK_INT >= 29) {
@@ -103,6 +107,26 @@ class MainActivity : Activity() {
         speaker.start()
         webView.addJavascriptInterface(AndroidBridge(this, speaker), "EnglishQuestNative")
         webView.webChromeClient = object : WebChromeClient() {
+            override fun onShowFileChooser(
+                view: WebView?,
+                callback: ValueCallback<Array<Uri>>?,
+                params: FileChooserParams?,
+            ): Boolean {
+                fileCallback?.onReceiveValue(null)
+                fileCallback = callback
+                val intent = params?.createIntent() ?: Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
+                    addCategory(Intent.CATEGORY_OPENABLE)
+                    type = "text/plain"
+                }
+                return try {
+                    startActivityForResult(intent, REQUEST_OPEN)
+                    true
+                } catch (_: ActivityNotFoundException) {
+                    fileCallback = null
+                    false
+                }
+            }
+
             override fun onPermissionRequest(request: PermissionRequest) {
                 val wantsAudio = request.resources.contains(PermissionRequest.RESOURCE_AUDIO_CAPTURE)
                 if (!wantsAudio) {
@@ -204,6 +228,55 @@ class MainActivity : Activity() {
         }
     }
 
+    fun startExport(name: String, content: String) {
+        pendingExport = content
+        val safe = name.substringAfterLast('/').substringAfterLast('\\').ifBlank { "progress.txt" }
+        val intent = Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
+            addCategory(Intent.CATEGORY_OPENABLE)
+            type = "text/plain"
+            putExtra(Intent.EXTRA_TITLE, safe)
+        }
+        try {
+            startActivityForResult(intent, REQUEST_EXPORT)
+        } catch (_: ActivityNotFoundException) {
+            pendingExport = null
+            Toast.makeText(this, "Could not save the file.", Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    @Deprecated("Activity results for the system file dialogs.")
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        super.onActivityResult(requestCode, resultCode, data)
+        when (requestCode) {
+            REQUEST_EXPORT -> {
+                val text = pendingExport
+                pendingExport = null
+                val uri = data?.data
+                if (resultCode != RESULT_OK || text == null || uri == null) return
+                val saved = try {
+                    contentResolver.openOutputStream(uri)?.use { stream ->
+                        stream.write(text.toByteArray(Charsets.UTF_8))
+                    }
+                    true
+                } catch (_: Exception) {
+                    false
+                }
+                Toast.makeText(
+                    this,
+                    if (saved) "File saved." else "Could not save the file.",
+                    Toast.LENGTH_SHORT,
+                ).show()
+            }
+            REQUEST_OPEN -> {
+                val callback = fileCallback
+                fileCallback = null
+                val uri = data?.data
+                if (resultCode == RESULT_OK && uri != null) callback?.onReceiveValue(arrayOf(uri))
+                else callback?.onReceiveValue(null)
+            }
+        }
+    }
+
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
         webView.saveState(outState)
@@ -237,6 +310,11 @@ class MainActivity : Activity() {
             ActivityCompat.requestPermissions(this, needed.toTypedArray(), 10)
         }
     }
+
+    companion object {
+        private const val REQUEST_EXPORT = 41
+        private const val REQUEST_OPEN = 42
+    }
 }
 
 /** The page calls this for the one local reminder, to read words aloud, and to keep the screen on. */
@@ -258,6 +336,14 @@ class AndroidBridge(private val activity: Activity, private val speaker: NativeS
     @android.webkit.JavascriptInterface
     fun stop() {
         speaker.stop()
+    }
+
+    /** Opens the system save dialog for a progress file. */
+    @android.webkit.JavascriptInterface
+    fun exportText(name: String, content: String) {
+        activity.runOnUiThread {
+            (activity as? MainActivity)?.startExport(name, content)
+        }
     }
 
     /** Keeps the screen on while a lesson or a mission is open. */
