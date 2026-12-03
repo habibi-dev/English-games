@@ -43,6 +43,7 @@ import java.util.Locale
 class MainActivity : Activity() {
     private lateinit var webView: WebView
     private lateinit var speaker: NativeSpeaker
+    private val appUpdate = AppUpdate(this)
     private var pendingExport: String? = null
     private var fileCallback: ValueCallback<Array<Uri>>? = null
     private var pageLoaded = false
@@ -283,6 +284,16 @@ class MainActivity : Activity() {
                 else callback?.onReceiveValue(null)
             }
         }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        appUpdate.check()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        appUpdate.resumeInstall()
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
