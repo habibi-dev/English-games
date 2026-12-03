@@ -11,8 +11,8 @@ android {
         applicationId = "com.englishquest.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 22
-        versionName = "2.11"
+        versionCode = 23
+        versionName = "2.12"
     }
 
     signingConfigs {
