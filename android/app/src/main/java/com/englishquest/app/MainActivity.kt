@@ -369,13 +369,14 @@ class AndroidBridge(private val activity: Activity, private val speaker: NativeS
                 @Suppress("DEPRECATION")
                 activity.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
             } ?: return@runOnUiThread
+            if (!vibrator.hasVibrator()) return@runOnUiThread
+            // The page sends on, off, on… The one-array waveform starts with off, so a single
+            // buzz such as 70 or 600 was silent. Amplitudes make the even steps the buzz.
             val timings = parts.toLongArray()
-            if (Build.VERSION.SDK_INT >= 26) {
-                vibrator.vibrate(VibrationEffect.createWaveform(timings, -1))
-            } else {
-                @Suppress("DEPRECATION")
-                vibrator.vibrate(timings, -1)
+            val amplitudes = IntArray(timings.size) { index ->
+                if (index % 2 == 0) VibrationEffect.DEFAULT_AMPLITUDE else 0
             }
+            vibrator.vibrate(VibrationEffect.createWaveform(timings, amplitudes, -1))
         }
     }
 
