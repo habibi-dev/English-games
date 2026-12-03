@@ -36,8 +36,24 @@ const BLOCK_MS = 5 * 60 * 1000;
 // An online voice that has not started by this time is treated as unreachable (for example, no internet).
 const ONLINE_START_LIMIT_MS = 3000;
 
+function hostWindow() {
+  if (typeof window !== 'undefined') return window;
+  return typeof globalThis !== 'undefined' ? globalThis.window ?? null : null;
+}
+
+function browserCanSpeak() {
+  const host = hostWindow();
+  return Boolean(host && 'speechSynthesis' in host && typeof SpeechSynthesisUtterance === 'function');
+}
+
+/** The Android app speaks with the phone's own voice. The page still draws the same play bar. */
+export function usesDeviceSpeech() {
+  const host = hostWindow();
+  return host?.EGQ_ANDROID === true && typeof host.EnglishQuestNative?.speak === 'function';
+}
+
 export function canSpeak() {
-  return typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance === 'function';
+  return usesDeviceSpeech() || browserCanSpeak();
 }
 
 // True when the voice has exactly this locale (en-US), so a British en-GB voice is not an en-US voice.
@@ -99,17 +115,67 @@ export function voiceChain(lang = 'en-US') {
 
 /** True when the device can speak `lang`. Persian voices are not installed everywhere. */
 export function hasSpeechVoice(lang) {
+  if (usesDeviceSpeech()) return String(lang).toLowerCase().startsWith('en');
   return canSpeak() && voiceCandidates(lang).length > 0;
 }
 
 // The attempt that is running now. Stop ends it quietly (no onEnd), so the next line does not start.
 let stopCurrent = null;
+let nativeSeq = 0;
+let nativeJob = null;
 
 function stopPlayback() {
   const stop = stopCurrent;
   stopCurrent = null;
   stop?.();
-  if (canSpeak()) window.speechSynthesis.cancel();
+  if (usesDeviceSpeech()) hostWindow().EnglishQuestNative.stop();
+  else if (browserCanSpeak()) window.speechSynthesis.cancel();
+}
+
+/**
+ * The Android app has no browser voice, so the phone's own voice reads the line.
+ * onEnd runs when the line finishes, which is what moves the play bar to the next word.
+ */
+function speakNative(text, { slow = false, onStart, onEnd, lang = 'en-US' } = {}) {
+  stopPlayback();
+  const id = ++nativeSeq;
+  const trigger = pendingTrigger;
+  pendingTrigger = null;
+  let settled = false;
+  let loadingTimer = null;
+  const stopLoading = () => {
+    clearTimeout(loadingTimer);
+    trigger?.classList.remove('loading');
+  };
+  trigger?.classList.add('loading');
+  loadingTimer = setTimeout(stopLoading, LOADING_LIMIT_MS);
+
+  const finish = (callEnd) => {
+    if (settled) return;
+    settled = true;
+    stopLoading();
+    stopCurrent = null;
+    if (nativeJob?.id === id) nativeJob = null;
+    if (callEnd) onEnd?.();
+  };
+
+  const host = hostWindow();
+  nativeJob = { id, text: String(text), slow: Boolean(slow), lang, paused: false };
+  host.__egqNativeSpeak = {
+    start(got) {
+      if (Number(got) !== id || settled) return;
+      stopLoading();
+      onStart?.();
+    },
+    end(got, reason) {
+      if (Number(got) !== id || settled) return;
+      if (reason === 'stopped') return;
+      finish(true);
+    },
+  };
+  stopCurrent = () => finish(false);
+  host.EnglishQuestNative.speak(String(text), slow ? 'slow' : 'normal', String(id), lang);
+  return true;
 }
 
 /**
@@ -118,7 +184,9 @@ function stopPlayback() {
  * `onStart` / `onEnd` let the caller show a "speaking" state on its button.
  */
 export function speak(text, { slow = false, onStart, onEnd, lang = 'en-US', candidate = null } = {}) {
-  if (!canSpeak() || !text) return false;
+  if (!text) return false;
+  if (usesDeviceSpeech()) return speakNative(text, { slow, onStart, onEnd, lang });
+  if (!browserCanSpeak()) return false;
 
   stopPlayback(); // do not queue several readings when the learner taps quickly
 
@@ -224,7 +292,15 @@ export function stopSpeaking() {
 }
 
 export function pauseSpeaking() {
-  if (canSpeak() && window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+  if (usesDeviceSpeech()) {
+    if (nativeJob && !nativeJob.paused) {
+      nativeJob.paused = true;
+      hostWindow().EnglishQuestNative.stop();
+      return true;
+    }
+    return false;
+  }
+  if (browserCanSpeak() && window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
     window.speechSynthesis.pause();
     return true;
   }
@@ -232,7 +308,14 @@ export function pauseSpeaking() {
 }
 
 export function resumeSpeaking() {
-  if (canSpeak() && window.speechSynthesis.paused) {
+  if (usesDeviceSpeech()) {
+    if (!nativeJob?.paused) return false;
+    nativeJob.paused = false;
+    const job = nativeJob;
+    hostWindow().EnglishQuestNative.speak(job.text, job.slow ? 'slow' : 'normal', String(job.id), job.lang);
+    return true;
+  }
+  if (browserCanSpeak() && window.speechSynthesis.paused) {
     window.speechSynthesis.resume();
     return true;
   }

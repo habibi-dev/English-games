@@ -12,7 +12,7 @@ import {
   saveHiddenVoices,
   DEFAULT_VOICE_PRIORITY,
 } from '../storage/settings.js';
-import { canSpeak, matchesEntry, speak, voiceCandidates, voiceChain } from './speech-out.js';
+import { canSpeak, matchesEntry, speak, usesDeviceSpeech, voiceCandidates, voiceChain } from './speech-out.js';
 import { uiIcon } from './icons.js';
 import { getUnlockedLessons, saveUnlockedLessons } from '../storage/lesson-unlocks.js';
 import { loadAttempts, importAttempts, resetProgress } from '../progress/tracker.js';
@@ -250,7 +250,7 @@ function soundsSection() {
     toggle('autoSpeak', 'Read the sentence after the answer', 'Plays slowly when a right or wrong answer is shown.'),
   );
 
-  return h('div', { class: 'settings-section' }, effects, spoken, canSpeak() ? voiceCard() : null);
+  return h('div', { class: 'settings-section' }, effects, spoken, canSpeak() && !usesDeviceSpeech() ? voiceCard() : null);
 }
 
 // One short sentence, so the learner hears how each voice says English words.

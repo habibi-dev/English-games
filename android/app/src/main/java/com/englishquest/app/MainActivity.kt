@@ -23,6 +23,7 @@ import androidx.webkit.WebViewAssetLoader
  */
 class MainActivity : Activity() {
     private lateinit var webView: WebView
+    private lateinit var speaker: NativeSpeaker
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -44,7 +45,9 @@ class MainActivity : Activity() {
         webView.settings.javaScriptEnabled = true
         webView.settings.domStorageEnabled = true
         webView.settings.mediaPlaybackRequiresUserGesture = false
-        webView.addJavascriptInterface(AndroidBridge(this), "EnglishQuestNative")
+        speaker = NativeSpeaker(this, webView)
+        speaker.start()
+        webView.addJavascriptInterface(AndroidBridge(this, speaker), "EnglishQuestNative")
         webView.webChromeClient = object : WebChromeClient() {
             override fun onPermissionRequest(request: PermissionRequest) {
                 val wantsAudio = request.resources.contains(PermissionRequest.RESOURCE_AUDIO_CAPTURE)
@@ -78,6 +81,12 @@ class MainActivity : Activity() {
         webView.saveState(outState)
     }
 
+    override fun onDestroy() {
+        if (::speaker.isInitialized) speaker.shutdown()
+        if (::webView.isInitialized) webView.destroy()
+        super.onDestroy()
+    }
+
     @Deprecated("Still the reliable back path for this WebView shell.")
     override fun onBackPressed() {
         if (webView.canGoBack()) webView.goBack() else super.onBackPressed()
@@ -102,8 +111,8 @@ class MainActivity : Activity() {
     }
 }
 
-/** The page calls this after a practice to set the one local reminder. */
-class AndroidBridge(private val activity: Activity) {
+/** The page calls this for the one local reminder, and to read words aloud. */
+class AndroidBridge(private val activity: Activity, private val speaker: NativeSpeaker) {
     @android.webkit.JavascriptInterface
     fun scheduleReminder(at: String) {
         val time = at.toLongOrNull() ?: return
@@ -111,5 +120,15 @@ class AndroidBridge(private val activity: Activity) {
             if (time <= 0L) ReminderScheduler.cancel(activity)
             else ReminderScheduler.schedule(activity, time)
         }
+    }
+
+    @android.webkit.JavascriptInterface
+    fun speak(text: String, pace: String, id: String, lang: String) {
+        speaker.speak(text, pace, id, lang)
+    }
+
+    @android.webkit.JavascriptInterface
+    fun stop() {
+        speaker.stop()
     }
 }
