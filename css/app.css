@@ -5306,6 +5306,18 @@ body.game-running .topbar-admin .icon-exit {
   width: 100%;
 }
 
+.update-skip {
+  margin-top: 2px;
+  padding: 4px 8px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
 /* The answer box is a clear panel with a label above it, so the place to answer is easy to see. */
 .answer-zone .answer-box {
   display: grid;

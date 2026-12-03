@@ -31,8 +31,8 @@ window.egqOfferUpdate = function (versionName, versionCode) {
       h(
         'div',
         { class: 'dialog-actions' },
-        h('button', { type: 'button', class: 'btn ghost', onclick: () => finish(false) }, 'Skip this version'),
         h('button', { type: 'button', class: 'btn primary', onclick: () => finish(true) }, 'Download and install'),
+        h('button', { type: 'button', class: 'update-skip', onclick: () => finish(false) }, 'Skip this version'),
       ),
     ),
   );
