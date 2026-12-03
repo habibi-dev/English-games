@@ -4,7 +4,7 @@
 
 // The version of the app. Change it on every release: the browser sees a new service worker (so the installed
 // app updates), and the cache of the old version is deleted when the new one activates.
-const VERSION = '2026-12-03.06';
+const VERSION = '2026-12-03.07';
 const CACHE = `english-quest-${VERSION}`;
 
 /** Same-origin assets to cache on install so the shell and course files open without a live network. */
@@ -20,6 +20,8 @@ const PRECACHE = [
   './fonts/vazirmatn/Vazirmatn-ExtraBold.woff2',
   './icons/icon-192.png',
   './icons/icon-512.png',
+  './icons/icon-maskable-192.png',
+  './icons/icon-maskable-512.png',
   './content/index.json',
   './content/evolve-1/lesson-01.json',
   './content/evolve-1/lesson-01-01.json',
