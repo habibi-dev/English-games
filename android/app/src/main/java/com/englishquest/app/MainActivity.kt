@@ -54,6 +54,7 @@ class MainActivity : Activity() {
     private var safeBottom = 0
     private var safeLeft = 0
     private var safeRight = 0
+    private var openPractice = false
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -64,6 +65,7 @@ class MainActivity : Activity() {
             WebView.setWebContentsDebuggingEnabled(true)
         }
         askForPermissions()
+        openPractice = intent?.getBooleanExtra(EXTRA_OPEN_PRACTICE, false) == true
 
         val assetLoader = WebViewAssetLoader.Builder()
             .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
@@ -169,6 +171,10 @@ class MainActivity : Activity() {
             override fun onPageFinished(view: WebView?, url: String?) {
                 pageLoaded = true
                 pushInsets()
+                if (openPractice) {
+                    openPractice = false
+                    openPracticeScreen()
+                }
             }
         }
         ViewCompat.setOnApplyWindowInsetsListener(webView) { view, insets ->
@@ -216,6 +222,25 @@ class MainActivity : Activity() {
             showUpdateAfterSplash()
         }
     }
+
+    /** Asks the page to show the update card. Retries until the page script is ready. */
+    fun showUpdateOffer(versionName: String, versionCode: Long, attempt: Int) {
+        if (!::webView.isInitialized) return
+        val name = org.json.JSONObject.quote(versionName)
+        val js = "(function(){if(window.egqOfferUpdate){window.egqOfferUpdate($name,$versionCode);return true;}return false;})()"
+        webView.evaluateJavascript(js) { result ->
+            if (result == "true") return@evaluateJavascript
+            if (attempt >= 20) {
+                appUpdate.offerFailed()
+                return@evaluateJavascript
+            }
+            webView.postDelayed({ showUpdateOffer(versionName, versionCode, attempt + 1) }, 300)
+        }
+    }
+
+    fun acceptAppUpdate() = appUpdate.acceptFromPage()
+
+    fun skipAppUpdate(code: String) = appUpdate.skipFromPage(code)
 
     /** The update question must wait until the splash screen is gone, or it is shown behind it and lost. */
     private fun showUpdateAfterSplash() {
@@ -296,6 +321,18 @@ class MainActivity : Activity() {
         }
     }
 
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        if (intent.getBooleanExtra(EXTRA_OPEN_PRACTICE, false)) openPracticeScreen()
+    }
+
+    /** The practice reminder was tapped: open Play and read which questions are due now. */
+    private fun openPracticeScreen() {
+        if (!::webView.isInitialized) return
+        webView.evaluateJavascript("window.dispatchEvent(new Event('egq-practice-due'))", null)
+    }
+
     override fun onStart() {
         super.onStart()
         if (splashDone) appUpdate.check()
@@ -343,6 +380,7 @@ class MainActivity : Activity() {
     companion object {
         private const val REQUEST_EXPORT = 41
         private const val REQUEST_OPEN = 42
+        const val EXTRA_OPEN_PRACTICE = "open_practice"
     }
 }
 
@@ -353,7 +391,11 @@ class AndroidBridge(private val activity: Activity, private val speaker: NativeS
         val time = at.toLongOrNull() ?: return
         activity.runOnUiThread {
             if (time <= 0L) ReminderScheduler.cancel(activity)
-            else ReminderScheduler.schedule(activity, time)
+            else {
+                ReminderScheduler.schedule(activity, time)
+                // A real practice reminder, not the instant test or the 15-second test.
+                if (time > System.currentTimeMillis() + 60_000L) ReminderScheduler.askExactOnce(activity)
+            }
         }
     }
 
@@ -365,6 +407,16 @@ class AndroidBridge(private val activity: Activity, private val speaker: NativeS
     @android.webkit.JavascriptInterface
     fun stop() {
         speaker.stop()
+    }
+
+    @android.webkit.JavascriptInterface
+    fun acceptUpdate() {
+        activity.runOnUiThread { (activity as? MainActivity)?.acceptAppUpdate() }
+    }
+
+    @android.webkit.JavascriptInterface
+    fun skipUpdate(code: String) {
+        activity.runOnUiThread { (activity as? MainActivity)?.skipAppUpdate(code) }
     }
 
     /** Buzz pattern from the page: on, off, on… in milliseconds. */

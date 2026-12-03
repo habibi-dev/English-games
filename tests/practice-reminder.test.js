@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { reminderAt, shiftQuietHours, REMINDER_MIN_GAP_MS } from '../js/progress/practice-reminder.js';
+import { reminderAt, shiftQuietHours } from '../js/progress/practice-reminder.js';
 import { scheduleOf } from '../js/progress/spaced-repetition.js';
 
 const MIN = 60 * 1000;
@@ -38,7 +38,19 @@ test('the 10-minute review is not a notification, the later practice is', () => 
   ]);
   const when = reminderAt([q('soon'), q('later'), q('fresh')], schedule, now);
   assert.equal(when, now + 4 * 60 * MIN);
-  assert.ok(when - now >= REMINDER_MIN_GAP_MS);
+});
+
+test('a real practice due in under 30 minutes is still a notification', () => {
+  const now = new Date(2026, 5, 2, 15, 0, 0, 0).getTime();
+  const due = now + 20 * MIN;
+  const schedule = new Map([['a', { phase: 'review', step: 0, box: 1, lapsed: false, at: due - 24 * 60 * MIN }]]);
+  assert.equal(reminderAt([q('a')], schedule, now), due);
+});
+
+test('the 10-minute step is not a notification even when it is almost due', () => {
+  const now = new Date(2026, 5, 2, 15, 0, 0, 0).getTime();
+  const schedule = new Map([['a', { phase: 'learning', step: 1, box: 1, lapsed: false, at: now - 5 * MIN }]]);
+  assert.equal(reminderAt([q('a')], schedule, now), null);
 });
 
 test('a night practice time is reminded in the morning', () => {
@@ -51,7 +63,7 @@ test('a night practice time is reminded in the morning', () => {
   assert.equal(morning.getHours(), 8);
 });
 
-test('nothing far enough away means no reminder', () => {
+test('a short review and a disabled question do not set a reminder', () => {
   const now = 1_000_000;
   const schedule = scheduleOf([ok('a', now)]);
   assert.equal(reminderAt([q('a'), { id: 'off', enabled: false }], schedule, now), null);

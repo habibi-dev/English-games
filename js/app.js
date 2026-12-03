@@ -6,6 +6,7 @@ import { renderReports } from './ui/reports.js';
 import { renderAdmin } from './ui/admin.js';
 import { h, toast, fa, scrollToTop } from './ui/dom.js';
 import { keepAppFeel } from './ui/native-feel.js';
+import './ui/app-update.js';
 import { unlockSounds } from './ui/sounds.js';
 
 // Behaves like an app: no zoom, no browser menus on long press (see native-feel.js).
@@ -22,6 +23,14 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 
 // Closing or reloading the page ends a running mission, so its time up to now is kept.
 window.addEventListener('pagehide', () => endMission());
+
+// The Android reminder opens the app on Play, with the due list read at this moment.
+// A mission that is already on screen stays as it is.
+window.addEventListener('egq-practice-due', () => {
+  if (isGameInProgress()) return;
+  if (location.hash === '#/play' || location.hash === '') route();
+  else location.hash = '#/play';
+});
 
 const views = {
   play: renderPlay,
@@ -156,7 +165,14 @@ async function boot() {
 
   // Ask the browser to keep stored progress (best effort; ignored where unsupported).
   navigator.storage?.persist?.()?.catch?.(() => {});
+  // One reminder for the next real practice. Opening the app, or coming back to it, lines the alarm up again.
+  const keepReminder = () => refreshPracticeReminder().catch(() => {});
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible') return;
+    keepReminder();
+  });
   // The Android app ships its own files and stores lessons itself, so it does not use the site worker.
+  if (window.EGQ_ANDROID) keepReminder();
   if (!window.EGQ_ANDROID && 'serviceWorker' in navigator) {
     // An app that was already open runs the old code until it reloads. When a new version takes over, the page
     // reloads once onto it (not during a game, so the learner does not lose the question on screen).
@@ -172,7 +188,7 @@ async function boot() {
       .register('./sw.js')
       .then((registration) => {
         // Keep the one Chrome reminder lined up with the next practice, when permission is already on.
-        refreshPracticeReminder().catch(() => {});
+        keepReminder();
         // Check for a new version each time the app comes back to the front (a phone may have been closed for days).
         document.addEventListener('visibilitychange', () => {
           if (document.visibilityState !== 'visible') return;

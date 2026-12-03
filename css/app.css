@@ -5270,6 +5270,42 @@ body.game-running .topbar-admin .icon-exit {
   margin-top: 18px;
 }
 
+/* Update offer: same card as other questions, with the header colours. */
+.update-offer {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.update-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 4.5rem;
+  height: 4.5rem;
+  margin-bottom: 14px;
+  padding: 0 14px;
+  border-radius: 22px;
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #1d4ed8, #4f46e5 55%, #7c3aed);
+  box-shadow: 0 10px 24px rgba(79, 70, 229, 0.35);
+}
+
+.update-offer .dialog-title,
+.update-offer .dialog-message {
+  width: 100%;
+}
+
+.update-offer .dialog-actions {
+  flex-direction: column;
+  width: 100%;
+}
+
+.update-offer .dialog-actions .btn {
+  width: 100%;
+}
+
 /* The answer box is a clear panel with a label above it, so the place to answer is easy to see. */
 .answer-zone .answer-box {
   display: grid;

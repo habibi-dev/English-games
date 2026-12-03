@@ -1,6 +1,5 @@
 package com.englishquest.app
 
-import android.app.AlertDialog
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
@@ -22,6 +21,7 @@ class AppUpdate(private val activity: MainActivity) {
     private var busy = false
     private var downloading = false
     private var waitingFile: File? = null
+    private var pending: Release? = null
 
     fun check() {
         if (busy || downloading || activity.isFinishing) return
@@ -52,23 +52,28 @@ class AppUpdate(private val activity: MainActivity) {
     }
 
     private fun offer(remote: Release) {
-        AlertDialog.Builder(activity)
-            .setTitle("New version")
-            .setMessage("Version ${remote.versionName} is ready.")
-            .setPositiveButton("Download and install") { _, _ ->
-                busy = false
-                downloading = true
-                download(remote)
-            }
-            .setNegativeButton("Skip this version") { _, _ ->
-                prefs().edit().putLong(IGNORED, remote.versionCode).apply()
-                busy = false
-            }
-            .setOnDismissListener {
-                if (!downloading) busy = false
-            }
-            .setCancelable(false)
-            .show()
+        pending = remote
+        activity.showUpdateOffer(remote.versionName, remote.versionCode, 0)
+    }
+
+    fun acceptFromPage() {
+        val remote = pending ?: return
+        pending = null
+        busy = false
+        downloading = true
+        download(remote)
+    }
+
+    fun skipFromPage(code: String) {
+        val value = code.toLongOrNull() ?: pending?.versionCode ?: return
+        prefs().edit().putLong(IGNORED, value).apply()
+        pending = null
+        busy = false
+    }
+
+    fun offerFailed() {
+        pending = null
+        busy = false
     }
 
     private fun download(remote: Release) {

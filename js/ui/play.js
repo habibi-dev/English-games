@@ -132,6 +132,24 @@ function setTopbarBack(handler) {
 /** Used by the header to ask before leaving a game. */
 export const isGameInProgress = () => gameInProgress;
 
+// The setup screen's due count. Replaced each time the setup opens, cleared when Play is left.
+let refreshDueOnVisible = null;
+
+function watchDueRefresh(refresh) {
+  if (refreshDueOnVisible) document.removeEventListener('visibilitychange', refreshDueOnVisible);
+  refreshDueOnVisible = () => {
+    if (document.visibilityState !== 'visible') return;
+    refresh();
+  };
+  document.addEventListener('visibilitychange', refreshDueOnVisible);
+}
+
+function stopDueRefresh() {
+  if (!refreshDueOnVisible) return;
+  document.removeEventListener('visibilitychange', refreshDueOnVisible);
+  refreshDueOnVisible = null;
+}
+
 /**
  * The bottom bar. 'play': the Difficulty step, where the bar is one "Play" button that starts the mission (Reports is hidden).
  * 'practice': the lesson's choice page, where the bar is one "Practice" button (it opens the exercise settings).
@@ -318,6 +336,7 @@ export async function renderPlay(root) {
     keepScreenOn(false);
     settingsStart = null;
     setTopbarBack(null);
+    stopDueRefresh();
   };
 }
 
@@ -569,8 +588,9 @@ async function showSetup(root, restore = null) {
   }
 
   // Questions the mission can offer now: the selected ones that are due.
+  // The clock is read again here, so a reminder that arrives while this screen is open is not stuck on the old time.
   function available() {
-    return selectedQuestions().filter((q) => isDue(schedule, q.id, now));
+    return selectedQuestions().filter((q) => isDue(schedule, q.id, Date.now()));
   }
 
   function refresh() {
@@ -590,12 +610,14 @@ async function showSetup(root, restore = null) {
     if (count) {
       info.textContent = `${plural(count, 'question')} due for this mission`;
     } else {
-      const next = nextDueAt(selectedQuestions(), schedule, now);
+      const next = nextDueAt(selectedQuestions(), schedule, Date.now());
       info.textContent = next
         ? `Nothing is due yet. The next question is due ${dueText(next)}.`
         : 'No questions match these settings.';
     }
   }
+
+  watchDueRefresh(refresh);
 
   async function start() {
     // Read the attempts again: a game that just ended may have changed the schedule.

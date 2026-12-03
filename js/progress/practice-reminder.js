@@ -1,16 +1,17 @@
-// When to show the one Chrome reminder. Pure: no browser, no storage.
+// When to show the one reminder. Pure: no browser, no storage.
 // The 10-minute review stays inside the mission, so it never becomes a notification.
+// Any other future practice does, even when it is only a few minutes away.
 // A due time in the night waits until morning, so the reminder does not arrive while the learner is asleep.
 
 import { dueAt } from './spaced-repetition.js';
 
-const MINUTE_MS = 60 * 1000;
-
-/** Due times closer than this are the short in-mission review, not a notification. */
-export const REMINDER_MIN_GAP_MS = 30 * MINUTE_MS;
-
 const QUIET_START_HOUR = 22;
 const QUIET_END_HOUR = 8;
+
+/** The same-day step that comes back after 10 minutes. It is practised inside the mission. */
+function isShortReview(entry) {
+  return entry?.phase === 'learning' && entry.step === 1;
+}
 
 /** True when a local hour is in the quiet night (22:00 up to 08:00). */
 function isQuietHour(hour) {
@@ -32,16 +33,19 @@ export function shiftQuietHours(time) {
 }
 
 /**
- * The one moment to remind the learner, or null when nothing is far enough away.
- * Enabled questions only. The earliest due time that is at least 30 minutes away wins,
+ * The one moment to remind the learner, or null when nothing is waiting later.
+ * Enabled questions only. Already-due questions are waiting now, so they are not a future alarm.
+ * The 10-minute step is skipped. The earliest other future due time wins,
  * then quiet hours move a night reminder to the morning.
  */
 export function reminderAt(questions, schedule, now = Date.now()) {
   let soonest = null;
   for (const question of questions) {
     if (question?.enabled === false) continue;
-    const time = dueAt(schedule.get(question.id));
-    if (!(time >= now + REMINDER_MIN_GAP_MS)) continue;
+    const entry = schedule.get(question.id);
+    if (isShortReview(entry)) continue;
+    const time = dueAt(entry);
+    if (!(time > now)) continue;
     if (soonest === null || time < soonest) soonest = time;
   }
   if (soonest === null) return null;
