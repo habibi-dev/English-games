@@ -1,0 +1,29 @@
+---
+description: When the app core changes, bump the Android and service-worker versions in the same change so the next APK export is a new release
+alwaysApply: true
+---
+
+# App version bump
+
+A change to the app core raises the app version in that same change. The next APK export must already be a newer release than the last one. One bump covers the whole change, not one bump per file.
+
+## What counts as the core
+
+- `js/`, `css/`, `index.html`, `manifest.webmanifest`, `sw.js`, `nginx.conf`
+- Android app source: Kotlin, resources, and Gradle config that changes what the app does
+
+Lesson JSON and a lesson's `version` in `content/index.json` are not the app version. Rules, docs, and a test-only edit are not a release.
+
+## Raise both
+
+1. `android/app/build.gradle.kts`
+   - `versionCode`: add 1
+   - `versionName`: add 1 to the last number (`1.8` becomes `1.9`)
+2. `sw.js` `VERSION`, shaped `YYYY-MM-DD.NN`
+   - Same calendar day as the current value: add 1 to `NN` (`2026-12-03.08` becomes `2026-12-03.09`)
+   - A new day: that date plus `.01`
+   - A new file the installed app needs offline is added to `PRECACHE` in this same edit
+
+## Leave the release manifest to the export
+
+`android/app/release/output-metadata.json` is written by the release build. The in-app updater reads it from GitHub. Do not type a new version into it. After the APK is exported, publish the generated file, and its `versionCode` must match `build.gradle.kts` and the APK.

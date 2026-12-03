@@ -22,7 +22,7 @@ Every exercise item must pass `flattenLesson` / `validateQuestion` (invalid coun
 | Type | Required |
 |------|----------|
 | All types | Non-empty `question`. Never rely on `translation` alone. |
-| `sentence_builder` | `question`: `کلمات را مرتب کن و جمله بساز.` (or `کلمات را مرتب کن.`); tiles in `word_bank`; meaning in `translation`. |
+| `sentence_builder` | `question`: `کلمات را مرتب کن و جمله بساز.` (or `کلمات را مرتب کن.`); tiles in `word_bank`; meaning in `translation`. At least 5 words. The app shuffles the tiles when the question appears and shows `translation` for a sentence of 5 or more words. |
 | `grammar_correction` | `question`: `جملهٔ اشتباه را اصلاح کن.`; wrong English in `incorrect_sentence`. |
 | `voice_translation` | `presentation: "text"` only — never `"audio"`. Persian in `question`; learner speaks English. |
 | `dictation` | `presentation: "audio"` is correct here. |

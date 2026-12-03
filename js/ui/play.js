@@ -3,7 +3,7 @@
 // answer checks from the Answer Validator, and storage from the Progress Tracker.
 
 import { listQuestions, listLessons } from '../bank/repository.js';
-import { CATEGORIES, DIFFICULTIES, topicLabel, lessonKey, unitKey, persianSentence } from '../bank/schema.js';
+import { CATEGORIES, DIFFICULTIES, topicLabel, lessonKey, unitKey, persianSentence, builderShowsMeaning } from '../bank/schema.js';
 import { filterQuestions, shuffle, GameSession, PLAY_MODES, applyPlayMode, MAX_MISSION_QUESTIONS } from '../engine/game-engine.js';
 import { validateAnswer } from '../engine/validator.js';
 import { clearReviewHandoff, hasReviewIntent, requestReview, takeReview } from './review-handoff.js';
@@ -2117,7 +2117,10 @@ function questionBlock(q) {
 
   // Word translation: the whole Persian sentence on one line, to be written in English.
   // No read-aloud button here: this is a sentence to translate, the same as the other translation questions.
-  const lines = q.category === 'word_translation'
+  // A long sentence builder shows that same Persian meaning, so the learner knows which line to build.
+  const lines = q.category === 'sentence_builder' && builderShowsMeaning(q)
+    ? [persianPrompt(q, q.question, wordNodes), meaningCard(q.translation)]
+    : q.category === 'word_translation'
     ? [h('p', { class: 'question word-sentence', dir: 'rtl' }, persianSentence(q.word_bank))]
     // Translation questions are one Persian line, even when an English word is in it ("کلمه teacher ...?").
     // The whole line stays together, and no read-aloud button is added to its English part.

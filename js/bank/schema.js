@@ -116,6 +116,17 @@ export function tokenize(text) {
     .filter(Boolean);
 }
 
+// A sentence builder this long shows its Persian meaning. The tiles no longer
+// say which sentence to build once the line is more than a few words.
+export const BUILDER_MEANING_WORDS = 5;
+
+/** True when a sentence builder should show the Persian sentence above the tiles. */
+export function builderShowsMeaning(question) {
+  if (question?.category !== 'sentence_builder') return false;
+  if (!String(question.translation ?? '').trim()) return false;
+  return tokenize(question.expected_answer).length >= BUILDER_MEANING_WORDS;
+}
+
 /**
  * Turns any raw record (from a lesson file, JSON, CSV or the admin form) into the canonical shape.
  * Only fields that belong to the record's category are kept.

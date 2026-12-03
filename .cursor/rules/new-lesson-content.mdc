@@ -174,7 +174,9 @@ their grammar rules and examples, and their sentence structures.
     translation, of a frame worth saying. Do not ask for that same full sentence again as a word translation, a
     voice item, and a sentence builder.
   - A sentence builder needs real word order: at least **5** words. Do not build a two-piece line (`With milk?`,
-    `It's both!`, `Yes, please.`, `Good idea!`).
+    `It's both!`, `Yes, please.`, `Good idea!`). The app shuffles the tiles when the question is shown, so
+    `word_bank` order does not matter. A sentence of 5 or more words also shows its Persian `translation`
+    above the tiles; that field must be the meaning of the sentence.
   - A fixed phrase with no grammar inside it (`Here you are.`, `No, thanks.`, `I agree.`) is produced once or chosen
     once. It is not copied into every exercise type.
   - The same book sentence is typed out in full only once. A blank and a correction may share a sentence when they

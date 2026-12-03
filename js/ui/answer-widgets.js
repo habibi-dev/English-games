@@ -9,6 +9,7 @@ import { h, toast, keepFocus, confirmDialog, fa } from './dom.js';
 import { uiIcon } from './icons.js';
 import { playButton } from './speech-out.js';
 import { validateAnswer } from '../engine/validator.js';
+import { readingOrder, scrambleTokens } from '../engine/game-engine.js';
 import { scrambleLetters } from '../engine/spelling.js';
 import { typingQuota, spendTypingQuota } from '../storage/typing-quota.js';
 
@@ -317,7 +318,10 @@ function chip(text, onClick, extraClass = '') {
 }
 
 function sentenceBuilder(question, onSubmit) {
-  return tokenBuilder(question.word_bank ?? [], {
+  // One fresh scramble for this showing. Clear puts the same tiles back; the next
+  // time the question appears, they are mixed again.
+  const tiles = scrambleTokens(readingOrder(question.word_bank ?? [], question.expected_answer));
+  return tokenBuilder(tiles, {
     joiner: ' ',
     placeholder: 'Arrange the words here',
     onChange: onSubmit,

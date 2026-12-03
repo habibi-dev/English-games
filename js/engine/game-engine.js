@@ -39,6 +39,63 @@ export function shuffle(items, random = Math.random) {
   return copy;
 }
 
+/**
+ * The tile strings in sentence order. The stored bank is often already that order,
+ * and sometimes a fixed scramble; either way the screen shuffles again from the
+ * sentence, so neighbors in the line do not stay neighbors.
+ */
+export function readingOrder(tokens, expected) {
+  const tiles = [...tokens];
+  const parts = String(expected ?? '').trim().split(/\s+/).filter(Boolean);
+  if (parts.length !== tiles.length) return tiles;
+  const left = new Map();
+  for (const tile of tiles) left.set(tile, (left.get(tile) ?? 0) + 1);
+  for (const part of parts) {
+    const count = left.get(part) ?? 0;
+    if (count === 0) return tiles;
+    left.set(part, count - 1);
+  }
+  return parts;
+}
+
+/** How many tiles still sit in the same left-to-right pair as in `order` (0, 1, 2, …). */
+function adjacentPairs(order) {
+  let pairs = 0;
+  for (let i = 0; i < order.length - 1; i++) {
+    if (order[i + 1] === order[i] + 1) pairs += 1;
+  }
+  return pairs;
+}
+
+/**
+ * A new tile order for one showing of a sentence builder. Shuffled once, here,
+ * not stored on the question. The result keeps every tile and breaks the sentence:
+ * two words that follow each other in the line do not follow each other on screen.
+ */
+export function scrambleTokens(tokens, random = Math.random) {
+  const items = [...tokens];
+  const count = items.length;
+  if (count < 2) return items;
+
+  const asTiles = (perm) => perm.map((index) => items[index]);
+  let best = [...Array(count).keys()];
+  let bestPairs = adjacentPairs(best);
+
+  for (let attempt = 0; attempt < 24; attempt++) {
+    const perm = shuffle([...Array(count).keys()], random);
+    const pairs = adjacentPairs(perm);
+    if (pairs < bestPairs) {
+      best = perm;
+      bestPairs = pairs;
+    }
+    if (pairs === 0) return asTiles(perm);
+  }
+
+  const reversed = [...Array(count).keys()].reverse();
+  if (adjacentPairs(reversed) < bestPairs) best = reversed;
+  return asTiles(best);
+}
+
 // The most questions one mission (or review game) holds. Longer lists make the progress strip and the session too long.
 export const MAX_MISSION_QUESTIONS = 50;
 

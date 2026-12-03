@@ -172,10 +172,11 @@ Examples:
 
 ### sentence_builder
 - Q: کلمات را مرتب کن و جمله بساز.
-  translation: فارسی
+  translation: فارسی (برای جملهٔ ۵ کلمه‌ای و بلندتر روی صفحه نشان داده می‌شود)
   word_bank: [Word, word, word.]
   A: Exact sentence matching word_bank
   hint: …
+  حداقل ۵ کلمه. ترتیب `word_bank` مهم نیست؛ اپ موقع نمایش تکه‌ها را یک بار به هم می‌ریزد.
 
 ### grammar_correction
 - Q: جملهٔ اشتباه را اصلاح کن.
