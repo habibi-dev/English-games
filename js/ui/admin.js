@@ -20,9 +20,11 @@ import { loadSessions, addSessions } from '../progress/activity.js';
 import { encodeBackup, decodeBackup } from '../progress/backup.js';
 import { playWinSound, playLoseSound, playTimeoutSound, playResultJingle } from './sounds.js';
 import { h, fa, toast, download, confirmDialog } from './dom.js';
+import { notificationsSupported, sendTestNotification, sendTestReminderSoon, refreshPracticeReminder } from './reminders.js';
 
 const SECTIONS = [
   ['sounds', 'Sounds'],
+  ['reminders', 'Reminders'],
   ['progress', 'Progress'],
 ];
 
@@ -30,7 +32,7 @@ const SECTIONS = [
 let activeSection = 'sounds';
 
 export async function renderAdmin(root) {
-  const body = activeSection === 'sounds' ? soundsSection() : progressSection();
+  const body = activeSection === 'sounds' ? soundsSection() : activeSection === 'reminders' ? remindersSection() : progressSection();
 
   root.replaceChildren(
     h(
@@ -58,6 +60,101 @@ export async function renderAdmin(root) {
         ),
       ),
       body,
+    ),
+  );
+}
+
+/** Reminders: permission, a test notification now, and a test of the later alarm. */
+function remindersSection() {
+  const supported = notificationsSupported();
+  const permission = supported ? Notification.permission : 'unsupported';
+  const permissionText =
+    permission === 'granted'
+      ? 'Allowed'
+      : permission === 'denied'
+        ? 'Blocked in the browser'
+        : permission === 'unsupported'
+          ? 'This browser cannot show notifications'
+          : 'Not asked yet';
+  const scheduled = supported && typeof window.TimestampTrigger === 'function';
+
+  return h(
+    'div',
+    { class: 'settings-section' },
+    h(
+      'section',
+      { class: 'card admin-card' },
+      h('h3', {}, 'Practice reminders'),
+      h(
+        'p',
+        { class: 'muted small' },
+        'One reminder when practice is ready. The short review inside a mission does not send a notification.',
+      ),
+      h('p', {}, h('strong', {}, 'Permission: '), permissionText),
+      h(
+        'p',
+        {},
+        h('strong', {}, 'Later reminders: '),
+        scheduled ? 'Available in this browser' : 'The test below checks them. Chrome may need the app installed.',
+      ),
+      h(
+        'div',
+        { class: 'toolbar-actions' },
+        h(
+          'button',
+          {
+            type: 'button',
+            class: 'btn primary',
+            onclick: async () => {
+              try {
+                const sent = await sendTestNotification();
+                toast(sent ? 'Test notification sent.' : 'Allow notifications in the browser, then try again.', sent ? 'info' : 'warn');
+              } catch {
+                toast('Could not send a notification.', 'warn');
+              }
+            },
+          },
+          'Send test notification',
+        ),
+        h(
+          'button',
+          {
+            type: 'button',
+            class: 'btn ghost',
+            onclick: async () => {
+              try {
+                const sent = await sendTestReminderSoon(15000);
+                toast(sent ? 'A test reminder is set for 15 seconds from now.' : 'Allow notifications in the browser, then try again.', sent ? 'info' : 'warn');
+              } catch (error) {
+                const missing = error?.message === 'no-trigger';
+                toast(
+                  missing
+                    ? 'This Chrome cannot schedule a later reminder yet. Install the app, then try again.'
+                    : 'Could not schedule the test reminder.',
+                  'warn',
+                );
+              }
+            },
+          },
+          'Remind me in 15 seconds',
+        ),
+        h(
+          'button',
+          {
+            type: 'button',
+            class: 'btn ghost',
+            onclick: async () => {
+              try {
+                await refreshPracticeReminder();
+                toast('The next practice reminder was updated.');
+              } catch (error) {
+                toast(error?.message === 'no-trigger' ? 'Later reminders are not available in this Chrome yet.' : 'Could not update the reminder.', 'warn');
+              }
+            },
+          },
+          'Update next reminder',
+        ),
+      ),
     ),
   );
 }

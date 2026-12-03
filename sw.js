@@ -4,7 +4,7 @@
 
 // The version of the app. Change it on every release: the browser sees a new service worker (so the installed
 // app updates), and the cache of the old version is deleted when the new one activates.
-const VERSION = '2026-12-03.02';
+const VERSION = '2026-12-03.05';
 const CACHE = `english-quest-${VERSION}`;
 
 /** Same-origin assets to cache on install so the shell and course files open without a live network. */
@@ -66,6 +66,7 @@ const PRECACHE = [
   './js/ui/result-card.js',
   './js/ui/result-stage.js',
   './js/ui/review-handoff.js',
+  './js/ui/setup-history.js',
   './js/ui/sounds.js',
   './js/ui/speech-out.js',
   './js/ui/wake-lock.js',
@@ -96,6 +97,55 @@ self.addEventListener('activate', (event) => {
       }
       await self.clients.claim();
     })(),
+  );
+});
+
+const REMINDER_TAG = 'practice-due';
+
+async function closeTagged(tag) {
+  let notes = [];
+  try {
+    notes = await self.registration.getNotifications({ tag, includeTriggered: true });
+  } catch {
+    notes = await self.registration.getNotifications({ tag });
+  }
+  for (const note of notes) note.close();
+}
+
+// The page asks the worker to show or schedule a reminder. TimestampTrigger often exists only here.
+self.addEventListener('message', (event) => {
+  const data = event.data;
+  if (!data || (data.type !== 'schedule-practice' && data.type !== 'clear-practice')) return;
+  const port = event.ports?.[0];
+  const reply = (payload) => port?.postMessage(payload);
+  event.waitUntil(
+    (async () => {
+      if (data.type === 'clear-practice') {
+        await closeTagged(data.tag || REMINDER_TAG);
+        reply({ ok: true });
+        return;
+      }
+      if (typeof TimestampTrigger !== 'function') {
+        reply({ ok: false, error: 'no-trigger' });
+        return;
+      }
+      if (!(data.at > Date.now())) {
+        reply({ ok: false, error: 'past' });
+        return;
+      }
+      const tag = data.tag || REMINDER_TAG;
+      await closeTagged(tag);
+      const icon = new URL('./icons/icon-192.png', self.registration.scope).href;
+      await self.registration.showNotification(data.title || 'Practice is ready', {
+        body: data.body || 'A few questions are waiting.',
+        tag,
+        lang: 'en',
+        icon,
+        data: { url: './' },
+        showTrigger: new TimestampTrigger(data.at),
+      });
+      reply({ ok: true });
+    })().catch((error) => reply({ ok: false, error: error?.message || 'failed' })),
   );
 });
 

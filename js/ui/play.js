@@ -38,6 +38,7 @@ import { beginMission, endMission } from '../progress/activity.js';
 import { keepScreenOn } from './wake-lock.js';
 import { applySpellingMode } from '../engine/spelling.js';
 import { offerPracticeReminder } from './reminders.js';
+import { openingScreen, setupHistoryStates, setupStepKey } from './setup-history.js';
 
 /** True when `word` appears as a whole word in `sentence` (case-insensitive). */
 function containsWord(sentence, word) {
@@ -664,8 +665,9 @@ async function showSetup(root, restore = null) {
   }
 
   // Identifies the screen of a step (its name, series, book and unit). Lessons and depth do not change the screen.
+  // The same key is stored on the history entry (`from`), so the header back button and the seeded trail agree.
   function stepKey(step) {
-    return step ? [step.name, step.series ?? '', step.book ?? '', step.unit ?? ''].join('|') : '';
+    return setupStepKey(step);
   }
 
   // Opens a step one level deeper, as a new history entry. The entry records the screen it came from (`from`).
@@ -1215,19 +1217,33 @@ async function showSetup(root, restore = null) {
   if (restore && restore.name !== 'series' && restore.name !== 'book' && !allBooks.some((book) => book.id === restore.book)) {
     restore = null;
   }
-  // The back or forward button brought the learner to a step: draw that step, the history entry is already there.
-  if (restore) return show(restore);
+  // Back or forward landed on a step that already has a screen behind it: draw it. The entry is already there.
+  // A single entry (opening the installed app, or a reload of that one entry) is handled below, so the
+  // phone's back button still has the screens above this one.
+  if (restore && history.length > 1) return show(restore);
 
   // The last book is remembered: the setup opens inside it (inside the last unit, when there was one).
-  // Otherwise the learner starts with the series.
-  const first = !state.book
+  // Otherwise the learner starts with the series. A restored single entry of the same kind wins, so a reload
+  // stays on that screen.
+  const remembered = !state.book
     ? { name: 'series' }
     : state.unit
       ? { name: 'lesson', book: state.book, unit: state.unit }
       : { name: 'unit', book: state.book };
-  // The opening step is the first entry of the setup (depth 0). It replaces the current entry, so each entry always
-  // shows the screen it was saved for (a reload, or the Home tab, does not add a duplicate back entry).
-  history.replaceState({ setup: { ...first, depth: 0 } }, '', location.href);
+  const first = (history.length <= 1 && openingScreen(restore)) || remembered;
+  // Book series is the first history entry of a new visit. Then the book, the unit list, and this unit's
+  // lessons. The phone's back button walks up to book series, and the next back leaves the app. A visit that
+  // already has history (a mission just ended) only replaces the current entry, so those screens are not
+  // stacked a second time.
+  const seriesId = first.series || (first.book ? (seriesOf(first.book)?.id ?? '') : '');
+  if (history.length <= 1) {
+    setupHistoryStates(first, seriesId).forEach((entry, index) => {
+      if (index === 0) history.replaceState(entry, '', location.href);
+      else history.pushState(entry, '', location.href);
+    });
+  } else {
+    history.replaceState({ setup: { ...first, depth: 0 } }, '', location.href);
+  }
   show(first);
 }
 

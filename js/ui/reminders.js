@@ -14,14 +14,14 @@ const BODY = 'A few questions are waiting.';
 
 let toldInstall = false;
 
-/** Chrome can schedule a notification for a later time. Other browsers cannot. */
+/** The page can ask for a notification. Scheduling it for later is a separate Chrome feature. */
+export function notificationsSupported() {
+  return typeof window !== 'undefined' && 'Notification' in window && 'serviceWorker' in navigator;
+}
+
+/** Chrome can schedule a notification for a later time. The constructor may live on the page or only in the worker. */
 export function canScheduleReminders() {
-  return (
-    typeof window !== 'undefined' &&
-    'Notification' in window &&
-    'serviceWorker' in navigator &&
-    typeof window.TimestampTrigger === 'function'
-  );
+  return notificationsSupported() && typeof window.TimestampTrigger === 'function';
 }
 
 async function registration() {
@@ -62,12 +62,87 @@ export async function applyReminder(when) {
 
 /** Reads progress and sets the single reminder. Does nothing until notification permission is granted. */
 export async function refreshPracticeReminder() {
-  if (typeof Notification === 'undefined' || Notification.permission !== 'granted') return;
-  if (!canScheduleReminders()) return;
+  if (typeof Notification === 'undefined' || Notification.permission !== 'granted') return false;
+  if (!notificationsSupported()) return false;
   const [questions, attempts] = await Promise.all([listQuestions(), loadAttempts()]);
-  if (!questions.length) return;
+  if (!questions.length) return false;
   const when = reminderAt(questions, scheduleOf(attempts), Date.now());
-  return applyReminder(when);
+  if (when == null) {
+    await clearScheduled();
+    return false;
+  }
+  if (canScheduleReminders()) return applyReminder(when);
+  return askWorker({ type: 'schedule-practice', at: when });
+}
+
+/** Shows a notification immediately, so Settings can prove that Chrome is allowed to notify. */
+export async function sendTestNotification() {
+  const permission = await ensurePermission();
+  if (permission !== 'granted') return false;
+  const reg = await registration();
+  if (!reg) throw new Error('no-worker');
+  const icon = new URL('./icons/icon-192.png', reg.scope).href;
+  await reg.showNotification('Test reminder', {
+    body: 'Notifications are working.',
+    tag: 'practice-test',
+    lang: 'en',
+    icon,
+  });
+  return true;
+}
+
+/** Schedules a throwaway reminder a few seconds ahead, to check the later alarm. */
+export async function sendTestReminderSoon(delayMs = 15000) {
+  const permission = await ensurePermission();
+  if (permission !== 'granted') return false;
+  const when = Date.now() + delayMs;
+  if (canScheduleReminders()) {
+    const reg = await registration();
+    const icon = new URL('./icons/icon-192.png', reg.scope).href;
+    await reg.showNotification('Test reminder', {
+      body: 'A scheduled reminder is working.',
+      tag: 'practice-test-soon',
+      lang: 'en',
+      icon,
+      showTrigger: new window.TimestampTrigger(when),
+    });
+    return true;
+  }
+  return askWorker({ type: 'schedule-practice', at: when, tag: 'practice-test-soon', title: 'Test reminder', body: 'A scheduled reminder is working.' });
+}
+
+function askWorker(message) {
+  return new Promise((resolve, reject) => {
+    registration()
+      .then((reg) => {
+        const worker = reg?.active;
+        if (!worker) {
+          reject(new Error('no-worker'));
+          return;
+        }
+        const channel = new MessageChannel();
+        const timer = setTimeout(() => reject(new Error('timeout')), 4000);
+        channel.port1.onmessage = (event) => {
+          clearTimeout(timer);
+          if (event.data?.ok) resolve(true);
+          else reject(new Error(event.data?.error || 'failed'));
+        };
+        worker.postMessage(message, [channel.port2]);
+      })
+      .catch(reject);
+  });
+}
+
+/** Asks for permission from a button press. Returns the permission string. */
+export async function ensurePermission() {
+  if (typeof Notification === 'undefined') return 'denied';
+  if (Notification.permission === 'granted') return 'granted';
+  if (Notification.permission === 'denied') return 'denied';
+  try {
+    return await Notification.requestPermission();
+  } catch {
+    return 'denied';
+  }
 }
 
 function dismissed() {
@@ -91,7 +166,7 @@ function dismiss() {
  * The ask is a button press, which is what Chrome requires before it shows the permission card.
  */
 export function offerPracticeReminder() {
-  if (!canScheduleReminders()) return;
+  if (!notificationsSupported()) return;
   if (Notification.permission === 'granted') {
     refreshPracticeReminder().catch(() => {});
     return;
