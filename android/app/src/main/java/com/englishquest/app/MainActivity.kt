@@ -3,6 +3,7 @@ package com.englishquest.app
 import android.Manifest
 import android.annotation.SuppressLint
 import android.app.Activity
+import android.content.Context
 import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.content.pm.ApplicationInfo
@@ -11,6 +12,9 @@ import android.graphics.Color
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
+import android.os.VibrationEffect
+import android.os.Vibrator
+import android.os.VibratorManager
 import android.view.View
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
@@ -77,6 +81,10 @@ class MainActivity : Activity() {
         bars.isAppearanceLightNavigationBars = true
 
         webView.setBackgroundColor(0xFFF4F6FB.toInt())
+        webView.setLayerType(View.LAYER_TYPE_HARDWARE, null)
+        if (Build.VERSION.SDK_INT >= 26) {
+            webView.setRendererPriorityPolicy(WebView.RENDERER_PRIORITY_IMPORTANT, true)
+        }
         webView.overScrollMode = View.OVER_SCROLL_NEVER
         webView.isVerticalScrollBarEnabled = false
         webView.isHorizontalScrollBarEnabled = false
@@ -336,6 +344,28 @@ class AndroidBridge(private val activity: Activity, private val speaker: NativeS
     @android.webkit.JavascriptInterface
     fun stop() {
         speaker.stop()
+    }
+
+    /** Buzz pattern from the page: on, off, on… in milliseconds. */
+    @android.webkit.JavascriptInterface
+    fun vibrate(pattern: String) {
+        val parts = pattern.split(',').mapNotNull { it.trim().toLongOrNull() }.filter { it >= 0 }
+        if (parts.isEmpty()) return
+        activity.runOnUiThread {
+            val vibrator = if (Build.VERSION.SDK_INT >= 31) {
+                activity.getSystemService(VibratorManager::class.java)?.defaultVibrator
+            } else {
+                @Suppress("DEPRECATION")
+                activity.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
+            } ?: return@runOnUiThread
+            val timings = parts.toLongArray()
+            if (Build.VERSION.SDK_INT >= 26) {
+                vibrator.vibrate(VibrationEffect.createWaveform(timings, -1))
+            } else {
+                @Suppress("DEPRECATION")
+                vibrator.vibrate(timings, -1)
+            }
+        }
     }
 
     /** Opens the system save dialog for a progress file. */

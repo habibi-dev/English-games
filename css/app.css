@@ -8176,4 +8176,14 @@ html.egq-android body.lc-deck-session-active .lc-deck-session {
   bottom: calc(var(--egq-safe-bottom) + 72px);
 }
 
+/* Blur is smooth in Chrome and expensive in the app view, so the glass stays flat there. */
+html.egq-android .bottom-nav,
+html.egq-android .lc-sticky-bar,
+html.egq-android .lc-playbar,
+html.egq-android .lc-manual-bar,
+html.egq-android .result-actions {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
 

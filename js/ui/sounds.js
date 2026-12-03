@@ -212,8 +212,15 @@ const VIBRATION = {
 export function vibrateFor(kind) {
   try {
     if (!getSoundSettings().vibrate) return;
+    const pattern = VIBRATION[kind] ?? [];
+    const bridge = typeof window !== 'undefined' ? window.EnglishQuestNative : null;
+    // The Android shell's WebView does not buzz on its own. The app motor does.
+    if (typeof window !== 'undefined' && window.EGQ_ANDROID && typeof bridge?.vibrate === 'function') {
+      bridge.vibrate(pattern.join(','));
+      return;
+    }
     if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
-      navigator.vibrate(VIBRATION[kind] ?? []);
+      navigator.vibrate(pattern);
     }
   } catch {
     // Vibration is a nicety: never let it break the answer screen.
