@@ -25,12 +25,22 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 window.addEventListener('pagehide', () => endMission());
 
 // The Android reminder opens the app on Play, with the due list read at this moment.
-// A mission that is already on screen stays as it is.
-window.addEventListener('egq-practice-due', () => {
+// A mission that is already on screen stays as it is. A tap during startup waits until the lessons are loaded.
+let appReady = false;
+
+function openPracticeFromReminder() {
+  if (!appReady) {
+    window.__egqOpenPracticePending = true;
+    return;
+  }
+  window.__egqOpenPracticePending = false;
   if (isGameInProgress()) return;
   if (location.hash === '#/play' || location.hash === '') route();
   else location.hash = '#/play';
-});
+}
+
+window.__egqOpenPractice = openPracticeFromReminder;
+window.addEventListener('egq-practice-due', openPracticeFromReminder);
 
 const views = {
   play: renderPlay,
@@ -198,6 +208,10 @@ async function boot() {
       })
       .catch((error) => console.warn('Service worker:', error));
   }
+
+  appReady = true;
+  // Cold start from the reminder already opens Play. A restored page on another screen is sent there.
+  if (window.__egqOpenPracticePending && location.hash && location.hash !== '#/play') openPracticeFromReminder();
 }
 
 boot();

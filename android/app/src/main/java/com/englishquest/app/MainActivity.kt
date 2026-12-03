@@ -171,7 +171,7 @@ class MainActivity : Activity() {
             override fun onPageFinished(view: WebView?, url: String?) {
                 pageLoaded = true
                 pushInsets()
-                if (openPractice) {
+                if (openPractice && url?.contains("index.html") == true) {
                     openPractice = false
                     openPracticeScreen()
                 }
@@ -330,7 +330,10 @@ class MainActivity : Activity() {
     /** The practice reminder was tapped: open Play and read which questions are due now. */
     private fun openPracticeScreen() {
         if (!::webView.isInitialized) return
-        webView.evaluateJavascript("window.dispatchEvent(new Event('egq-practice-due'))", null)
+        webView.evaluateJavascript(
+            "(function(){if(typeof window.__egqOpenPractice==='function'){window.__egqOpenPractice();}else{window.__egqOpenPracticePending=true;}})()",
+            null,
+        )
     }
 
     override fun onStart() {
