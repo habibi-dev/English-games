@@ -5,176 +5,55 @@
   "title": "Lesson 3.5 – A New Home",
   "exercises": [
     {
-      "id": "evolve-1-l03-05-quick_translation",
-      "type": "quick_translation",
-      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "id": "evolve-1-l03-05-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l03-05-tr-01",
+          "id": "evolve-1-l03-05-mc-01",
           "time_limit": 60,
-          "expected_answer": "I'm single, and I'm a student.",
-          "accepted_answers": [
-            "I am single, and I am a student.",
-            "I am single, and I'm a student.",
-            "I'm single, and I am a student."
-          ],
-          "translation": "من مجردم و دانشجو هستم.",
-          "question": "من مجردم و دانشجو هستم.",
-          "explanation": "I am می‌تواند I'm شود.",
-          "hint": "single = مجرد"
-        },
-        {
-          "id": "evolve-1-l03-05-tr-02",
-          "time_limit": 60,
-          "expected_answer": "I love soccer and parties.",
-          "translation": "من عاشق فوتبال و مهمانی‌ها هستم.",
-          "question": "من عاشق فوتبال و مهمانی‌ها هستم.",
-          "explanation": "علاقه را با I love بگو.",
-          "hint": "soccer = فوتبال"
-        },
-        {
-          "id": "evolve-1-l03-05-tr-03",
-          "time_limit": 60,
-          "expected_answer": "This is my new apartment!",
-          "translation": "این آپارتمان جدید من است!",
-          "question": "این آپارتمان جدید من است!",
-          "explanation": "با This is شروع کن.",
-          "hint": "معرفی مکان"
-        },
-        {
-          "id": "evolve-1-l03-05-tr-04",
-          "time_limit": 60,
-          "expected_answer": "It's expensive.",
-          "accepted_answers": [
-            "It is expensive."
-          ],
-          "translation": "این گران است.",
-          "question": "این گران است.",
-          "explanation": "It is می‌تواند It's شود.",
-          "hint": "expensive = گران"
-        },
-        {
-          "id": "evolve-1-l03-05-tr-05",
-          "time_limit": 60,
-          "expected_answer": "Where's a good place for a couch?",
-          "accepted_answers": [
-            "Where is a good place for a couch?"
-          ],
-          "translation": "جای مناسب برای یک کاناپه کجاست؟",
-          "question": "جای مناسب برای یک کاناپه کجاست؟",
-          "explanation": "Where is می‌تواند Where's شود.",
-          "hint": "پرسیدن مکان مناسب"
-        },
-        {
-          "id": "evolve-1-l03-05-tr-06",
-          "time_limit": 60,
-          "expected_answer": "What about this TV?",
+          "expected_answer": "about",
+          "question": "What ___ this TV?",
           "translation": "نظرت دربارهٔ این تلویزیون چیست؟",
-          "question": "نظرت دربارهٔ این تلویزیون چیست؟",
-          "explanation": "What about را برای «نظرت چیست» به کار ببر.",
-          "hint": "پرسیدن نظر"
+          "explanation": "برای پرسیدن نظر از What about استفاده کن.",
+          "hint": "پرسیدن نظر",
+          "options": [
+            "about",
+            "for",
+            "in",
+            "at"
+          ]
         },
         {
-          "id": "evolve-1-l03-05-tr-07",
+          "id": "evolve-1-l03-05-mc-02",
+          "time_limit": 60,
+          "expected_answer": "cheap",
+          "question": "جای خالی را با معنی «ارزان» کامل کن: It's ___.",
+          "translation": "این ارزان است.",
+          "explanation": "cheap یعنی ارزان. expensive یعنی گران.",
+          "hint": "صفت قیمت پایین",
+          "options": [
+            "cheap",
+            "expensive",
+            "important",
+            "unimportant"
+          ]
+        },
+        {
+          "id": "evolve-1-l03-05-mc-03",
           "time_limit": 60,
           "expected_answer": "I agree.",
+          "question": "برای موافقت کدام را می‌گویی؟",
           "translation": "موافقم.",
-          "question": "موافقم.",
-          "explanation": "جملهٔ کوتاه موافقت.",
-          "hint": "موافقت"
-        },
-        {
-          "id": "evolve-1-l03-05-tr-08",
-          "time_limit": 60,
-          "expected_answer": "I don't agree.",
-          "accepted_answers": [
-            "I do not agree."
-          ],
-          "translation": "موافق نیستم.",
-          "question": "موافق نیستم.",
-          "explanation": "do not می‌تواند don't شود.",
-          "hint": "مخالفت"
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-05-voice_translation",
-      "type": "voice_translation",
-      "title": "ترجمه با صدا",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
-        {
-          "id": "evolve-1-l03-05-vt-01",
-          "time_limit": 60,
-          "expected_answer": "It's cheap.",
-          "accepted_answers": [
-            "It is cheap."
-          ],
-          "translation": "این ارزان است.",
-          "question": "این ارزان است.",
-          "explanation": "It is می‌تواند It's شود.",
-          "hint": "cheap = ارزان"
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-05-sentence_builder",
-      "type": "sentence_builder",
-      "title": "جمله‌سازی",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
-        {
-          "id": "evolve-1-l03-05-sb-01",
-          "time_limit": 60,
-          "expected_answer": "It's good for him.",
-          "translation": "این برای او (مرد) مناسب است.",
-          "question": "کلمات را مرتب کن و جمله بساز.",
-          "explanation": "It is در این جمله کوتاه شده است.",
-          "hint": "برای مرد از him استفاده کن",
-          "word_bank": [
-            "It's",
-            "good",
-            "for",
-            "him."
-          ]
-        },
-        {
-          "id": "evolve-1-l03-05-sb-02",
-          "time_limit": 60,
-          "expected_answer": "Good idea!",
-          "translation": "فکر خوبی است!",
-          "question": "کلمات را مرتب کن و جمله بساز.",
-          "explanation": "این عبارت کوتاه کتاب است.",
-          "hint": "واکنش مثبت",
-          "word_bank": [
-            "Good",
-            "idea!"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-05-word_translation",
-      "type": "word_translation",
-      "title": "ترجمه با کلمات فارسی",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
-        {
-          "id": "evolve-1-l03-05-wt-01",
-          "time_limit": 60,
-          "expected_answer": "In the living room.",
-          "translation": "در اتاق نشیمن.",
-          "question": "در اتاق نشیمن.",
-          "explanation": "حرف اضافه را اول بیاور.",
-          "hint": "جواب مکان",
-          "word_bank": [
-            "در",
-            "اتاق نشیمن"
+          "explanation": "I agree یعنی موافقم. I don't agree یعنی موافق نیستم.",
+          "hint": "موافقت",
+          "options": [
+            "I agree.",
+            "I don't agree.",
+            "It's expensive.",
+            "It's cheap."
           ]
         }
       ]
@@ -189,39 +68,144 @@
         {
           "id": "evolve-1-l03-05-gc-01",
           "time_limit": 60,
+          "expected_answer": "It's good for him.",
+          "accepted_answers": [
+            "It is good for him."
+          ],
+          "translation": "این برای او (مرد) مناسب است.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "بعد از for ضمیر مفعولی می‌آید: him، نه he.",
+          "hint": "بعد از حرف اضافه، ضمیر مفعولی می‌آید",
+          "incorrect_sentence": "It's good for he."
+        },
+        {
+          "id": "evolve-1-l03-05-gc-02",
+          "time_limit": 60,
           "expected_answer": "I don't agree.",
           "accepted_answers": [
             "I do not agree."
           ],
           "translation": "موافق نیستم.",
           "question": "جملهٔ اشتباه را اصلاح کن.",
-          "explanation": "با I فعل کمکی do می‌آید.",
-          "hint": "با I شکل منفی فعل کمکی می‌آید",
+          "explanation": "با I از don't استفاده کن، نه doesn't.",
+          "hint": "فاعل اول‌شخص مفرد است",
           "incorrect_sentence": "I doesn't agree."
         }
       ]
     },
     {
-      "id": "evolve-1-l03-05-multiple_choice",
-      "type": "multiple_choice",
-      "title": "چندگزینه‌ای",
+      "id": "evolve-1-l03-05-positive_negative_question",
+      "type": "positive_negative_question",
+      "title": "مثبت، منفی، سؤال",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l03-05-mc-01",
+          "id": "evolve-1-l03-05-pn-01",
           "time_limit": 60,
-          "expected_answer": "agree",
-          "question": "جای خالی را کامل کن: I don't ___.",
-          "translation": "موافق نیستم.",
-          "explanation": "فعل مخالفت را بگذار.",
-          "hint": "مخالفت",
-          "options": [
-            "agree",
-            "buy",
-            "decide",
-            "sell"
+          "expected_answer": "It's not good for him.",
+          "accepted_answers": [
+            "It is not good for him.",
+            "It isn't good for him."
+          ],
+          "translation": "این برای او (مرد) مناسب نیست.",
+          "question": "جمله را منفی کن: It's good for him.",
+          "explanation": "منفی It is با not یا isn't ساخته می‌شود. ضمیر him عوض نمی‌شود.",
+          "hint": "فعل بودن را منفی کن؛ ضمیر را عوض نکن",
+          "operation": "negative"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-05-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-05-sb-01",
+          "time_limit": 60,
+          "expected_answer": "I'm single, and I'm a student.",
+          "translation": "من مجردم و دانشجو هستم.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "دو جملهٔ کوتاه با and به هم وصل شده‌اند.",
+          "hint": "دو بخش را با حرف ربط وصل کن",
+          "word_bank": [
+            "I'm",
+            "single,",
+            "and",
+            "I'm",
+            "a",
+            "student."
           ]
+        },
+        {
+          "id": "evolve-1-l03-05-sb-02",
+          "time_limit": 60,
+          "expected_answer": "I love soccer and parties.",
+          "translation": "من عاشق فوتبال و مهمانی‌ها هستم.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "and دو علاقه را به هم وصل می‌کند.",
+          "hint": "علاقه و دو چیز",
+          "word_bank": [
+            "I",
+            "love",
+            "soccer",
+            "and",
+            "parties."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-05-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-05-tr-01",
+          "time_limit": 60,
+          "expected_answer": "Where's a good place for a couch?",
+          "accepted_answers": [
+            "Where is a good place for a couch?"
+          ],
+          "translation": "جای مناسب برای یک کاناپه کجاست؟",
+          "question": "جای مناسب برای یک کاناپه کجاست؟",
+          "explanation": "Where is می‌تواند Where's شود. جای مناسب را با a good place for بگو.",
+          "hint": "پرسیدن جای مناسب"
+        },
+        {
+          "id": "evolve-1-l03-05-tr-02",
+          "time_limit": 60,
+          "expected_answer": "It's expensive.",
+          "accepted_answers": [
+            "It is expensive."
+          ],
+          "translation": "این گران است.",
+          "question": "این گران است.",
+          "explanation": "It is می‌تواند It's شود. expensive یعنی گران.",
+          "hint": "صفت قیمت بالا"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-05-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-05-vt-01",
+          "time_limit": 60,
+          "expected_answer": "I agree.",
+          "translation": "موافقم.",
+          "question": "موافقم.",
+          "explanation": "برای موافقت، همین جملهٔ کوتاه را بگو.",
+          "hint": "موافقت"
         }
       ]
     },

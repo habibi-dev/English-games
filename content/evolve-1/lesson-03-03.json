@@ -5,184 +5,55 @@
   "title": "Lesson 3.3 – Coffee or Tea?",
   "exercises": [
     {
-      "id": "evolve-1-l03-03-quick_translation",
-      "type": "quick_translation",
-      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "id": "evolve-1-l03-03-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l03-03-tr-01",
+          "id": "evolve-1-l03-03-mc-01",
           "time_limit": 60,
-          "expected_answer": "Coffee or tea?",
-          "translation": "قهوه یا چای؟",
-          "question": "قهوه یا چای؟",
-          "explanation": "or بین دو گزینه می‌آید.",
-          "hint": "پیشنهاد یکی از دو نوشیدنی"
-        },
-        {
-          "id": "evolve-1-l03-03-tr-02",
-          "time_limit": 60,
-          "expected_answer": "Coffee, please.",
-          "translation": "قهوه، لطفاً.",
-          "question": "قهوه، لطفاً.",
-          "explanation": "please درخواست را مؤدبانه می‌کند.",
-          "hint": "درخواست مؤدبانه"
-        },
-        {
-          "id": "evolve-1-l03-03-tr-03",
-          "time_limit": 60,
-          "expected_answer": "Sugar?",
-          "translation": "شکر؟",
-          "question": "شکر؟",
-          "explanation": "این سؤال کوتاه کتاب است.",
-          "hint": "پیشنهاد کوتاه"
-        },
-        {
-          "id": "evolve-1-l03-03-tr-04",
-          "time_limit": 60,
-          "expected_answer": "Yes, please.",
-          "translation": "بله، لطفاً.",
-          "question": "بله، لطفاً.",
-          "explanation": "برای قبول پیشنهاد.",
-          "hint": "قبول مؤدبانه"
-        },
-        {
-          "id": "evolve-1-l03-03-tr-05",
-          "time_limit": 60,
-          "expected_answer": "Sure.",
-          "translation": "حتماً.",
-          "question": "حتماً.",
-          "explanation": "Sure در این درس به‌جای بلهٔ غیررسمی است.",
-          "hint": "پاسخ مثبت غیررسمی"
-        },
-        {
-          "id": "evolve-1-l03-03-tr-06",
-          "time_limit": 60,
-          "expected_answer": "Here you are.",
-          "translation": "بفرمایید.",
-          "question": "بفرمایید.",
-          "explanation": "عبارت کتاب هنگام دادن چیزی.",
-          "hint": "وقتی چیزی را می‌دهی"
-        },
-        {
-          "id": "evolve-1-l03-03-tr-07",
-          "time_limit": 60,
-          "expected_answer": "Wow, this is a big cup!",
-          "translation": "وای، این فنجان بزرگی است!",
-          "question": "وای، این فنجان بزرگی است!",
-          "explanation": "جملهٔ کتاب دربارهٔ اندازهٔ فنجان.",
-          "hint": "cup = فنجان"
-        },
-        {
-          "id": "evolve-1-l03-03-tr-08",
-          "time_limit": 60,
-          "expected_answer": "They are small!",
-          "accepted_answers": [
-            "They're small!"
-          ],
-          "translation": "آن‌ها کوچک‌اند!",
-          "question": "آن‌ها کوچک‌اند!",
-          "explanation": "They are می‌تواند They're شود.",
-          "hint": "جمع"
-        },
-        {
-          "id": "evolve-1-l03-03-tr-09",
-          "time_limit": 60,
-          "expected_answer": "Sorry, I don't understand. What's a biscuit?",
-          "accepted_answers": [
-            "Sorry, I do not understand. What's a biscuit?",
-            "Sorry, I don't understand. What is a biscuit?",
-            "Sorry, I do not understand. What is a biscuit?"
-          ],
-          "translation": "ببخشید، متوجه نمی‌شوم. بیسکویت چیست؟",
-          "question": "ببخشید، متوجه نمی‌شوم. بیسکویت چیست؟",
-          "explanation": "don't و what's شکل کوتاه‌اند.",
-          "hint": "اول نفهمیدن، بعد پرسیدن معنی"
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-03-voice_translation",
-      "type": "voice_translation",
-      "title": "ترجمه با صدا",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
-        {
-          "id": "evolve-1-l03-03-vt-01",
-          "time_limit": 60,
-          "expected_answer": "No, thanks.",
-          "translation": "نه، ممنون.",
-          "question": "نه، ممنون.",
-          "explanation": "برای رد کردن پیشنهاد.",
-          "hint": "رد مؤدبانه"
-        },
-        {
-          "id": "evolve-1-l03-03-vt-02",
-          "time_limit": 60,
-          "expected_answer": "A cookie, please.",
-          "translation": "یک کلوچه، لطفاً.",
-          "question": "یک کلوچه، لطفاً.",
-          "explanation": "درخواست را با please مؤدبانه کن.",
-          "hint": "cookie = کلوچه"
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-03-sentence_builder",
-      "type": "sentence_builder",
-      "title": "جمله‌سازی",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
-        {
-          "id": "evolve-1-l03-03-sb-01",
-          "time_limit": 60,
-          "expected_answer": "With milk?",
+          "expected_answer": "With",
+          "question": "برای پرسیدن «با شیر؟» جای خالی را کامل کن: ___ milk?",
           "translation": "با شیر؟",
-          "question": "کلمات را مرتب کن و جمله بساز.",
-          "explanation": "حرف اضافه را اول بگذار.",
-          "hint": "سؤال کوتاه دربارهٔ شیر",
-          "word_bank": [
+          "explanation": "برای «با …؟» در پیشنهاد، With را اول بیاور.",
+          "hint": "حرف اضافهٔ همراهی",
+          "options": [
             "With",
-            "milk?"
+            "Or",
+            "And",
+            "For"
           ]
         },
         {
-          "id": "evolve-1-l03-03-sb-02",
+          "id": "evolve-1-l03-03-mc-02",
           "time_limit": 60,
-          "expected_answer": "A cookie, please.",
-          "translation": "یک کلوچه، لطفاً.",
-          "question": "کلمات را مرتب کن و جمله بساز.",
-          "explanation": "please در پایان می‌آید.",
-          "hint": "cookie = کلوچه",
-          "word_bank": [
-            "A",
-            "cookie,",
-            "please."
+          "expected_answer": "What's",
+          "question": "Sorry, I don't understand. ___ a biscuit?",
+          "translation": "ببخشید، متوجه نمی‌شوم. بیسکویت چیست؟",
+          "explanation": "برای پرسیدن معنی، What's لازم است. What به‌تنهایی فعل ندارد.",
+          "hint": "پرسیدن معنی واژه؛ فعل بودن لازم است",
+          "options": [
+            "What's",
+            "What",
+            "Where's",
+            "Who's"
           ]
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-03-word_translation",
-      "type": "word_translation",
-      "title": "ترجمه با کلمات فارسی",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
+        },
         {
-          "id": "evolve-1-l03-03-wt-01",
+          "id": "evolve-1-l03-03-mc-03",
           "time_limit": 60,
           "expected_answer": "Yes, please.",
+          "question": "برای قبول مؤدبانه کدام را می‌گویی؟",
           "translation": "بله، لطفاً.",
-          "question": "بله، لطفاً.",
-          "explanation": "برای قبول پیشنهاد.",
-          "hint": "قبول مؤدبانه",
-          "word_bank": [
-            "بله،",
-            "لطفاً"
+          "explanation": "قبول مؤدبانه: Yes, please. No, thanks رد کردن است و Here you are موقع دادن چیزی است.",
+          "hint": "قبول پیشنهاد",
+          "options": [
+            "Yes, please.",
+            "No, thanks.",
+            "Here you are.",
+            "Sugar?"
           ]
         }
       ]
@@ -200,8 +71,8 @@
           "expected_answer": "Coffee or tea?",
           "translation": "قهوه یا چای؟",
           "question": "جملهٔ اشتباه را اصلاح کن.",
-          "explanation": "برای انتخاب از or استفاده کن.",
-          "hint": "انتخاب بین دو چیز",
+          "explanation": "برای انتخاب یکی از دو چیز از or استفاده کن. and یعنی هر دو.",
+          "hint": "برای انتخاب یکی از دو چیز",
           "incorrect_sentence": "Coffee and tea?"
         },
         {
@@ -215,33 +86,80 @@
           ],
           "translation": "ببخشید، متوجه نمی‌شوم. بیسکویت چیست؟",
           "question": "جملهٔ اشتباه را اصلاح کن.",
-          "explanation": "با I فعل کمکی do می‌آید.",
-          "hint": "با I شکل منفی فعل کمکی می‌آید",
+          "explanation": "با I از don't استفاده کن، نه doesn't.",
+          "hint": "فاعل اول‌شخص مفرد است",
           "incorrect_sentence": "Sorry, I doesn't understand. What's a biscuit?"
         }
       ]
     },
     {
-      "id": "evolve-1-l03-03-multiple_choice",
-      "type": "multiple_choice",
-      "title": "چندگزینه‌ای",
+      "id": "evolve-1-l03-03-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l03-03-mc-01",
+          "id": "evolve-1-l03-03-sb-01",
           "time_limit": 60,
-          "expected_answer": "tea",
-          "question": "جای خالی را کامل کن: Coffee or ___?",
-          "translation": "قهوه یا چای؟",
-          "explanation": "گزینه را از عبارت کتاب انتخاب کن.",
-          "hint": "عبارت پیشنهاد در گفت‌وگوی کتاب",
-          "options": [
-            "tea",
-            "milk",
-            "sugar",
-            "cup"
+          "expected_answer": "Wow, this is a big cup!",
+          "translation": "وای، این فنجان بزرگی است!",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "جمله با Wow شروع می‌شود و this is بعد از آن می‌آید.",
+          "hint": "تعجب از اندازه",
+          "word_bank": [
+            "Wow,",
+            "this",
+            "is",
+            "a",
+            "big",
+            "cup!"
           ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-03-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-03-tr-01",
+          "time_limit": 60,
+          "expected_answer": "No, thanks.",
+          "translation": "نه، ممنون.",
+          "question": "نه، ممنون.",
+          "explanation": "برای رد کردن مؤدبانهٔ یک پیشنهاد.",
+          "hint": "رد مؤدبانه"
+        },
+        {
+          "id": "evolve-1-l03-03-tr-02",
+          "time_limit": 60,
+          "expected_answer": "A cookie, please.",
+          "translation": "یک کلوچه، لطفاً.",
+          "question": "یک کلوچه، لطفاً.",
+          "explanation": "please درخواست را مؤدبانه می‌کند و در پایان می‌آید.",
+          "hint": "درخواست مؤدبانه"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-03-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-03-vt-01",
+          "time_limit": 60,
+          "expected_answer": "Here you are.",
+          "translation": "بفرمایید.",
+          "question": "بفرمایید.",
+          "explanation": "این عبارت کتاب است، وقتی چیزی را به کسی می‌دهی.",
+          "hint": "وقتی چیزی را می‌دهی"
         }
       ]
     },

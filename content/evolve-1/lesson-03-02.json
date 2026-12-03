@@ -5,274 +5,40 @@
   "title": "Lesson 3.2 – Is It Really a Chair?",
   "exercises": [
     {
-      "id": "evolve-1-l03-02-quick_translation",
-      "type": "quick_translation",
-      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "id": "evolve-1-l03-02-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l03-02-tr-01",
+          "id": "evolve-1-l03-02-mc-01",
           "time_limit": 60,
-          "expected_answer": "Is your house or apartment small?",
-          "translation": "آیا خانه یا آپارتمان شما کوچک است؟",
-          "question": "آیا خانه یا آپارتمان شما کوچک است؟",
-          "explanation": "سؤال را با Is your شروع کن.",
-          "hint": "سؤال بله/خیر"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-02",
-          "time_limit": 60,
-          "expected_answer": "Is your living room small?",
-          "translation": "آیا اتاق نشیمن شما کوچک است؟",
-          "question": "آیا اتاق نشیمن شما کوچک است؟",
-          "explanation": "سؤال را با Is your شروع کن.",
-          "hint": "سؤال بله/خیر"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-03",
-          "time_limit": 60,
-          "expected_answer": "Is it really small?",
-          "translation": "آیا واقعاً کوچک است؟",
-          "question": "آیا واقعاً کوچک است؟",
-          "explanation": "برای سؤال دربارهٔ یک چیز، is قبل از it می‌آید.",
-          "hint": "سؤال با it"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-04",
-          "time_limit": 60,
-          "expected_answer": "No space for big furniture?",
-          "translation": "برای اثاثیهٔ بزرگ جا ندارید؟",
-          "question": "برای اثاثیهٔ بزرگ جا ندارید؟",
-          "explanation": "این سؤال کوتاه کتاب است.",
-          "hint": "furniture = اثاثیه"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-05",
-          "time_limit": 60,
-          "expected_answer": "No dining area in your home?",
-          "translation": "در خانه‌تان فضای غذاخوری ندارید؟",
-          "question": "در خانه‌تان فضای غذاخوری ندارید؟",
-          "explanation": "جملهٔ منفیِ کوتاه کتاب است.",
-          "hint": "dining area از درس قبل"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-06",
-          "time_limit": 60,
-          "expected_answer": "No problem!",
-          "translation": "مشکلی نیست!",
-          "question": "مشکلی نیست!",
-          "explanation": "این پاسخ کوتاه کتاب است.",
-          "hint": "problem = مشکل"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-07",
-          "time_limit": 60,
-          "expected_answer": "This desk isn't just a desk.",
-          "accepted_answers": [
-            "This desk is not just a desk."
-          ],
-          "translation": "این میز فقط یک میز نیست.",
-          "question": "این میز فقط یک میز نیست.",
-          "explanation": "is not می‌تواند isn't شود.",
-          "hint": "منفی فعل be"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-08",
-          "time_limit": 60,
-          "expected_answer": "It's a desk and a bed.",
-          "accepted_answers": [
-            "It is a desk and a bed."
-          ],
-          "translation": "این هم میز تحریر است و هم تخت‌خواب.",
-          "question": "این هم میز تحریر است و هم تخت‌خواب.",
-          "explanation": "It is می‌تواند It's شود.",
-          "hint": "شکل کوتاه فعل be"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-09",
-          "time_limit": 60,
-          "expected_answer": "Then it's a couch!",
-          "accepted_answers": [
-            "Then it is a couch!"
-          ],
-          "translation": "بعد هم یک کاناپه است!",
-          "question": "بعد هم یک کاناپه است!",
-          "explanation": "It is می‌تواند It's شود.",
-          "hint": "couch = کاناپه"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-10",
-          "time_limit": 60,
-          "expected_answer": "Where's your desk? Is it in your living room?",
-          "accepted_answers": [
-            "Where is your desk? Is it in your living room?"
-          ],
-          "translation": "میز تحریرت کجاست؟ آیا در اتاق نشیمن توست؟",
-          "question": "میز تحریرت کجاست؟ آیا در اتاق نشیمن توست؟",
-          "explanation": "Where is می‌تواند Where's شود.",
-          "hint": "سؤال مکان، بعد سؤال بله/خیر"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-11",
-          "time_limit": 60,
-          "expected_answer": "No, it's in my bedroom.",
-          "accepted_answers": [
-            "No, it is in my bedroom."
-          ],
-          "translation": "نه، در اتاق‌خوابم است.",
-          "question": "نه، در اتاق‌خوابم است.",
-          "explanation": "It is می‌تواند It's شود.",
-          "hint": "شکل کوتاه فعل be"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-12",
-          "time_limit": 60,
-          "expected_answer": "Yes, it is.",
-          "translation": "بله، هست.",
-          "question": "بله، هست.",
-          "explanation": "در پاسخ کوتاه مثبت، it is را کوتاه نکن.",
-          "hint": "پاسخ کوتاه مثبت"
-        },
-        {
-          "id": "evolve-1-l03-02-tr-13",
-          "time_limit": 60,
-          "expected_answer": "No, it isn't.",
-          "accepted_answers": [
-            "No, it is not.",
-            "No, it's not."
-          ],
-          "translation": "نه، نیست.",
-          "question": "نه، نیست.",
-          "explanation": "is not می‌تواند isn't شود.",
-          "hint": "پاسخ کوتاه منفی"
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-02-voice_translation",
-      "type": "voice_translation",
-      "title": "ترجمه با صدا",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
-        {
-          "id": "evolve-1-l03-02-vt-01",
-          "time_limit": 60,
-          "expected_answer": "It's great for college students.",
-          "accepted_answers": [
-            "It is great for college students."
-          ],
-          "translation": "برای دانشجویان کالج عالی است.",
-          "question": "برای دانشجویان کالج عالی است.",
-          "explanation": "It is می‌تواند It's شود.",
-          "hint": "شکل کوتاه فعل be"
-        },
-        {
-          "id": "evolve-1-l03-02-vt-02",
-          "time_limit": 60,
-          "expected_answer": "This couch and table are good for a small space.",
-          "translation": "این کاناپه و میز برای یک فضای کوچک مناسب‌اند.",
-          "question": "این کاناپه و میز برای یک فضای کوچک مناسب‌اند.",
-          "explanation": "جمله را کامل بگو.",
-          "hint": "couch = کاناپه؛ space = فضا"
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-02-sentence_builder",
-      "type": "sentence_builder",
-      "title": "جمله‌سازی",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
-        {
-          "id": "evolve-1-l03-02-sb-01",
-          "time_limit": 60,
-          "expected_answer": "It's both!",
-          "translation": "هر دوی آن‌هاست!",
-          "question": "کلمات را مرتب کن و جمله بساز.",
-          "explanation": "It is در این جمله کوتاه شده است.",
-          "hint": "شکل کوتاه فعل be",
-          "word_bank": [
-            "It's",
-            "both!"
-          ]
-        },
-        {
-          "id": "evolve-1-l03-02-sb-02",
-          "time_limit": 60,
-          "expected_answer": "Is it a big or small house?",
-          "translation": "آیا خانه‌ای بزرگ است یا کوچک؟",
-          "question": "کلمات را مرتب کن و جمله بساز.",
-          "explanation": "is را اول بگذار.",
-          "hint": "سؤال با it",
-          "word_bank": [
-            "Is",
-            "it",
-            "a",
-            "big",
-            "or",
-            "small",
-            "house?"
-          ]
-        },
-        {
-          "id": "evolve-1-l03-02-sb-03",
-          "time_limit": 60,
-          "expected_answer": "First, it's a nice table for dinner.",
-          "translation": "اول، این یک میز مناسب برای شام است.",
-          "question": "کلمات را مرتب کن و جمله بساز.",
-          "explanation": "جمله را با First شروع کن.",
-          "hint": "ترتیب زمان: اول",
-          "word_bank": [
-            "First,",
-            "it's",
-            "a",
-            "nice",
-            "table",
-            "for",
-            "dinner."
-          ]
-        },
-        {
-          "id": "evolve-1-l03-02-sb-04",
-          "time_limit": 60,
-          "expected_answer": "Is this one chair? Or two chairs?",
+          "expected_answer": "Is",
+          "question": "___ this one chair? Or two chairs?",
           "translation": "آیا این یک صندلی است؟ یا دو صندلی؟",
-          "question": "کلمات را مرتب کن و جمله بساز.",
-          "explanation": "سؤال را با Is this شروع کن.",
-          "hint": "دو سؤال کوتاه",
-          "word_bank": [
+          "explanation": "در سؤال بله/خیر، فعل be قبل از فاعل می‌آید: Is this.",
+          "hint": "سؤال بله/خیر؛ فعل قبل از فاعل می‌آید",
+          "options": [
             "Is",
-            "this",
-            "one",
-            "chair?",
-            "Or",
-            "two",
-            "chairs?"
+            "Are",
+            "Do",
+            "Does"
           ]
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-02-word_translation",
-      "type": "word_translation",
-      "title": "ترجمه با کلمات فارسی",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
+        },
         {
-          "id": "evolve-1-l03-02-wt-01",
+          "id": "evolve-1-l03-02-mc-02",
           "time_limit": 60,
-          "expected_answer": "No problem!",
-          "translation": "مشکلی نیست!",
-          "question": "مشکلی نیست!",
-          "explanation": "این پاسخ کوتاه کتاب است.",
-          "hint": "problem = مشکل",
-          "word_bank": [
-            "مشکلی",
-            "نیست!"
+          "expected_answer": "not",
+          "question": "It's ___ one chair, it's two chairs!",
+          "translation": "این یک صندلی نیست؛ دو صندلی است!",
+          "explanation": "بعد از It's از not استفاده کن. isn't خودش جای is را می‌گیرد، پس It's isn't غلط است.",
+          "hint": "شکل کوتاه را نگه دار و بخش منفی را جدا بگذار",
+          "options": [
+            "not",
+            "no",
+            "don't",
+            "isn't"
           ]
         }
       ]
@@ -293,48 +59,141 @@
           ],
           "translation": "این میز فقط یک میز نیست.",
           "question": "جملهٔ اشتباه را اصلاح کن.",
-          "explanation": "برای یک میز از isn't استفاده کن.",
-          "hint": "بعد از this desk فعل مفرد است",
+          "explanation": "desk مفرد است. منفی be برای مفرد isn't است، نه aren't.",
+          "hint": "این میز مفرد است",
           "incorrect_sentence": "This desk aren't just a desk."
+        },
+        {
+          "id": "evolve-1-l03-02-gc-02",
+          "time_limit": 60,
+          "expected_answer": "Is your living room small?",
+          "translation": "آیا اتاق نشیمن شما کوچک است؟",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "در سؤال، is قبل از فاعل می‌آید.",
+          "hint": "در سؤال، فعل بودن قبل از فاعل می‌آید",
+          "incorrect_sentence": "Your living room is small?"
+        },
+        {
+          "id": "evolve-1-l03-02-gc-03",
+          "time_limit": 60,
+          "expected_answer": "Yes, it is.",
+          "translation": "بله، هست.",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "در پایان پاسخ کوتاه مثبت، it is را کوتاه نکن. Yes, it's غلط است.",
+          "hint": "در پایان پاسخ کوتاه مثبت فعل را کوتاه نکن",
+          "incorrect_sentence": "Yes, it's."
         }
       ]
     },
     {
-      "id": "evolve-1-l03-02-multiple_choice",
-      "type": "multiple_choice",
-      "title": "چندگزینه‌ای",
+      "id": "evolve-1-l03-02-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l03-02-mc-01",
+          "id": "evolve-1-l03-02-sb-01",
           "time_limit": 60,
-          "expected_answer": "Is",
-          "question": "جای خالی را کامل کن: ___ it really small?",
-          "translation": "آیا واقعاً کوچک است؟",
-          "explanation": "در سؤال، فعل be قبل از it می‌آید.",
-          "hint": "جمله سؤال بله/خیر است",
-          "options": [
+          "expected_answer": "Is it a big or small house?",
+          "translation": "آیا خانه‌ای بزرگ است یا کوچک؟",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "سؤال بله/خیر با Is شروع می‌شود.",
+          "hint": "فعل سؤال را اول بگذار",
+          "word_bank": [
             "Is",
-            "It's",
-            "It",
-            "Are"
+            "it",
+            "a",
+            "big",
+            "or",
+            "small",
+            "house?"
           ]
         },
         {
-          "id": "evolve-1-l03-02-mc-02",
+          "id": "evolve-1-l03-02-sb-02",
           "time_limit": 60,
-          "expected_answer": "furniture",
-          "question": "جای خالی را کامل کن: No space for big ___.",
-          "translation": "برای اثاثیهٔ بزرگ جا ندارید؟",
-          "explanation": "کلمهٔ کلیِ وسایل خانه را بگذار.",
-          "hint": "واژهٔ کلی برای وسایل خانه",
-          "options": [
-            "furniture",
-            "lamp",
-            "sink",
-            "rug"
+          "expected_answer": "This couch and table are good for a small space.",
+          "translation": "این کاناپه و میز برای یک فضای کوچک مناسب‌اند.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "couch و table با هم جمع‌اند، پس فعل are است.",
+          "hint": "دو چیز؛ فعل جمع",
+          "word_bank": [
+            "This",
+            "couch",
+            "and",
+            "table",
+            "are",
+            "good",
+            "for",
+            "a",
+            "small",
+            "space."
           ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-02-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-02-tr-01",
+          "time_limit": 60,
+          "expected_answer": "Is it really small?",
+          "translation": "آیا واقعاً کوچک است؟",
+          "question": "آیا واقعاً کوچک است؟",
+          "explanation": "در سؤال بله/خیر، is قبل از it می‌آید.",
+          "hint": "سؤال بله/خیر"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-02",
+          "time_limit": 60,
+          "expected_answer": "Where's your desk? Is it in your living room?",
+          "accepted_answers": [
+            "Where is your desk? Is it in your living room?"
+          ],
+          "translation": "میز تحریرت کجاست؟ آیا در اتاق نشیمن توست؟",
+          "question": "میز تحریرت کجاست؟ آیا در اتاق نشیمن توست؟",
+          "explanation": "Where is می‌تواند Where's شود. سؤال دوم باز هم با Is it شروع می‌شود.",
+          "hint": "اول مکان، بعد سؤال بله/خیر"
+        },
+        {
+          "id": "evolve-1-l03-02-tr-03",
+          "time_limit": 60,
+          "expected_answer": "It's a desk and a bed.",
+          "accepted_answers": [
+            "It is a desk and a bed."
+          ],
+          "translation": "این هم میز تحریر است و هم تخت‌خواب.",
+          "question": "این هم میز تحریر است و هم تخت‌خواب.",
+          "explanation": "It is می‌تواند It's شود. and دو کار میز را به هم وصل می‌کند.",
+          "hint": "شکل کوتاه فعل بودن"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-02-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-02-vt-01",
+          "time_limit": 60,
+          "expected_answer": "No, it isn't.",
+          "accepted_answers": [
+            "No, it is not.",
+            "No, it's not."
+          ],
+          "translation": "نه، نیست.",
+          "question": "نه، نیست.",
+          "explanation": "پاسخ کوتاه منفی برای it. isn't و it's not و it is not هر سه همین جواب‌اند.",
+          "hint": "پاسخ کوتاه منفی"
         }
       ]
     },

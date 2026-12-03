@@ -5,175 +5,40 @@
   "title": "Lesson 3.4 – Home-share",
   "exercises": [
     {
-      "id": "evolve-1-l03-04-quick_translation",
-      "type": "quick_translation",
-      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "id": "evolve-1-l03-04-multiple_choice",
+      "type": "multiple_choice",
+      "title": "چندگزینه‌ای",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l03-04-tr-01",
+          "id": "evolve-1-l03-04-mc-01",
           "time_limit": 60,
-          "expected_answer": "Where is it?",
-          "translation": "آن کجاست؟",
-          "question": "آن کجاست؟",
-          "explanation": "Where را برای مکان به کار ببر.",
-          "hint": "سؤال مکان"
-        },
-        {
-          "id": "evolve-1-l03-04-tr-02",
-          "time_limit": 60,
-          "expected_answer": "How many bathrooms are in the house?",
+          "expected_answer": "many",
+          "question": "How ___ bathrooms are in the house?",
           "translation": "چند حمام در خانه وجود دارد؟",
-          "question": "چند حمام در خانه وجود دارد؟",
-          "explanation": "How many قبل از اسم جمع می‌آید.",
-          "hint": "پرسیدن تعداد"
-        },
-        {
-          "id": "evolve-1-l03-04-tr-03",
-          "time_limit": 60,
-          "expected_answer": "How many bedrooms and bathrooms are in it?",
-          "translation": "چند اتاق‌خواب و چند حمام در آن وجود دارد؟",
-          "question": "چند اتاق‌خواب و چند حمام در آن وجود دارد؟",
-          "explanation": "اسم‌ها بعد از How many جمع‌اند.",
-          "hint": "پرسیدن تعداد"
-        },
-        {
-          "id": "evolve-1-l03-04-tr-04",
-          "time_limit": 60,
-          "expected_answer": "How old are they?",
-          "translation": "آن‌ها چند سال دارند؟",
-          "question": "آن‌ها چند سال دارند؟",
-          "explanation": "همان الگوی سن در درس‌های قبل.",
-          "hint": "پرسیدن سن"
-        },
-        {
-          "id": "evolve-1-l03-04-tr-05",
-          "time_limit": 60,
-          "expected_answer": "Are they students?",
-          "translation": "آیا آن‌ها دانشجو هستند؟",
-          "question": "آیا آن‌ها دانشجو هستند؟",
-          "explanation": "با they از Are استفاده کن.",
-          "hint": "سؤال بله/خیر"
-        },
-        {
-          "id": "evolve-1-l03-04-tr-06",
-          "time_limit": 60,
-          "expected_answer": "Is it big?",
-          "translation": "آیا بزرگ است؟",
-          "question": "آیا بزرگ است؟",
-          "explanation": "is قبل از it می‌آید.",
-          "hint": "سؤال بله/خیر با it"
-        },
-        {
-          "id": "evolve-1-l03-04-tr-07",
-          "time_limit": 60,
-          "expected_answer": "Are you a student?",
-          "translation": "آیا شما دانشجو هستید؟",
-          "question": "آیا شما دانشجو هستید؟",
-          "explanation": "با you از Are استفاده کن.",
-          "hint": "سؤال بله/خیر"
-        },
-        {
-          "id": "evolve-1-l03-04-tr-08",
-          "time_limit": 60,
-          "expected_answer": "Four people live in the house now.",
-          "translation": "اکنون چهار نفر در خانه زندگی می‌کنند.",
-          "question": "اکنون چهار نفر در خانه زندگی می‌کنند.",
-          "explanation": "تعداد را اول بیاور.",
-          "hint": "جملهٔ خبری"
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-04-voice_translation",
-      "type": "voice_translation",
-      "title": "ترجمه با صدا",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
-        {
-          "id": "evolve-1-l03-04-vt-01",
-          "time_limit": 60,
-          "expected_answer": "Who are they?",
-          "translation": "آن‌ها چه کسانی هستند؟",
-          "question": "آن‌ها چه کسانی هستند؟",
-          "explanation": "Who را برای «چه کسی» به کار ببر.",
-          "hint": "پرسیدن هویت"
-        },
-        {
-          "id": "evolve-1-l03-04-vt-02",
-          "time_limit": 60,
-          "expected_answer": "How many people are in the house?",
-          "translation": "چند نفر در خانه هستند؟",
-          "question": "چند نفر در خانه هستند؟",
-          "explanation": "How many people فاعل سؤال است.",
-          "hint": "پرسیدن تعداد آدم‌ها"
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-04-sentence_builder",
-      "type": "sentence_builder",
-      "title": "جمله‌سازی",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
-        {
-          "id": "evolve-1-l03-04-sb-01",
-          "time_limit": 60,
-          "expected_answer": "How many people live in the house?",
-          "translation": "چند نفر در خانه زندگی می‌کنند؟",
-          "question": "کلمات را مرتب کن و جمله بساز.",
-          "explanation": "How many را اول بگذار.",
-          "hint": "پرسیدن تعداد",
-          "word_bank": [
-            "How",
+          "explanation": "برای تعدادِ اسم قابل‌شمارش از How many استفاده کن. much برای چیز غیرقابل‌شمارش است.",
+          "hint": "تعداد اسم قابل‌شمارش",
+          "options": [
             "many",
-            "people",
-            "live",
-            "in",
-            "the",
-            "house?"
+            "much",
+            "old",
+            "where"
           ]
         },
         {
-          "id": "evolve-1-l03-04-sb-02",
+          "id": "evolve-1-l03-04-mc-02",
           "time_limit": 60,
-          "expected_answer": "Two are students.",
-          "translation": "دو نفر دانشجو هستند.",
-          "question": "کلمات را مرتب کن و جمله بساز.",
-          "explanation": "عدد را اول بگذار.",
-          "hint": "جملهٔ خبری کوتاه",
-          "word_bank": [
-            "Two",
+          "expected_answer": "are",
+          "question": "How old ___ they?",
+          "translation": "آن‌ها چند سال دارند؟",
+          "explanation": "they جمع است، پس در این سؤال فعل are است.",
+          "hint": "سؤال سن؛ فاعل جمع است",
+          "options": [
             "are",
-            "students."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "evolve-1-l03-04-word_translation",
-      "type": "word_translation",
-      "title": "ترجمه با کلمات فارسی",
-      "presentation": "text",
-      "difficulty": "easy",
-      "items": [
-        {
-          "id": "evolve-1-l03-04-wt-01",
-          "time_limit": 60,
-          "expected_answer": "How many people are in the house?",
-          "translation": "چند نفر در خانه هستند؟",
-          "question": "چند نفر در خانه هستند؟",
-          "explanation": "How many people را اول بیاور.",
-          "hint": "پرسیدن تعداد",
-          "word_bank": [
-            "چند",
-            "نفر",
-            "در",
-            "خانه",
-            "هستند؟"
+            "is",
+            "do",
+            "does"
           ]
         }
       ]
@@ -191,33 +56,110 @@
           "expected_answer": "How many bathrooms are in the house?",
           "translation": "چند حمام در خانه وجود دارد؟",
           "question": "جملهٔ اشتباه را اصلاح کن.",
-          "explanation": "bathroom را جمع کن.",
-          "hint": "بعد از How many اسم جمع می‌آید",
+          "explanation": "بعد از How many اسم قابل‌شمارش جمع می‌آید: bathrooms.",
+          "hint": "بعد از پرسش تعداد، اسم جمع می‌آید",
           "incorrect_sentence": "How many bathroom are in the house?"
+        },
+        {
+          "id": "evolve-1-l03-04-gc-02",
+          "time_limit": 60,
+          "expected_answer": "Are they students?",
+          "translation": "آیا آن‌ها دانشجو هستند؟",
+          "question": "جملهٔ اشتباه را اصلاح کن.",
+          "explanation": "they بیشتر از یک نفر است، پس student جمع می‌شود.",
+          "hint": "فاعل جمع است؛ اسم را جمع کن",
+          "incorrect_sentence": "Are they student?"
         }
       ]
     },
     {
-      "id": "evolve-1-l03-04-multiple_choice",
-      "type": "multiple_choice",
-      "title": "چندگزینه‌ای",
+      "id": "evolve-1-l03-04-sentence_builder",
+      "type": "sentence_builder",
+      "title": "جمله‌سازی",
       "presentation": "text",
       "difficulty": "easy",
       "items": [
         {
-          "id": "evolve-1-l03-04-mc-01",
+          "id": "evolve-1-l03-04-sb-01",
           "time_limit": 60,
-          "expected_answer": "old",
-          "question": "جای خالی را کامل کن: How ___ are they?",
-          "translation": "آن‌ها چند سال دارند؟",
-          "explanation": "عبارت سن را کامل کن.",
-          "hint": "سؤال دربارهٔ سن است",
-          "options": [
-            "old",
+          "expected_answer": "How many bedrooms and bathrooms are in it?",
+          "translation": "چند اتاق‌خواب و چند حمام در آن وجود دارد؟",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "How many اول می‌آید و اسم‌ها جمع‌اند.",
+          "hint": "پرسیدن تعداد؛ پرسش را اول بگذار",
+          "word_bank": [
+            "How",
             "many",
-            "where",
-            "who"
+            "bedrooms",
+            "and",
+            "bathrooms",
+            "are",
+            "in",
+            "it?"
           ]
+        },
+        {
+          "id": "evolve-1-l03-04-sb-02",
+          "time_limit": 60,
+          "expected_answer": "Four people live in the house now.",
+          "translation": "اکنون چهار نفر در خانه زندگی می‌کنند.",
+          "question": "کلمات را مرتب کن و جمله بساز.",
+          "explanation": "این جمله خبری است: تعداد، بعد آدم‌ها، بعد فعل.",
+          "hint": "جملهٔ خبری؛ تعداد را اول بگذار",
+          "word_bank": [
+            "Four",
+            "people",
+            "live",
+            "in",
+            "the",
+            "house",
+            "now."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-04-quick_translation",
+      "type": "quick_translation",
+      "title": "ترجمه جمله‌ها و عبارت‌ها",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-04-tr-01",
+          "time_limit": 60,
+          "expected_answer": "How many people are in the house?",
+          "translation": "چند نفر در خانه هستند؟",
+          "question": "چند نفر در خانه هستند؟",
+          "explanation": "How many people برای پرسیدن تعداد آدم‌هاست و فعل are می‌آید.",
+          "hint": "پرسیدن تعداد"
+        },
+        {
+          "id": "evolve-1-l03-04-tr-02",
+          "time_limit": 60,
+          "expected_answer": "Who are they?",
+          "translation": "آن‌ها چه کسانی هستند؟",
+          "question": "آن‌ها چه کسانی هستند؟",
+          "explanation": "Who برای پرسیدن هویت است. با they فعل are می‌آید.",
+          "hint": "پرسیدن هویت"
+        }
+      ]
+    },
+    {
+      "id": "evolve-1-l03-04-voice_translation",
+      "type": "voice_translation",
+      "title": "ترجمه با صدا",
+      "presentation": "text",
+      "difficulty": "easy",
+      "items": [
+        {
+          "id": "evolve-1-l03-04-vt-01",
+          "time_limit": 60,
+          "expected_answer": "How many people live in the house?",
+          "translation": "چند نفر در خانه زندگی می‌کنند؟",
+          "question": "چند نفر در خانه زندگی می‌کنند؟",
+          "explanation": "این‌جا فعل live است، چون معنی «زندگی می‌کنند» است نه «هستند».",
+          "hint": "پرسیدن تعداد؛ فعل زندگی کردن"
         }
       ]
     },
