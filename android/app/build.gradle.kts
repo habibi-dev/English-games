@@ -44,36 +44,60 @@ android {
     }
 }
 
-// The app UI is copied into the APK. Register it as a generated asset directory so
-// packaging and lint both wait for the copy, instead of reading the folder too early.
-val copyWebAssets = tasks.register<Copy>("copyWebAssets") {
-    val repoRoot = rootProject.projectDir.parentFile
-    into(layout.buildDirectory.dir("generated/webAssets"))
-    from(repoRoot) {
-        into("www")
-        include("index.html")
-        include("manifest.webmanifest")
-        include("css/**")
-        include("js/**")
-        include("fonts/**")
-        include("icons/**")
-        exclude("**/*.test.js")
-    }
-}
-
+// The app UI is a generated asset. Android Gradle wires every consumer, including
+// lint, to this task output, so nothing reads the folder before the copy finishes.
+val repoRootPath = rootProject.projectDir.parentFile.absolutePath
 androidComponents {
     onVariants { variant ->
-        variant.sources.assets?.addGeneratedSourceDirectory(copyWebAssets, Copy::getDestinationDirectory)
+        val copyWebAssets = tasks.register<CopyWebAssetsTask>("copy${variant.name}WebAssets") {
+            sourceRootPath.set(repoRootPath)
+            outputDir.set(layout.buildDirectory.dir("generated/webAssets/${variant.name}"))
+        }
+        variant.sources.assets?.addGeneratedSourceDirectory(copyWebAssets) { it.outputDir }
     }
-}
-
-tasks.matching { it.name.startsWith("lint") }.configureEach {
-    dependsOn(copyWebAssets)
 }
 
 dependencies {
+    // These versions match Android Gradle plugin 8.5.2 and compileSdk 35.
+    // Newer AndroidX releases demand plugin 8.6 or 9.1 and compileSdk 37.
     implementation("androidx.webkit:webkit:1.11.0")
     implementation("androidx.work:work-runtime-ktx:2.9.1")
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("androidx.core:core-splashscreen:1.0.1")
+}
+
+abstract class CopyWebAssetsTask : DefaultTask() {
+    @get:Input
+    abstract val sourceRootPath: Property<String>
+
+    @get:OutputDirectory
+    abstract val outputDir: DirectoryProperty
+
+    @TaskAction
+    fun run() {
+        val root = File(sourceRootPath.get())
+        val www = outputDir.get().asFile.resolve("www")
+        if (www.exists()) www.deleteRecursively()
+        www.mkdirs()
+        fun copyFile(file: File, relative: String) {
+            if (relative.endsWith(".test.js")) return
+            val dest = www.resolve(relative)
+            dest.parentFile.mkdirs()
+            file.copyTo(dest, overwrite = true)
+        }
+        fun copyTree(dir: File, prefix: String) {
+            if (!dir.isDirectory) return
+            dir.walkTopDown().filter { it.isFile }.forEach { file ->
+                val relative = prefix + file.relativeTo(dir).invariantSeparatorsPath
+                copyFile(file, relative)
+            }
+        }
+        listOf("index.html", "manifest.webmanifest").forEach { name ->
+            val file = root.resolve(name)
+            if (file.isFile) copyFile(file, name)
+        }
+        listOf("css", "js", "fonts", "icons").forEach { name ->
+            copyTree(root.resolve(name), "$name/")
+        }
+    }
 }
