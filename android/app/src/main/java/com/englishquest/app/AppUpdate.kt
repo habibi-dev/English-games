@@ -15,7 +15,7 @@ import java.net.URL
 import kotlin.concurrent.thread
 
 /**
- * Once each time the app opens, reads update.json from GitHub.
+ * Once each time the app opens, reads output-metadata.json from GitHub.
  * A newer version is offered. Skip remembers that version until a higher one is published.
  */
 class AppUpdate(private val activity: MainActivity) {
@@ -120,9 +120,12 @@ class AppUpdate(private val activity: MainActivity) {
             if (connection.responseCode !in 200..299) return null
             connection.inputStream.bufferedReader().use { reader ->
                 val json = JSONObject(reader.readText())
-                val code = json.getLong("versionCode")
-                val name = json.optString("versionName", code.toString())
-                val apk = json.getString("apk")
+                val elements = json.getJSONArray("elements")
+                if (elements.length() == 0) return null
+                val element = elements.getJSONObject(0)
+                val code = element.getLong("versionCode")
+                val name = element.optString("versionName", code.toString())
+                val apk = element.getString("outputFile")
                 val apkUrl = if (apk.startsWith("http://") || apk.startsWith("https://")) {
                     apk
                 } else {
@@ -192,7 +195,7 @@ class AppUpdate(private val activity: MainActivity) {
 
     companion object {
         private const val UPDATE_URL =
-            "https://raw.githubusercontent.com/habibi-dev/English-games/master/android/app/release/update.json"
+            "https://raw.githubusercontent.com/habibi-dev/English-games/master/android/app/release/output-metadata.json"
         private const val PREFS = "app_update"
         private const val IGNORED = "ignored_version"
     }

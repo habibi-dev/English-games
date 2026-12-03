@@ -8,11 +8,11 @@
 !/app/build/outputs/apk/release/
 /app/build/outputs/apk/release/*
 !/app/build/outputs/apk/release/app-release.apk
-!/app/build/outputs/apk/release/update.json
+!/app/build/outputs/apk/release/output-metadata.json
 /local.properties
 *.iml
 .idea/
 /key
 /app/release/*
 !/app/release/app-release.apk
-!/app/release/update.json
+!/app/release/output-metadata.json
