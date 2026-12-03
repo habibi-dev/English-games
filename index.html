@@ -10,6 +10,17 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="English Quest">
   <title>English Quest</title>
+  <script>
+    // The Android app opens this page with ?shell=android. The shell stays in the app;
+    // lesson files are read from GitHub. The website leaves this unset and uses its own files.
+    (function () {
+      var shell = new URLSearchParams(location.search).get('shell');
+      if (shell === 'android') {
+        window.EGQ_ANDROID = true;
+        window.EGQ_CONTENT_BASE = 'https://raw.githubusercontent.com/habibi-dev/English-games/master/';
+      }
+    })();
+  </script>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">

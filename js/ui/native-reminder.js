@@ -1,5 +1,4 @@
-// The Android shell (TWA) owns the reminder. The page only tells it the next time.
-// Chrome cannot schedule that alarm itself, so this intent stays inside the installed app.
+// The Android app owns the reminder. The page only tells it the next time.
 
 export const ANDROID_PACKAGE = 'com.englishquest.app';
 const SHELL_KEY = 'egq.twa';
@@ -13,6 +12,7 @@ export function reminderIntentUrl(at, packageName = ANDROID_PACKAGE) {
 /** True after the site was opened by the Android app (?source=twa or its referrer). */
 export function isAndroidShell() {
   if (typeof window === 'undefined') return false;
+  if (window.EGQ_ANDROID) return true;
   try {
     if (sessionStorage.getItem(SHELL_KEY) === '1') return true;
     const fromQuery = new URLSearchParams(window.location.search).get('source') === 'twa';
@@ -31,6 +31,10 @@ export function isAndroidShell() {
 export function scheduleNativeReminder(when) {
   if (!isAndroidShell()) return false;
   const at = when == null ? 0 : when;
+  if (window.EnglishQuestNative?.scheduleReminder) {
+    window.EnglishQuestNative.scheduleReminder(String(Math.floor(Number(at) || 0)));
+    return true;
+  }
   const link = document.createElement('a');
   link.href = reminderIntentUrl(at);
   link.style.display = 'none';

@@ -156,7 +156,8 @@ async function boot() {
 
   // Ask the browser to keep stored progress (best effort; ignored where unsupported).
   navigator.storage?.persist?.()?.catch?.(() => {});
-  if ('serviceWorker' in navigator) {
+  // The Android app ships its own files and stores lessons itself, so it does not use the site worker.
+  if (!window.EGQ_ANDROID && 'serviceWorker' in navigator) {
     // An app that was already open runs the old code until it reloads. When a new version takes over, the page
     // reloads once onto it (not during a game, so the learner does not lose the question on screen).
     const hadOldVersion = Boolean(navigator.serviceWorker.controller);

@@ -8,6 +8,26 @@ import { normalizeQuestion, validateQuestion, CATEGORIES } from './schema.js';
 
 export const CONTENT_INDEX_URL = 'content/index.json';
 
+/** GitHub copy of this repo. The Android app sets this before the page starts. */
+export const GITHUB_CONTENT_BASE = 'https://raw.githubusercontent.com/habibi-dev/English-games/master/';
+
+/** Prefix for lesson files and covers. Empty on the website, so paths stay relative. */
+export function contentBase() {
+  const configured = typeof globalThis === 'undefined' ? '' : globalThis.EGQ_CONTENT_BASE;
+  const base = typeof configured === 'string' ? configured.trim() : '';
+  if (!base) return '';
+  return base.endsWith('/') ? base : `${base}/`;
+}
+
+/** A lesson or image path. Absolute URLs are left as they are. */
+export function contentUrl(path) {
+  const value = String(path ?? '');
+  if (!value || /^(https?:|data:|blob:)/i.test(value)) return value;
+  const base = contentBase();
+  if (!base) return value;
+  return base + value.replace(/^\//, '');
+}
+
 /**
  * Flattens content/index.json (series -> books -> units -> lessons) into one entry per lesson, in course order.
  * Each entry carries the titles, level, images and unit the setup screen needs, so a stored lesson is self-contained.

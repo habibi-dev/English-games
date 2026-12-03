@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.englishquest.app"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.englishquest.app"
@@ -13,9 +13,6 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0"
-        val launchUrl = (project.findProperty("englishquest.url") as String?)
-            ?: "http://10.0.2.2:8080/?source=twa"
-        resValue("string", "launch_url", launchUrl)
     }
 
     signingConfigs {
@@ -47,8 +44,30 @@ android {
     }
 }
 
+val webAssets = layout.buildDirectory.dir("generated/webAssets")
+val copyWebAssets = tasks.register<Copy>("copyWebAssets") {
+    val repoRoot = rootProject.projectDir.parentFile
+    from(repoRoot) {
+        include("index.html")
+        include("manifest.webmanifest")
+        include("css/**")
+        include("js/**")
+        include("fonts/**")
+        include("icons/**")
+        exclude("**/*.test.js")
+        exclude("android/**")
+        exclude("content/**")
+    }
+    into(webAssets.map { it.dir("www") })
+}
+
+android.sourceSets.getByName("main").assets.srcDir(webAssets)
+tasks.matching { it.name.startsWith("merge") && it.name.endsWith("Assets") }.configureEach {
+    dependsOn(copyWebAssets)
+}
+
 dependencies {
-    implementation("com.google.androidbrowserhelper:androidbrowserhelper:2.5.0")
+    implementation("androidx.webkit:webkit:1.11.0")
     implementation("androidx.work:work-runtime-ktx:2.9.1")
     implementation("androidx.core:core-ktx:1.13.1")
 }

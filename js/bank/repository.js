@@ -2,7 +2,7 @@
 // The course is listed in content/index.json (series, books and lessons). Each lesson is a JSON file that is
 // loaded when it is new or its version changed. See content.js for the file format.
 
-import { flattenLesson, indexLessons, CONTENT_INDEX_URL } from './content.js';
+import { flattenLesson, indexLessons, CONTENT_INDEX_URL, contentUrl } from './content.js';
 import { lessonKey } from './schema.js';
 import * as db from '../storage/db.js';
 
@@ -30,7 +30,7 @@ const belongsTo = (question, book, lesson) => question.book === book && question
 export async function syncContent({ force = false } = {}) {
   let entries;
   try {
-    entries = indexLessons(JSON.parse(await fetchText(CONTENT_INDEX_URL)));
+    entries = indexLessons(JSON.parse(await fetchText(contentUrl(CONTENT_INDEX_URL))));
   } catch (error) {
     const stored = await db.getAllLessonMeta();
     if (stored.length === 0) throw error;
@@ -46,7 +46,14 @@ export async function syncContent({ force = false } = {}) {
   for (const [position, item] of entries.entries()) {
     const key = lessonKey(item.book, item.lesson);
     // Titles, images and order come from the index every time; the lesson file only when it changed.
-    const info = { key, ...item, order: position };
+    const info = {
+      key,
+      ...item,
+      order: position,
+      file: contentUrl(item.file),
+      seriesLogo: contentUrl(item.seriesLogo),
+      bookCover: contentUrl(item.bookCover),
+    };
     listed.add(key);
     const meta = known.get(key);
 
@@ -57,7 +64,7 @@ export async function syncContent({ force = false } = {}) {
     }
 
     try {
-      const data = JSON.parse(await fetchText(info.file));
+      const data = JSON.parse(await fetchText(contentUrl(info.file)));
       const result = flattenLesson(data, { book: info.book, lesson: info.lesson });
       if (result.questions.length === 0) {
         throw new Error(`No valid exercises found in ${info.file}.`);
