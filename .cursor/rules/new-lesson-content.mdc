@@ -157,6 +157,30 @@ their grammar rules and examples, and their sentence structures.
 
 - Every new word of the lesson appears in the practice exercises.
 - Practice sentences are book sentences only (see section 2, "Only sentences from the book").
+- **Practice teaches the rule, not the line.** This applies when practice for a lesson is written from now on.
+  Do not go back and rebuild an earlier lesson unless the author asks. The answer is still a book sentence, or one
+  slot inside a book sentence. The task is the grammar of this lesson, or the job of a short formula. Asking the
+  learner to recite every short dialogue line only trains memory.
+  - Most sentence items are one decision. A multiple-choice blank is the grammar choice (`Is` / `Are`, `or` / `and`,
+    `don't` / `doesn't`, a plural after `How many`, `him` / `he`). A wrong option is ungrammatical or has the wrong
+    job, so a learner who knows the rule can answer. A blank where every option is grammatical, and only the word
+    from the scene scores as correct, is not allowed.
+  - Grammar correction breaks one real point in a book sentence (agreement, question word order, a short form that
+    is not allowed at the end of a short answer). The expected answer is that book sentence.
+  - When the point of a line is its job (accept, refuse, agree, hand something over), one multiple choice asks which
+    book line does that job. Do not also translate every formula in the dialogue.
+  - Full production stays small. At most **3** quick translations, and only of the new frame the grammar section
+    teaches, not of every short reply (`No problem!`, `Sure.`, `Sugar?`, `Good idea!`). At most **1** voice
+    translation, of a frame worth saying. Do not ask for that same full sentence again as a word translation, a
+    voice item, and a sentence builder.
+  - A sentence builder needs real word order: at least **5** words. Do not build a two-piece line (`With milk?`,
+    `It's both!`, `Yes, please.`, `Good idea!`).
+  - A fixed phrase with no grammar inside it (`Here you are.`, `No, thanks.`, `I agree.`) is produced once or chosen
+    once. It is not copied into every exercise type.
+  - The same book sentence is typed out in full only once. A blank and a correction may share a sentence when they
+    test two different decisions.
+  - Dictation and synonym/opposite items stay. They teach the words. They are not a reason to add another copy of a
+    dialogue line.
 - **Clear, loadable prompts (mandatory).** Every practice item must load in the exam with a clear task. An item that
   fails `flattenLesson` / `validateQuestion` (empty `question`, wrong presentation, and so on) is dropped from the
   mission and must be fixed before the lesson is finished.

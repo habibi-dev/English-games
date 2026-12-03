@@ -30,6 +30,14 @@ Every exercise item must pass `flattenLesson` / `validateQuestion` (invalid coun
 | Short forms | List every allowed contraction in `accepted_answers` (see content rules). Sentence builder and multiple choice keep one form only. |
 | Hints | Persian clue only; never spell or rebuild the English answer. |
 
+**Teach the rule, not the line** (new lessons; do not rebuild an earlier lesson unless the author asks). Details are in section 4 of `new-lesson-content.mdc`.
+
+- Most sentence items are one decision: a grammar blank, or a correction of one real error in a book sentence.
+- A wrong multiple-choice option is ungrammatical or has the wrong job. A blank where every option is grammatical, and only the word from the scene is correct, is not allowed.
+- At most 3 quick translations, and only of the new frame. At most 1 voice translation.
+- No sentence builder shorter than 5 words. A fixed phrase (`Here you are.`, `No, thanks.`) is produced once or chosen once, not copied into every exercise type.
+- The same book sentence is typed out in full only once.
+
 ## Finish gate
 
 - Register/bump the lesson in `content/index.json`.
