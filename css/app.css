@@ -6233,7 +6233,7 @@ img {
   box-shadow: 0 2px 0 #c7d2fe;
 }
 
-/* Part-of-speech: smaller dictionary tags on a muted track, distinct from category pills. */
+/* Part-of-speech: small full names on a muted track, distinct from category pills. */
 .lc-pos-filters {
   gap: 6px;
   margin: 0 0 4px;
@@ -6250,9 +6250,9 @@ img {
   border-radius: 8px;
   font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
   white-space: nowrap;
-  font-family: ui-monospace, 'Cascadia Code', 'Segoe UI Mono', Consolas, monospace;
+  font-family: inherit;
   background: #fff;
   border-color: #cbd5e1;
   color: #475569;
@@ -7491,7 +7491,7 @@ body.lc-deck-session-active .lc-playbar.lc-playbar-docked {
   overflow-wrap: anywhere;
 }
 
-/* Dictionary-style headword + part-of-speech badge (n., v., adj., …). */
+/* Headword plus a small full part-of-speech name (Noun, Verb, Adjective, …). */
 .lc-head {
   display: inline-flex;
   flex-wrap: wrap;
@@ -7523,10 +7523,10 @@ body.lc-deck-session-active .lc-playbar.lc-playbar-docked {
   padding: 1px 7px;
   border-radius: 999px;
   border: 1px solid transparent;
-  font-family: ui-monospace, 'Cascadia Code', 'Segoe UI Mono', Consolas, monospace;
+  font-family: inherit;
   font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
   line-height: 1.2;
   vertical-align: middle;
   user-select: none;

@@ -19,7 +19,8 @@ import java.util.concurrent.TimeUnit
  * Otherwise WorkManager holds the same reminder and still fires after the phone sleeps or reboots.
  */
 object ReminderScheduler {
-    const val CHANNEL_ID = "practice"
+    // New id when the sound or look of the channel changes; Android keeps the first settings forever.
+    const val CHANNEL_ID = "practice_chime"
     const val ACTION_FIRE = "com.englishquest.app.REMIND"
     private const val PREFS = "practice_reminder"
     private const val KEY_AT = "at"

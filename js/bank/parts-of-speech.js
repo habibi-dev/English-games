@@ -52,12 +52,12 @@ export function normalizePos(value) {
   return aliases[raw] ?? '';
 }
 
-/** Full English name for a POS code (for tooltips / aria). */
+/** Full English name shown next to a word and on the part-of-speech filter. */
 export function posLabel(code) {
   return byCode.get(normalizePos(code))?.label ?? '';
 }
 
-/** Short badge text shown next to a word (the dictionary abbreviation). */
+/** Stored dictionary abbreviation (n., v., adj., …). */
 export function posBadge(code) {
   return normalizePos(code);
 }

@@ -16,23 +16,14 @@ import {
 import { setLessonWakeLock } from './wake-lock.js';
 import { uiIcon } from './icons.js';
 import { dragToScroll } from './drag-scroll.js';
-import { POS_ENTRIES, normalizePos, posBadge, posClassKey, posLabel } from '../bank/parts-of-speech.js';
+import { POS_ENTRIES, normalizePos, posClassKey, posLabel } from '../bank/parts-of-speech.js';
 
-/** Small dictionary-style POS label next to a word (n., v., adj., …). */
+/** Small full part-of-speech name next to a word (Noun, Verb, Adjective, …). */
 function posTag(code) {
-  const badge = posBadge(code);
-  if (!badge) return null;
-  const key = posClassKey(badge);
-  const label = posLabel(badge);
-  return h(
-    'span',
-    {
-      class: `lc-pos lc-pos-${key}`,
-      title: label,
-      'aria-label': label,
-    },
-    badge,
-  );
+  const label = posLabel(code);
+  const key = posClassKey(code);
+  if (!label || !key) return null;
+  return h('span', { class: `lc-pos lc-pos-${key}` }, label);
 }
 
 /** Quiet mark for a word whose dictation has passed the same-day steps. */
@@ -1441,7 +1432,7 @@ export function linesPage({
     );
   }
 
-  // Part-of-speech chips on the words page: dictionary abbreviations, only the kinds that appear in this list.
+  // Part-of-speech chips on the words page: full names, only the kinds that appear in this list.
   let posBar = null;
   let posButtons = [];
   const posCodesPresent = categories
@@ -1456,7 +1447,7 @@ export function linesPage({
   if (posCodesPresent.length) {
     posButtons = [
       ['all', 'All'],
-      ...posCodesPresent.map((code) => [code, posBadge(code)]),
+      ...posCodesPresent.map((code) => [code, posLabel(code)]),
     ].map(([value, label]) => ({
       value,
       element: h(
@@ -1464,7 +1455,7 @@ export function linesPage({
         {
           type: 'button',
           class: `chip-toggle lc-pos-btn${value !== 'all' ? ` lc-pos-btn-${posClassKey(value)}` : ''}`,
-          title: value === 'all' ? 'All parts of speech' : posLabel(value),
+          ...(value === 'all' ? { title: 'All parts of speech' } : {}),
           onclick: () => {
             stopLinesPlayback();
             posFilter = value;
