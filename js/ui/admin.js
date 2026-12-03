@@ -11,6 +11,11 @@ import {
   getHiddenVoices,
   saveHiddenVoices,
   DEFAULT_VOICE_PRIORITY,
+  getSettings,
+  saveSettings,
+  practiceBatchOf,
+  PRACTICE_BATCH_CHOICES,
+  PRACTICE_GAP_CHOICES,
 } from '../storage/settings.js';
 import { canSpeak, matchesEntry, speak, usesDeviceSpeech, voiceCandidates, voiceChain } from './speech-out.js';
 import { uiIcon } from './icons.js';
@@ -33,7 +38,7 @@ const SECTIONS = [
 let activeSection = 'sounds';
 
 export async function renderAdmin(root) {
-  const body = activeSection === 'sounds' ? soundsSection() : activeSection === 'reminders' ? remindersSection() : progressSection();
+  const body = activeSection === 'sounds' ? soundsSection() : activeSection === 'reminders' ? remindersSection(root) : progressSection();
 
   root.replaceChildren(
     h(
@@ -65,8 +70,8 @@ export async function renderAdmin(root) {
   );
 }
 
-/** Reminders: permission, a test notification now, and a test of the later alarm. */
-function remindersSection() {
+/** Reminders: how big each practice round is, then permission and the test alarms. */
+function remindersSection(root) {
   const onPhone = isAndroidShell();
   const supported = notificationsSupported();
   const permission = onPhone ? 'phone' : supported ? Notification.permission : 'unsupported';
@@ -85,6 +90,7 @@ function remindersSection() {
   return h(
     'div',
     { class: 'settings-section' },
+    practiceRoundsCard(root),
     h(
       'section',
       { class: 'card admin-card' },
@@ -165,6 +171,55 @@ function remindersSection() {
           'Update next reminder',
         ),
       ),
+    ),
+  );
+}
+
+/** How many questions come back at once, and the break after that round is finished. */
+function practiceRoundsCard(root) {
+  const batch = practiceBatchOf();
+  const choose = (changes) => {
+    saveSettings({ ...getSettings(), ...changes });
+    refreshPracticeReminder().catch(() => {});
+    renderAdmin(root);
+  };
+  const chips = (choices, current, onPick, labelOf) =>
+    h(
+      'div',
+      { class: 'chips', role: 'group' },
+      choices.map((value) =>
+        h(
+          'button',
+          {
+            type: 'button',
+            class: value === current ? 'chip-toggle active' : 'chip-toggle',
+            'aria-pressed': value === current ? 'true' : 'false',
+            onclick: () => {
+              if (value !== current) onPick(value);
+            },
+          },
+          labelOf(value),
+        ),
+      ),
+    );
+
+  return h(
+    'section',
+    { class: 'card admin-card' },
+    h('h3', {}, 'Practice rounds'),
+    h(
+      'p',
+      { class: 'muted small' },
+      'When a lot of questions are ready, they come back in rounds. A smaller pile comes all at once. The next round waits until you finish this one.',
+    ),
+    h('strong', {}, 'Questions in a round'),
+    chips(PRACTICE_BATCH_CHOICES, batch.batchSize, (practiceBatch) => choose({ practiceBatch }), (n) => fa(n)),
+    h('strong', {}, 'Break after a round'),
+    chips(
+      PRACTICE_GAP_CHOICES,
+      batch.gapHours,
+      (practiceGapHours) => choose({ practiceGapHours }),
+      (n) => `${fa(n)} ${n === 1 ? 'hour' : 'hours'}`,
     ),
   );
 }

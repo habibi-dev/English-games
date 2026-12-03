@@ -3,10 +3,9 @@
 // Home (today's goal and the last seven days), Activity (calendar and play time), Results (by topic and type),
 // Questions (the question bank) and Review (answers to look at again).
 
-import { listQuestions } from '../bank/repository.js';
+import { loadReportData, consumeReportsStale } from '../progress/report-data.js';
 import { CATEGORIES, topicLabel } from '../bank/schema.js';
 import { bankSummary, performanceSummary, reviewList } from '../progress/report.js';
-import { loadAttempts } from '../progress/tracker.js';
 import {
   loadSessions,
   msByDay,
@@ -137,6 +136,22 @@ function rateHead(title, sub, row) {
     ),
     h('span', { class: 'perf-bar', 'aria-hidden': 'true' }, h('span', { class: `perf-fill ${tone}`, style: `width: ${pct}%` })),
   ];
+}
+
+/** Instant shell while data loads (first open or no keep-alive snapshot). */
+function reportsShell(onSelect = () => {}) {
+  return h(
+    'section',
+    { class: 'reports' },
+    h(
+      'header',
+      { class: 'reports-head' },
+      h('h2', {}, 'Reports'),
+      h('p', { class: 'muted small' }, 'Your progress and the question bank status'),
+    ),
+    tabBar(0, onSelect),
+    h('p', { class: 'loading' }, 'Loading…'),
+  );
 }
 
 /** The tab bar. The review tab also shows how many questions are waiting. */
@@ -620,7 +635,14 @@ function reviewView(review, cards, startReview) {
 
 export async function renderReports(root) {
   const generation = ++renderGeneration;
-  const [questions, attempts] = await Promise.all([listQuestions(), loadAttempts()]);
+  const hadReports = Boolean(root.querySelector('.reports'));
+  if (!hadReports) {
+    root.replaceChildren(reportsShell());
+    scrollToTop();
+  } else if (!consumeReportsStale()) {
+    return;
+  }
+  const [questions, attempts] = await loadReportData();
   if (generation !== renderGeneration) return;
   const now = Date.now();
   const sessions = loadSessions();

@@ -18,11 +18,12 @@ import {
 } from './lesson-content.js';
 import { lessonMaterial, buildWordStudyIndex, wordRows } from '../bank/lesson-vocabulary.js';
 import { recordOutcome, loadAttempts } from '../progress/tracker.js';
+import { setReportDataCache } from '../progress/report-data.js';
 import { playerProfile, levelFor, starsFor, levelStartXp, resultTier } from '../progress/player.js';
 import { doneIds, progressOf } from '../progress/lesson-progress.js';
 import { reachedShare } from '../progress/lesson-unlock.js';
-import { scheduleOf, isDue, missionQuestions, nextDueAt } from '../progress/spaced-repetition.js';
-import { getSettings, saveSettings, getSoundSettings } from '../storage/settings.js';
+import { scheduleOf, isDue, missionQuestions, nextDueAt, morePracticeLater } from '../progress/spaced-repetition.js';
+import { getSettings, saveSettings, getSoundSettings, practiceBatchOf } from '../storage/settings.js';
 import { h, toast, fa, ltr, badge, percent, keepFocus, confirmDialog, scrollToTop } from './dom.js';
 import { uiIcon } from './icons.js';
 import { mascot } from './mascot.js';
@@ -355,9 +356,14 @@ export async function renderPlay(root) {
   if (reviewLoadPromise) await reviewLoadPromise;
   // A second route while a review is loading must not reopen the book picker from an old history step.
   else if (!gameInProgress) {
-    const restore = hasReviewIntent() ? null : (history.state?.setup ?? null);
-    clearReviewHandoff();
-    await showSetup(root, restore);
+    const keptSetup = root.querySelector('.card.setup');
+    if (keptSetup) {
+      // Restored from the in-memory keep-alive when switching Home ↔ Reports.
+    } else {
+      const restore = hasReviewIntent() ? null : (history.state?.setup ?? null);
+      clearReviewHandoff();
+      await showSetup(root, restore);
+    }
   }
   return () => {
     playShowing = false;
@@ -528,10 +534,11 @@ function stepTitle(text) {
 async function startReview(root, ids) {
   root.replaceChildren(h('p', { class: 'loading' }, 'Getting ready…'));
   const [questions, lessons, attempts] = await Promise.all([listQuestions(), listLessons(), loadAttempts()]);
+  setReportDataCache(questions, attempts);
   const byId = new Map(questions.map((q) => [q.id, q]));
   const saved = getSettings();
   const voiceOnly = saved.answerInput === 'voice';
-  const reviewSchedule = scheduleOf(attempts);
+  const reviewSchedule = scheduleOf(attempts, Date.now(), practiceBatchOf());
   const pool = shuffle(
     ids
       .map((id) => byId.get(id))
@@ -572,11 +579,20 @@ async function showSetup(root, restore = null) {
   root.replaceChildren(h('p', { class: 'loading' }, 'Getting ready…'));
 
   const [questions, lessons, attempts] = await Promise.all([listQuestions(), listLessons(), loadAttempts()]);
+  setReportDataCache(questions, attempts);
   const profile = playerProfile(attempts);
   // A question answered correctly is done until its interval expires, then it is due again (see spaced-repetition.js).
   const now = Date.now();
-  const schedule = scheduleOf(attempts);
-  const done = doneIds(questions, attempts, now);
+  // Rebuilt as time passes, so a finished round stays closed until its break is over.
+  let schedule = scheduleOf(attempts, now, practiceBatchOf());
+  let done = doneIds(questions, attempts, now, practiceBatchOf());
+  let clock = now;
+  function syncProgress(at = Date.now()) {
+    clock = at;
+    const batch = practiceBatchOf();
+    schedule = scheduleOf(attempts, clock, batch);
+    done = doneIds(questions, attempts, clock, batch);
+  }
   const progressOfLessons = (keys) =>
     progressOf(
       questions.filter((q) => keys.includes(lessonKey(q.book, q.lesson))),
@@ -625,12 +641,14 @@ async function showSetup(root, restore = null) {
 
   // Questions the mission can offer now: the selected ones that are due.
   // The clock is read again here, so a reminder that arrives while this screen is open is not stuck on the old time.
-  function available() {
-    return selectedQuestions().filter((q) => isDue(schedule, q.id, Date.now()));
+  function available(at = Date.now()) {
+    syncProgress(at);
+    return selectedQuestions().filter((q) => isDue(schedule, q.id, at));
   }
 
   function refresh() {
     saveSettings({
+      ...getSettings(),
       book: state.book,
       unit: state.unit,
       lessons: state.lessons,
@@ -642,11 +660,15 @@ async function showSetup(root, restore = null) {
       count: state.count[0],
     });
     if (!info) return;
-    const count = available().length;
-    if (count) {
+    const count = available(Date.now()).length;
+    const batch = practiceBatchOf();
+    if (count && morePracticeLater(selectedQuestions(), schedule, clock)) {
+      const wait = `${fa(batch.gapHours)} ${batch.gapHours === 1 ? 'hour' : 'hours'}`;
+      info.textContent = `${plural(count, 'question')} due now. More come back after ${wait}.`;
+    } else if (count) {
       info.textContent = `${plural(count, 'question')} due for this mission`;
     } else {
-      const next = nextDueAt(selectedQuestions(), schedule, Date.now());
+      const next = nextDueAt(selectedQuestions(), schedule, clock);
       info.textContent = next
         ? `Nothing is due yet. The next question is due ${dueText(next)}.`
         : 'No questions match these settings.';
@@ -659,7 +681,7 @@ async function showSetup(root, restore = null) {
     // Read the attempts again: a game that just ended may have changed the schedule.
     const fresh = await loadAttempts();
     const freshNow = Date.now();
-    const freshSchedule = scheduleOf(fresh);
+    const freshSchedule = scheduleOf(fresh, freshNow, practiceBatchOf());
     const chosen = missionQuestions(selectedQuestions(), freshSchedule, freshNow, {
       count: state.count[0],
     });
@@ -707,6 +729,7 @@ async function showSetup(root, restore = null) {
   // name is series, book, unit, lesson or settings; the entry's depth counts the steps before it in this visit.
   // Back always goes to the parent screen (not an earlier sibling visit on the browser stack).
   function show(step) {
+    syncProgress();
     // A story or play-all list stops when the learner goes to another step.
     stopStoryReading();
     stopLinesPlayback();
@@ -1067,7 +1090,7 @@ async function showSetup(root, restore = null) {
       for (const question of chosenQuestions) {
         if (question.category !== 'dictation') continue;
         const entry = schedule.get(question.id);
-        if (entry?.phase === 'review' && !isDue(schedule, question.id, now)) {
+        if (entry?.phase === 'review' && !isDue(schedule, question.id, clock)) {
           familiar.add(String(question.expected_answer).toLowerCase());
         }
       }

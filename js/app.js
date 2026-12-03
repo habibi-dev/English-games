@@ -51,14 +51,31 @@ const views = {
 const root = document.getElementById('app');
 let cleanup = null;
 let routeToken = 0;
+// Keep the last Play and Reports trees in memory so switching tabs can show them right away (listeners stay live).
+let currentView = 'play';
+const keptDom = { play: null, reports: null };
 
 async function route() {
   const token = ++routeToken;
   cleanup?.();
   cleanup = null;
 
+  const detached = root.firstElementChild;
+  if (detached && (currentView === 'play' || currentView === 'reports')) {
+    keptDom[currentView] = detached;
+  }
+  root.replaceChildren();
+
   const [name = 'play', ...rest] = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
   const viewName = views[name] ? name : 'play';
+
+  if (keptDom[viewName]) {
+    root.replaceChildren(keptDom[viewName]);
+    keptDom[viewName] = null;
+    scrollToTop();
+  }
+
+  currentView = viewName;
 
   document.querySelectorAll('[data-nav]').forEach((link) => {
     link.classList.toggle('active', link.dataset.nav === viewName);

@@ -63,6 +63,31 @@ test('a night practice time is reminded in the morning', () => {
   assert.equal(morning.getHours(), 8);
 });
 
+test('after a round is finished, the reminder is the next round', () => {
+  const graduatedAt = new Date(2026, 5, 1, 15, 0, 0, 0).getTime();
+  const now = new Date(2026, 5, 3, 15, 0, 0, 0).getTime();
+  const gapMs = 3 * 60 * MIN;
+  const round = { batchSize: 2, gapMs };
+  const questions = [];
+  const attempts = [];
+  for (let i = 0; i < 4; i++) {
+    const id = `q${i}`;
+    questions.push(q(id));
+    attempts.push(
+      ok(id, graduatedAt - 4 * 60 * MIN - 10 * MIN),
+      ok(id, graduatedAt - 4 * 60 * MIN),
+      ok(id, graduatedAt),
+    );
+  }
+  const before = scheduleOf(attempts, now, round);
+  assert.equal(reminderAt(questions, before, now), null);
+  const first = questions.filter((item) => before.get(item.id) && now >= before.get(item.id).due).map((item) => item.id);
+  const finishedAt = now - 1000;
+  const answered = [...attempts, ...first.map((id) => ok(id, finishedAt))];
+  const when = reminderAt(questions, scheduleOf(answered, now, round), now);
+  assert.equal(when, finishedAt + gapMs);
+});
+
 test('a short review and a disabled question do not set a reminder', () => {
   const now = 1_000_000;
   const schedule = scheduleOf([ok('a', now)]);

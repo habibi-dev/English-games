@@ -20,6 +20,26 @@ export function saveSettings(settings) {
   }
 }
 
+// Practice rounds: how many questions come back at once, and the break after that round is finished.
+// A smaller waiting list comes all at once. 50 is the most one round may ask for.
+export const PRACTICE_BATCH_CHOICES = Object.freeze([10, 20, 30, 50]);
+export const PRACTICE_GAP_CHOICES = Object.freeze([1, 2, 3, 4, 6]);
+export const DEFAULT_PRACTICE_BATCH = 50;
+export const DEFAULT_PRACTICE_GAP_HOURS = 3;
+
+/** The saved round size and break, or the defaults when nothing valid is stored. */
+export function practiceBatchFrom(settings = {}) {
+  const size = Number(settings?.practiceBatch);
+  const gap = Number(settings?.practiceGapHours);
+  const batchSize = PRACTICE_BATCH_CHOICES.includes(size) ? size : DEFAULT_PRACTICE_BATCH;
+  const gapHours = PRACTICE_GAP_CHOICES.includes(gap) ? gap : DEFAULT_PRACTICE_GAP_HOURS;
+  return { batchSize, gapHours, gapMs: gapHours * 60 * 60 * 1000 };
+}
+
+export function practiceBatchOf(settings = getSettings()) {
+  return practiceBatchFrom(settings);
+}
+
 // Sound effects (win and lose sounds) and the spoken English after an answer. Small preferences, so they live in
 // localStorage like the play settings. Missing values fall back to the defaults: sounds are on, at a moderate volume.
 const SOUNDS_KEY = 'grammar-quest.sounds.v1';

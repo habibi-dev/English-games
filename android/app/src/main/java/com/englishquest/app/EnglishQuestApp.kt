@@ -30,5 +30,15 @@ class EnglishQuestApp : Application() {
             vibrationPattern = longArrayOf(0, 120, 80, 120)
         }
         manager.createNotificationChannel(channel)
+        val comeback = NotificationChannel(
+            ComebackScheduler.CHANNEL_ID,
+            getString(R.string.comeback_channel),
+            NotificationManager.IMPORTANCE_DEFAULT,
+        ).apply {
+            description = getString(R.string.comeback_body_default)
+            enableVibration(true)
+            vibrationPattern = longArrayOf(0, 80, 60, 80)
+        }
+        manager.createNotificationChannel(comeback)
     }
 }

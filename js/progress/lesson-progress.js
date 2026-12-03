@@ -9,8 +9,8 @@ import { scheduleOf, isDue } from './spaced-repetition.js';
  * Ids of the questions that are done for now: answered, and not due yet.
  * A wrong answer leaves a question due at once, so it is not done.
  */
-export function doneIds(questions, attempts, now = Date.now()) {
-  const schedule = scheduleOf(attempts);
+export function doneIds(questions, attempts, now = Date.now(), batch = null) {
+  const schedule = scheduleOf(attempts, now, batch);
   return new Set(questions.filter((q) => schedule.has(q.id) && !isDue(schedule, q.id, now)).map((q) => q.id));
 }
 

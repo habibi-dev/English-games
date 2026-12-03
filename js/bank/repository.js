@@ -5,6 +5,7 @@
 import { flattenLesson, indexLessons, CONTENT_INDEX_URL, contentUrl } from './content.js';
 import { lessonKey } from './schema.js';
 import * as db from '../storage/db.js';
+import { invalidateReportDataCache, markReportsStale } from '../progress/report-data.js';
 
 export const listQuestions = () => db.getAllQuestions();
 export const getQuestion = (id) => db.getQuestion(id);
@@ -104,6 +105,11 @@ export async function syncContent({ force = false } = {}) {
       await db.deleteQuestion(question.id);
     }
     await db.deleteLessonMeta(key);
+  }
+
+  if (loaded.length > 0) {
+    invalidateReportDataCache({ questions: true, attempts: false });
+    markReportsStale();
   }
 
   return { loaded, errors };

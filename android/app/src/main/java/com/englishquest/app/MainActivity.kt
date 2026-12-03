@@ -366,6 +366,12 @@ class MainActivity : ComponentActivity() {
     override fun onResume() {
         super.onResume()
         appUpdate.resumeInstall()
+        ComebackScheduler.cancel(this)
+    }
+
+    override fun onStop() {
+        ComebackScheduler.schedule(this, System.currentTimeMillis() + ComebackScheduler.INACTIVE_MS)
+        super.onStop()
     }
 
     override fun onSaveInstanceState(outState: Bundle) {

@@ -45,7 +45,7 @@ export function reminderAt(questions, schedule, now = Date.now()) {
     const entry = schedule.get(question.id);
     if (isShortReview(entry)) continue;
     const time = dueAt(entry);
-    if (!(time > now)) continue;
+    if (!Number.isFinite(time) || !(time > now)) continue;
     if (soonest === null || time < soonest) soonest = time;
   }
   if (soonest === null) return null;

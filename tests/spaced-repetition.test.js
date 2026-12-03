@@ -1,12 +1,21 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { scheduleOf, isDue, nextDueAt, missionQuestions, INTERVAL_DAYS, MAX_BOX } from '../js/progress/spaced-repetition.js';
+import { scheduleOf, isDue, nextDueAt, missionQuestions, dueAt, INTERVAL_DAYS, MAX_BOX } from '../js/progress/spaced-repetition.js';
+import { practiceBatchFrom } from '../js/storage/settings.js';
 
 const MIN = 60 * 1000;
 const DAY = 24 * 60 * 60 * 1000;
 const q = (id, category = 'quick_translation') => ({ id, enabled: true, category });
 const ok = (questionId, at) => ({ questionId, correct: true, at });
 const bad = (questionId, at) => ({ questionId, correct: false, at });
+
+test('a practice round uses 50 questions and a 3 hour break unless Settings say otherwise', () => {
+  assert.deepEqual(practiceBatchFrom({}), { batchSize: 50, gapHours: 3, gapMs: 3 * 60 * 60 * 1000 });
+  assert.equal(practiceBatchFrom({ practiceBatch: 20, practiceGapHours: 1 }).batchSize, 20);
+  assert.equal(practiceBatchFrom({ practiceBatch: 20, practiceGapHours: 1 }).gapHours, 1);
+  assert.equal(practiceBatchFrom({ practiceBatch: 15, practiceGapHours: 5 }).batchSize, 50);
+  assert.equal(practiceBatchFrom({ practiceBatch: 15, practiceGapHours: 5 }).gapHours, 3);
+});
 
 test('a new question is due at once', () => {
   assert.equal(isDue(scheduleOf([]), 'a', 0), true);
@@ -118,4 +127,96 @@ test('a mission with count=Infinity takes every due question', () => {
   const schedule = scheduleOf([ok('a', 0)]);
   const picked = missionQuestions(questions, schedule, 0).map((x) => x.id).sort();
   assert.deepEqual(picked, ['b', 'c']);
+});
+
+const HOUR = 60 * MIN;
+const ROUND = { batchSize: 5, gapMs: 3 * HOUR };
+
+/** Three correct answers, the last one at `at`, so the question is on the 1-day step. */
+function graduated(id, at) {
+  return [ok(id, at - 4 * HOUR - 10 * MIN), ok(id, at - 4 * HOUR), ok(id, at)];
+}
+
+function idsOf(count) {
+  return Array.from({ length: count }, (_, i) => `q${String(i).padStart(3, '0')}`);
+}
+
+test('one question keeps its day-ladder time when practice rounds are on', () => {
+  const graduatedAt = new Date(2026, 5, 1, 15, 0, 0, 0).getTime();
+  const now = new Date(2026, 5, 3, 15, 0, 0, 0).getTime();
+  const schedule = scheduleOf(graduated('a', graduatedAt), now, ROUND);
+  assert.equal(dueAt(schedule.get('a')), graduatedAt + DAY);
+  assert.equal(isDue(schedule, 'a', now), true);
+});
+
+test('a large review comes back one round at a time, not the whole pile', () => {
+  const graduatedAt = new Date(2026, 5, 1, 15, 0, 0, 0).getTime();
+  const now = new Date(2026, 5, 20, 9, 0, 0, 0).getTime();
+  const ids = idsOf(ROUND.batchSize + 4);
+  const schedule = scheduleOf(ids.flatMap((id) => graduated(id, graduatedAt)), now, ROUND);
+  assert.equal(ids.filter((id) => isDue(schedule, id, now)).length, ROUND.batchSize);
+  const held = ids.filter((id) => !isDue(schedule, id, now));
+  assert.equal(held.length, 4);
+  assert.equal(nextDueAt(held.map((id) => ({ id })), schedule, now), null);
+});
+
+test('a pile smaller than the round comes all at once', () => {
+  const graduatedAt = new Date(2026, 5, 1, 15, 0, 0, 0).getTime();
+  const now = new Date(2026, 5, 3, 15, 0, 0, 0).getTime();
+  const ids = idsOf(ROUND.batchSize - 2);
+  const schedule = scheduleOf(ids.flatMap((id) => graduated(id, graduatedAt)), now, ROUND);
+  assert.equal(ids.filter((id) => isDue(schedule, id, now)).length, ids.length);
+});
+
+test('finishing a round holds the next one until the break is over', () => {
+  const graduatedAt = new Date(2026, 5, 1, 15, 0, 0, 0).getTime();
+  const now = new Date(2026, 5, 3, 15, 0, 0, 0).getTime();
+  const ids = idsOf(ROUND.batchSize + 4);
+  const attempts = ids.flatMap((id) => graduated(id, graduatedAt));
+  const before = scheduleOf(attempts, now, ROUND);
+  const first = ids.filter((id) => isDue(before, id, now));
+  assert.equal(first.length, ROUND.batchSize);
+  const finishedAt = now - 1000;
+  const answered = [...attempts, ...first.map((id) => ok(id, finishedAt))];
+  const during = scheduleOf(answered, now, ROUND);
+  assert.equal(ids.filter((id) => isDue(during, id, now)).length, 0);
+  const opens = finishedAt + ROUND.gapMs;
+  assert.equal(ids.filter((id) => isDue(scheduleOf(answered, opens - 1, ROUND), id, opens - 1)).length, 0);
+  const next = scheduleOf(answered, opens, ROUND);
+  const dueNext = ids.filter((id) => isDue(next, id, opens));
+  assert.deepEqual(dueNext, ids.filter((id) => !first.includes(id)));
+});
+
+test('a half-finished round can be finished, and it expires after the break', () => {
+  const graduatedAt = new Date(2026, 5, 1, 15, 0, 0, 0).getTime();
+  const now = new Date(2026, 5, 3, 15, 0, 0, 0).getTime();
+  const ids = idsOf(ROUND.batchSize + 5);
+  const attempts = ids.flatMap((id) => graduated(id, graduatedAt));
+  const started = scheduleOf(attempts, now, ROUND);
+  const some = ids.filter((id) => isDue(started, id, now)).slice(0, 3);
+  const answered = [...attempts, ...some.map((id) => ok(id, now - 1000))];
+  const soon = scheduleOf(answered, now, ROUND);
+  assert.equal(ids.filter((id) => isDue(soon, id, now)).length, ROUND.batchSize - some.length);
+  const later = now - 1000 + ROUND.gapMs;
+  const fresh = scheduleOf(answered, later, ROUND);
+  assert.equal(ids.filter((id) => isDue(fresh, id, later)).length, ROUND.batchSize);
+});
+
+test('the 10-minute step is not limited by the practice round', () => {
+  const at = new Date(2026, 5, 2, 10, 0, 0, 0).getTime();
+  const ids = idsOf(ROUND.batchSize + 4);
+  const schedule = scheduleOf(ids.map((id) => ok(id, at)), at + 10 * MIN, ROUND);
+  assert.equal(ids.filter((id) => isDue(schedule, id, at + 10 * MIN)).length, ids.length);
+});
+
+test('the 4-hour step is one round when a sitting was long', () => {
+  const first = new Date(2026, 5, 2, 10, 0, 0, 0).getTime();
+  const second = first + 10 * MIN;
+  const due = second + 4 * HOUR;
+  const ids = idsOf(ROUND.batchSize + 3);
+  const attempts = ids.flatMap((id) => [ok(id, first), ok(id, second)]);
+  const early = scheduleOf(attempts, due - 1, ROUND);
+  assert.equal(ids.filter((id) => isDue(early, id, due - 1)).length, 0);
+  const ready = scheduleOf(attempts, due, ROUND);
+  assert.equal(ids.filter((id) => isDue(ready, id, due)).length, ROUND.batchSize);
 });

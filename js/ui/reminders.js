@@ -5,6 +5,7 @@ import { h, toast } from './dom.js';
 import { listQuestions } from '../bank/repository.js';
 import { loadAttempts } from '../progress/tracker.js';
 import { scheduleOf } from '../progress/spaced-repetition.js';
+import { practiceBatchOf } from '../storage/settings.js';
 import { reminderAt } from '../progress/practice-reminder.js';
 import { isAndroidShell, scheduleNativeReminder } from './native-reminder.js';
 
@@ -65,7 +66,8 @@ export async function applyReminder(when) {
 export async function refreshPracticeReminder() {
   const [questions, attempts] = await Promise.all([listQuestions(), loadAttempts()]);
   if (!questions.length) return false;
-  const when = reminderAt(questions, scheduleOf(attempts), Date.now());
+  const now = Date.now();
+  const when = reminderAt(questions, scheduleOf(attempts, now, practiceBatchOf()), now);
   if (isAndroidShell()) {
     scheduleNativeReminder(when);
     return true;

@@ -6,10 +6,11 @@ import * as db from '../storage/db.js';
 import { clearActivity } from './activity.js';
 import { newAttempts } from './backup.js';
 import { clearUnlockedLessons } from '../storage/lesson-unlocks.js';
+import { invalidateReportDataCache, markReportsStale, pushAttemptCache } from './report-data.js';
 
 export async function recordOutcome(outcome) {
   const q = outcome.question;
-  return db.addAttempt({
+  const row = {
     questionId: q.id,
     topic: q.topic,
     category: q.category,
@@ -24,7 +25,11 @@ export async function recordOutcome(outcome) {
     points: outcome.points,
     elapsedMs: outcome.elapsedMs,
     at: Date.now(),
-  });
+  };
+  const id = await db.addAttempt(row);
+  const attempt = { ...row, id };
+  pushAttemptCache(attempt);
+  return attempt;
 }
 
 export const loadAttempts = () => db.getAllAttempts();
@@ -33,11 +38,17 @@ export const loadAttempts = () => db.getAllAttempts();
 export async function importAttempts(incoming) {
   const fresh = newAttempts(await loadAttempts(), incoming);
   if (fresh.length) await db.addAttempts(fresh);
+  if (fresh.length) {
+    invalidateReportDataCache({ questions: false, attempts: true });
+    markReportsStale();
+  }
   return { added: fresh.length, skipped: incoming.length - fresh.length };
 }
 // Clears every answer and the activity time, so the reports start again from nothing.
 export async function resetProgress() {
   clearActivity();
   clearUnlockedLessons();
+  invalidateReportDataCache({ questions: false, attempts: true });
+  markReportsStale();
   return db.clearAttempts();
 }

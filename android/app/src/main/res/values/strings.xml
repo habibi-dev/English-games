@@ -4,4 +4,14 @@
     <string name="reminder_channel">Practice</string>
     <string name="reminder_title">Practice is ready</string>
     <string name="reminder_body">A few questions are waiting.</string>
+    <string name="comeback_channel">Come back</string>
+    <string name="comeback_title">We miss you!</string>
+    <string name="comeback_body_default">Open English Quest and pick up where you left off.</string>
+    <string-array name="comeback_bodies">
+        <item>Two minutes of English today beats a long break. Start one mission.</item>
+        <item>Your progress is still here. Open the app and keep going.</item>
+        <item>Small steps add up. Come back for a quick mission.</item>
+        <item>You learned a lot already. One more mission keeps it fresh.</item>
+        <item>Ready when you are. Tap to open English Quest.</item>
+    </string-array>
 </resources>
