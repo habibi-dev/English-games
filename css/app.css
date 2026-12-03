@@ -3007,6 +3007,36 @@ textarea {
   position: absolute;
   top: 10px;
   inset-inline-end: 10px;
+  z-index: 1;
+}
+
+/* Finished lesson / unit: compact green check in the top-right corner. */
+.lesson-list .lesson-complete {
+  position: absolute;
+  top: 8px;
+  inset-inline-end: 8px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--ok-soft);
+  color: var(--ok);
+  box-shadow: 0 0 0 2px #fff;
+  pointer-events: none;
+}
+
+.lesson-list .lesson-complete .ui-icon {
+  width: 0.78em;
+  height: 0.78em;
+  font-size: 0.95rem;
+  vertical-align: 0;
+}
+
+.lesson-list .lesson-row.is-complete .lesson-title,
+.lesson-list .lesson-row:has(.lesson-tag) .lesson-title {
+  padding-inline-end: 30px;
 }
 
 .lesson-list .lesson-row:hover {

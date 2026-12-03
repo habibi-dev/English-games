@@ -818,7 +818,8 @@ async function showSetup(root, restore = null) {
         return lessonRow({
           title: unit.title,
           subtitle: plural(keys.length, 'lesson'),
-          tag: progress.complete ? 'Completed' : keys.includes(lastKey) ? 'Last practised' : null,
+          complete: progress.complete,
+          tag: !progress.complete && keys.includes(lastKey) ? 'Last practised' : null,
           progress,
           onclick: () => go({ name: 'lesson', book: state.book, unit: unit.key }),
         });
@@ -874,7 +875,8 @@ async function showSetup(root, restore = null) {
             wordCount ? plural(wordCount, 'word') : null,
             plural(lesson.count, 'question'),
           ].filter(Boolean),
-          tag: progress.complete ? 'Completed' : lesson.key === lastKey ? 'Last practised' : null,
+          complete: progress.complete,
+          tag: !progress.complete && lesson.key === lastKey ? 'Last practised' : null,
           progress,
           onclick: () => go({ name: 'hub', book: state.book, unit: unit.key, lessons: [lesson.key] }),
         });
@@ -1371,15 +1373,17 @@ function categoryChip(label, progress, iconName) {
 
 /**
  * One tile of the lesson grid: the title, a subtitle or compact meta chips, an optional tag and the progress.
+ * A finished lesson or unit shows a green check in the top-right corner instead of a "Completed" label.
  * Tapping it chooses it.
  */
-function lessonRow({ title, subtitle = '', meta = null, dashed = false, tag = null, progress = null, onclick }) {
+function lessonRow({ title, subtitle = '', meta = null, dashed = false, tag = null, complete = false, progress = null, onclick }) {
   return h(
     'button',
     {
       type: 'button',
-      class: `lesson-row${dashed ? ' all-row' : ''}`,
+      class: `lesson-row${dashed ? ' all-row' : ''}${complete ? ' is-complete' : ''}`,
       onclick,
+      ...(complete ? { 'aria-label': `${title}, completed` } : {}),
     },
     h(
       'span',
@@ -1396,7 +1400,11 @@ function lessonRow({ title, subtitle = '', meta = null, dashed = false, tag = nu
           : null,
       progress ? progressLine(progress) : null,
     ),
-    tag ? h('span', { class: 'lesson-tag' }, tag) : null,
+    complete
+      ? h('span', { class: 'lesson-complete', title: 'Completed', 'aria-hidden': 'true' }, uiIcon('check'))
+      : tag
+        ? h('span', { class: 'lesson-tag' }, tag)
+        : null,
   );
 }
 
