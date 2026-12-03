@@ -54,6 +54,7 @@ class MainActivity : Activity() {
     private var safeBottom = 0
     private var safeLeft = 0
     private var safeRight = 0
+    private var keyboardPx = 0
     private var openPractice = false
 
     @SuppressLint("SetJavaScriptEnabled")
@@ -185,8 +186,9 @@ class MainActivity : Activity() {
             safeLeft = maxOf(system.left, cutout.left)
             safeRight = maxOf(system.right, cutout.right)
             safeBottom = if (ime > 0) 0 else maxOf(system.bottom, cutout.bottom)
+            keyboardPx = ime
             gotInsets = true
-            view.setPadding(0, 0, 0, ime)
+            view.setPadding(0, 0, 0, 0)
             pushInsets()
             WindowInsetsCompat.CONSUMED
         }
@@ -211,11 +213,20 @@ class MainActivity : Activity() {
         val bottom = cssPx(safeBottom)
         val left = cssPx(safeLeft)
         val right = cssPx(safeRight)
+        val keyboard = cssPx(keyboardPx)
         val js = """
             document.documentElement.style.setProperty('--egq-safe-top','$top');
             document.documentElement.style.setProperty('--egq-safe-bottom','$bottom');
             document.documentElement.style.setProperty('--egq-safe-left','$left');
             document.documentElement.style.setProperty('--egq-safe-right','$right');
+            document.documentElement.style.setProperty('--egq-keyboard','$keyboard');
+            (function(){
+              var el = document.activeElement;
+              if (!el || !el.scrollIntoView) return;
+              var tag = (el.tagName || '').toLowerCase();
+              if (tag !== 'input' && tag !== 'textarea' && !el.isContentEditable) return;
+              setTimeout(function(){ el.scrollIntoView({block:'nearest', inline:'nearest'}); }, 50);
+            })();
         """.trimIndent()
         webView.evaluateJavascript(js) {
             if (gotInsets) insetsApplied = true

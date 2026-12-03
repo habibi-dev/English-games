@@ -8174,20 +8174,27 @@ html.egq-android {
   --egq-safe-bottom: env(safe-area-inset-bottom, 0px);
   --egq-safe-left: env(safe-area-inset-left, 0px);
   --egq-safe-right: env(safe-area-inset-right, 0px);
+  --egq-keyboard: 0px;
 }
 
 html.egq-android body {
-  padding-bottom: calc(96px + var(--egq-safe-bottom));
+  padding-bottom: calc(96px + var(--egq-safe-bottom) + var(--egq-keyboard));
   padding-left: var(--egq-safe-left);
   padding-right: var(--egq-safe-right);
 }
 
 html.egq-android body.lesson-step:not(.lines-playback-nav) {
-  padding-bottom: calc(24px + var(--egq-safe-bottom));
+  padding-bottom: calc(24px + var(--egq-safe-bottom) + var(--egq-keyboard));
 }
 
 html.egq-android body.lesson-step.lines-playback-nav {
-  padding-bottom: calc(96px + var(--egq-safe-bottom));
+  padding-bottom: calc(96px + var(--egq-safe-bottom) + var(--egq-keyboard));
+}
+
+html.egq-android input,
+html.egq-android textarea {
+  scroll-margin-top: calc(var(--egq-safe-top) + 88px);
+  scroll-margin-bottom: calc(var(--egq-keyboard) + 96px);
 }
 
 html.egq-android .topbar {
@@ -8199,7 +8206,7 @@ html.egq-android .play-actions,
 html.egq-android .lc-manual-bar {
   left: calc(10px + var(--egq-safe-left));
   right: calc(10px + var(--egq-safe-right));
-  bottom: calc(10px + var(--egq-safe-bottom));
+  bottom: calc(10px + var(--egq-safe-bottom) + var(--egq-keyboard));
 }
 
 html.egq-android .lc-sticky-bar,

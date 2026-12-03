@@ -26,6 +26,16 @@ export function keepAppFeel() {
     if ((event.ctrlKey || event.metaKey) && ['+', '-', '=', '0'].includes(event.key)) event.preventDefault();
   });
 
+  // In the Android app the keyboard covers the page. Keep the field being typed above it.
+  if (typeof window !== 'undefined' && window.EGQ_ANDROID) {
+    const liftField = () => {
+      const el = document.activeElement;
+      if (!el?.matches?.('input, textarea, [contenteditable="true"]')) return;
+      el.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    };
+    document.addEventListener('focusin', () => setTimeout(liftField, 80));
+  }
+
   // The browser's menu on a long press or right click, except in text fields (where copy and paste are useful).
   document.addEventListener('contextmenu', (event) => {
     if (!event.target.closest?.(EDITABLE)) event.preventDefault();
