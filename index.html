@@ -16,6 +16,7 @@
     (function () {
       var shell = new URLSearchParams(location.search).get('shell');
       if (shell === 'android') {
+        document.documentElement.classList.add('egq-android');
         window.EGQ_ANDROID = true;
         window.EGQ_CONTENT_BASE = 'https://raw.githubusercontent.com/habibi-dev/English-games/master/';
       }

@@ -8131,4 +8131,49 @@ body.lc-deck-session-active .lc-playbar.lc-playbar-docked {
   color: #78350f;
 }
 
+/* Android app only. The shell measures the status bar, the gesture bar and the camera cutout,
+   and writes them here. The website keeps env(safe-area-inset-*), which phones already fill in. */
+html.egq-android {
+  --egq-safe-top: env(safe-area-inset-top, 0px);
+  --egq-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --egq-safe-left: env(safe-area-inset-left, 0px);
+  --egq-safe-right: env(safe-area-inset-right, 0px);
+}
+
+html.egq-android body {
+  padding-bottom: calc(96px + var(--egq-safe-bottom));
+  padding-left: var(--egq-safe-left);
+  padding-right: var(--egq-safe-right);
+}
+
+html.egq-android body.lesson-step:not(.lines-playback-nav) {
+  padding-bottom: calc(24px + var(--egq-safe-bottom));
+}
+
+html.egq-android body.lesson-step.lines-playback-nav {
+  padding-bottom: calc(96px + var(--egq-safe-bottom));
+}
+
+html.egq-android .topbar {
+  padding-top: calc(14px + var(--egq-safe-top));
+}
+
+html.egq-android .bottom-nav,
+html.egq-android .play-actions,
+html.egq-android .lc-manual-bar {
+  left: calc(10px + var(--egq-safe-left));
+  right: calc(10px + var(--egq-safe-right));
+  bottom: calc(10px + var(--egq-safe-bottom));
+}
+
+html.egq-android .lc-sticky-bar,
+html.egq-android .lc-playbar {
+  top: calc(var(--egq-safe-top) + 76px);
+}
+
+html.egq-android body.lc-deck-session-active .lc-deck-session {
+  top: calc(var(--egq-safe-top) + 68px);
+  bottom: calc(var(--egq-safe-bottom) + 72px);
+}
+
 

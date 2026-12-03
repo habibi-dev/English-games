@@ -3,30 +3,52 @@ package com.englishquest.app
 import android.Manifest
 import android.annotation.SuppressLint
 import android.app.Activity
+import android.content.ActivityNotFoundException
+import android.content.Intent
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
+import android.graphics.Color
+import android.net.Uri
 import android.os.Build
 import android.os.Bundle
-import android.webkit.PermissionRequest
+import android.view.View
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
+import android.webkit.WebSettings
 import android.webkit.WebView
 import android.webkit.WebViewClient
+import android.webkit.PermissionRequest
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.webkit.WebViewAssetLoader
+import java.util.Locale
 
 /**
  * Standalone shell. The pages, scripts and styles are inside the app.
  * Lesson JSON is loaded by the page from GitHub.
+ * The window behaves like a normal Android app: its own splash, no browser
+ * chrome, and the page draws under the status bar and the gesture bar.
  */
 class MainActivity : Activity() {
     private lateinit var webView: WebView
     private lateinit var speaker: NativeSpeaker
+    private var pageLoaded = false
+    private var gotInsets = false
+    private var insetsApplied = false
+    private var safeTop = 0
+    private var safeBottom = 0
+    private var safeLeft = 0
+    private var safeRight = 0
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
+        val splash = installSplashScreen()
+        splash.setKeepOnScreenCondition { !pageLoaded || !insetsApplied }
         super.onCreate(savedInstanceState)
         if ((applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0) {
             WebView.setWebContentsDebuggingEnabled(true)
@@ -39,12 +61,44 @@ class MainActivity : Activity() {
 
         webView = WebView(this)
         setContentView(webView)
-        window.statusBarColor = 0xFF2563EB.toInt()
-        window.navigationBarColor = 0xFF2563EB.toInt()
+        WindowCompat.setDecorFitsSystemWindows(window, false)
+        window.statusBarColor = Color.TRANSPARENT
+        window.navigationBarColor = Color.TRANSPARENT
+        if (Build.VERSION.SDK_INT >= 29) {
+            window.isStatusBarContrastEnforced = false
+            window.isNavigationBarContrastEnforced = false
+        }
+        val bars = WindowCompat.getInsetsController(window, webView)
+        bars.isAppearanceLightStatusBars = false
+        bars.isAppearanceLightNavigationBars = true
 
-        webView.settings.javaScriptEnabled = true
-        webView.settings.domStorageEnabled = true
-        webView.settings.mediaPlaybackRequiresUserGesture = false
+        webView.setBackgroundColor(0xFFF4F6FB.toInt())
+        webView.overScrollMode = View.OVER_SCROLL_NEVER
+        webView.isVerticalScrollBarEnabled = false
+        webView.isHorizontalScrollBarEnabled = false
+        webView.importantForAutofill = View.IMPORTANT_FOR_AUTOFILL_NO
+        webView.isFocusable = true
+        webView.isFocusableInTouchMode = true
+
+        with(webView.settings) {
+            javaScriptEnabled = true
+            domStorageEnabled = true
+            mediaPlaybackRequiresUserGesture = false
+            setSupportZoom(false)
+            builtInZoomControls = false
+            displayZoomControls = false
+            javaScriptCanOpenWindowsAutomatically = false
+            setSupportMultipleWindows(false)
+            allowFileAccess = false
+            allowContentAccess = false
+            if (Build.VERSION.SDK_INT >= 33) {
+                isAlgorithmicDarkeningAllowed = false
+            } else if (Build.VERSION.SDK_INT >= 29) {
+                @Suppress("DEPRECATION")
+                forceDark = WebSettings.FORCE_DARK_OFF
+            }
+        }
+
         speaker = NativeSpeaker(this, webView)
         speaker.start()
         webView.addJavascriptInterface(AndroidBridge(this, speaker), "EnglishQuestNative")
@@ -68,11 +122,85 @@ class MainActivity : Activity() {
             override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? {
                 return assetLoader.shouldInterceptRequest(request.url)
             }
+
+            override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
+                if (!request.isForMainFrame) return false
+                val uri = request.url ?: return false
+                if (uri.scheme == "https" && uri.host == "appassets.androidplatform.net") return false
+                if (uri.scheme == "about" || uri.scheme == "data" || uri.scheme == "blob") return false
+                openOutside(uri)
+                return true
+            }
+
+            override fun onPageFinished(view: WebView?, url: String?) {
+                pageLoaded = true
+                pushInsets()
+            }
         }
+        ViewCompat.setOnApplyWindowInsetsListener(webView) { view, insets ->
+            val system = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            val cutout = insets.getInsets(WindowInsetsCompat.Type.displayCutout())
+            val ime = insets.getInsets(WindowInsetsCompat.Type.ime()).bottom
+            safeTop = maxOf(system.top, cutout.top)
+            safeLeft = maxOf(system.left, cutout.left)
+            safeRight = maxOf(system.right, cutout.right)
+            safeBottom = if (ime > 0) 0 else maxOf(system.bottom, cutout.bottom)
+            gotInsets = true
+            view.setPadding(0, 0, 0, ime)
+            pushInsets()
+            WindowInsetsCompat.CONSUMED
+        }
+        ViewCompat.requestApplyInsets(webView)
+        // Never leave the splash up if insets or the page are slow to arrive.
+        webView.postDelayed({
+            pageLoaded = true
+            insetsApplied = true
+        }, 2500)
+
         if (savedInstanceState == null) {
             webView.loadUrl("https://appassets.androidplatform.net/assets/www/index.html?shell=android")
         } else {
             webView.restoreState(savedInstanceState)
+        }
+    }
+
+    private fun pushInsets() {
+        if (!::webView.isInitialized || !pageLoaded) return
+        val top = cssPx(safeTop)
+        val bottom = cssPx(safeBottom)
+        val left = cssPx(safeLeft)
+        val right = cssPx(safeRight)
+        val js = """
+            document.documentElement.style.setProperty('--egq-safe-top','$top');
+            document.documentElement.style.setProperty('--egq-safe-bottom','$bottom');
+            document.documentElement.style.setProperty('--egq-safe-left','$left');
+            document.documentElement.style.setProperty('--egq-safe-right','$right');
+        """.trimIndent()
+        webView.evaluateJavascript(js) {
+            if (gotInsets) insetsApplied = true
+        }
+    }
+
+    private fun cssPx(px: Int): String {
+        val value = px / resources.displayMetrics.density
+        return String.format(Locale.US, "%.2fpx", value)
+    }
+
+    /** A link that is not part of the app opens outside it, never as a page inside the app. */
+    private fun openOutside(uri: Uri) {
+        val intent = if (uri.scheme == "intent") {
+            try {
+                Intent.parseUri(uri.toString(), Intent.URI_INTENT_SCHEME)
+            } catch (_: Exception) {
+                return
+            }
+        } else {
+            Intent(Intent.ACTION_VIEW, uri)
+        }
+        try {
+            startActivity(intent)
+        } catch (_: ActivityNotFoundException) {
+            // Nothing on the phone handles this link.
         }
     }
 
@@ -111,7 +239,7 @@ class MainActivity : Activity() {
     }
 }
 
-/** The page calls this for the one local reminder, and to read words aloud. */
+/** The page calls this for the one local reminder, to read words aloud, and to keep the screen on. */
 class AndroidBridge(private val activity: Activity, private val speaker: NativeSpeaker) {
     @android.webkit.JavascriptInterface
     fun scheduleReminder(at: String) {
@@ -130,5 +258,14 @@ class AndroidBridge(private val activity: Activity, private val speaker: NativeS
     @android.webkit.JavascriptInterface
     fun stop() {
         speaker.stop()
+    }
+
+    /** Keeps the screen on while a lesson or a mission is open. */
+    @android.webkit.JavascriptInterface
+    fun keepScreenOn(on: Boolean) {
+        activity.runOnUiThread {
+            if (on) activity.window.addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+            else activity.window.clearFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+        }
     }
 }

@@ -30,7 +30,14 @@ async function release() {
   sentinel = null;
 }
 
+function deviceStayAwake(on) {
+  if (typeof window === 'undefined' || !window.EGQ_ANDROID) return;
+  const bridge = window.EnglishQuestNative;
+  if (typeof bridge?.keepScreenOn === 'function') bridge.keepScreenOn(Boolean(on));
+}
+
 async function sync() {
+  deviceStayAwake(wantsLock());
   if (wantsLock()) return acquire();
   return release();
 }
