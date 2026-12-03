@@ -156,15 +156,18 @@ class AppUpdate(private val activity: MainActivity) {
         }
     }
 
-    /** GitHub answers a file request with a redirect. The same headers must go to the next address. */
+    /** GitHub answers a file request with a redirect, and it keeps an old copy of the file. */
     private fun open(url: String): HttpURLConnection {
-        var current = URL(url)
+        val fresh = if (url.contains("?")) "$url&t=${System.currentTimeMillis()}" else "$url?t=${System.currentTimeMillis()}"
+        var current = URL(fresh)
         repeat(5) {
             val connection = (current.openConnection() as HttpURLConnection).apply {
                 connectTimeout = 15000
                 readTimeout = 120000
                 instanceFollowRedirects = false
                 setRequestProperty("User-Agent", "EnglishQuest")
+                setRequestProperty("Cache-Control", "no-cache")
+                setRequestProperty("Pragma", "no-cache")
             }
             val code = connection.responseCode
             if (code !in 300..399) return connection
