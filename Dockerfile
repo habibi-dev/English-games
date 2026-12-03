@@ -22,6 +22,7 @@ COPY css /usr/share/nginx/html/css
 COPY fonts /usr/share/nginx/html/fonts
 COPY js /usr/share/nginx/html/js
 COPY icons /usr/share/nginx/html/icons
+COPY .well-known /usr/share/nginx/html/.well-known
 
 EXPOSE 8080
 

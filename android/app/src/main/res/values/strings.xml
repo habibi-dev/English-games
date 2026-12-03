@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">English Quest</string>
+    <string name="reminder_channel">Practice</string>
+    <string name="reminder_title">Practice is ready</string>
+    <string name="reminder_body">A few questions are waiting.</string>
+</resources>

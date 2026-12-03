@@ -6,6 +6,7 @@ import { listQuestions } from '../bank/repository.js';
 import { loadAttempts } from '../progress/tracker.js';
 import { scheduleOf } from '../progress/spaced-repetition.js';
 import { reminderAt } from '../progress/practice-reminder.js';
+import { isAndroidShell, scheduleNativeReminder } from './native-reminder.js';
 
 const TAG = 'practice-due';
 const DISMISS_KEY = 'egq.reminder-dismissed';
@@ -60,13 +61,17 @@ export async function applyReminder(when) {
   return true;
 }
 
-/** Reads progress and sets the single reminder. Does nothing until notification permission is granted. */
+/** Reads progress and sets the single reminder. The Android app does not need browser permission. */
 export async function refreshPracticeReminder() {
-  if (typeof Notification === 'undefined' || Notification.permission !== 'granted') return false;
-  if (!notificationsSupported()) return false;
   const [questions, attempts] = await Promise.all([listQuestions(), loadAttempts()]);
   if (!questions.length) return false;
   const when = reminderAt(questions, scheduleOf(attempts), Date.now());
+  if (isAndroidShell()) {
+    scheduleNativeReminder(when);
+    return true;
+  }
+  if (typeof Notification === 'undefined' || Notification.permission !== 'granted') return false;
+  if (!notificationsSupported()) return false;
   if (when == null) {
     await clearScheduled();
     return false;
@@ -77,6 +82,10 @@ export async function refreshPracticeReminder() {
 
 /** Shows a notification immediately, so Settings can prove that Chrome is allowed to notify. */
 export async function sendTestNotification() {
+  if (isAndroidShell()) {
+    scheduleNativeReminder(Date.now());
+    return true;
+  }
   const permission = await ensurePermission();
   if (permission !== 'granted') return false;
   const reg = await registration();
@@ -93,6 +102,10 @@ export async function sendTestNotification() {
 
 /** Schedules a throwaway reminder a few seconds ahead, to check the later alarm. */
 export async function sendTestReminderSoon(delayMs = 15000) {
+  if (isAndroidShell()) {
+    scheduleNativeReminder(Date.now() + delayMs);
+    return true;
+  }
   const permission = await ensurePermission();
   if (permission !== 'granted') return false;
   const when = Date.now() + delayMs;
@@ -166,6 +179,10 @@ function dismiss() {
  * The ask is a button press, which is what Chrome requires before it shows the permission card.
  */
 export function offerPracticeReminder() {
+  if (isAndroidShell()) {
+    refreshPracticeReminder().catch(() => {});
+    return;
+  }
   if (!notificationsSupported()) return;
   if (Notification.permission === 'granted') {
     refreshPracticeReminder().catch(() => {});

@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.englishquest.app",
+      "sha256_cert_fingerprints": [
+        "79:36:F8:2D:CD:C5:CC:92:22:5D:5D:D8:D8:3B:53:89:F1:1E:28:0F:47:8A:C0:CF:68:63:B1:89:D9:15:72:47"
+      ]
+    }
+  }
+]

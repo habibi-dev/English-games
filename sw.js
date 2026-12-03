@@ -4,7 +4,7 @@
 
 // The version of the app. Change it on every release: the browser sees a new service worker (so the installed
 // app updates), and the cache of the old version is deleted when the new one activates.
-const VERSION = '2026-12-03.05';
+const VERSION = '2026-12-03.06';
 const CACHE = `english-quest-${VERSION}`;
 
 /** Same-origin assets to cache on install so the shell and course files open without a live network. */
@@ -61,6 +61,7 @@ const PRECACHE = [
   './js/ui/native-feel.js',
   './js/ui/play.js',
   './js/ui/prompt.js',
+  './js/ui/native-reminder.js',
   './js/ui/reminders.js',
   './js/ui/reports.js',
   './js/ui/result-card.js',

@@ -21,6 +21,7 @@ import { encodeBackup, decodeBackup } from '../progress/backup.js';
 import { playWinSound, playLoseSound, playTimeoutSound, playResultJingle } from './sounds.js';
 import { h, fa, toast, download, confirmDialog } from './dom.js';
 import { notificationsSupported, sendTestNotification, sendTestReminderSoon, refreshPracticeReminder } from './reminders.js';
+import { isAndroidShell } from './native-reminder.js';
 
 const SECTIONS = [
   ['sounds', 'Sounds'],
@@ -66,16 +67,19 @@ export async function renderAdmin(root) {
 
 /** Reminders: permission, a test notification now, and a test of the later alarm. */
 function remindersSection() {
+  const onPhone = isAndroidShell();
   const supported = notificationsSupported();
-  const permission = supported ? Notification.permission : 'unsupported';
+  const permission = onPhone ? 'phone' : supported ? Notification.permission : 'unsupported';
   const permissionText =
-    permission === 'granted'
-      ? 'Allowed'
-      : permission === 'denied'
-        ? 'Blocked in the browser'
-        : permission === 'unsupported'
-          ? 'This browser cannot show notifications'
-          : 'Not asked yet';
+    permission === 'phone'
+      ? 'The Android app asks on first open'
+      : permission === 'granted'
+        ? 'Allowed'
+        : permission === 'denied'
+          ? 'Blocked in the browser'
+          : permission === 'unsupported'
+            ? 'This browser cannot show notifications'
+            : 'Not asked yet';
   const scheduled = supported && typeof window.TimestampTrigger === 'function';
 
   return h(
@@ -88,14 +92,20 @@ function remindersSection() {
       h(
         'p',
         { class: 'muted small' },
-        'One reminder when practice is ready. The short review inside a mission does not send a notification.',
+        isAndroidShell()
+          ? 'This phone sets the reminder. Send a test now, or one in 15 seconds, even while the app is closed.'
+          : 'One reminder when practice is ready. The short review inside a mission does not send a notification.',
       ),
       h('p', {}, h('strong', {}, 'Permission: '), permissionText),
       h(
         'p',
         {},
         h('strong', {}, 'Later reminders: '),
-        scheduled ? 'Available in this browser' : 'The test below checks them. Chrome may need the app installed.',
+        onPhone
+          ? 'The phone sets them, even while the app is closed.'
+          : scheduled
+            ? 'Available in this browser'
+            : 'The test below checks them. On a phone, use the English Quest app.',
       ),
       h(
         'div',
